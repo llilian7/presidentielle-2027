@@ -284,6 +284,78 @@ details.crow.flash{box-shadow:0 0 0 3px var(--accent)}
 .rhead{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end;justify-content:space-between}
 .rhead h2{margin:2px 0 0;font-size:1.2rem}
 .rtabs{flex-wrap:wrap}
+/* Vue d'ensemble d'une fiche candidat : marqueurs (logigramme) et proximités (constellation) */
+.ovw{--opp:#b5651d;--opp-soft:#f6e6d6;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;display:grid;gap:12px;margin:4px 0 8px;min-width:0;box-shadow:var(--shadow)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ovw{--opp:#e3a56b;--opp-soft:#3a2a1c}}
+:root[data-theme="dark"] .ovw{--opp:#e3a56b;--opp-soft:#3a2a1c}
+.ovw .rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.ovw .ovsub{margin:0;font-size:.92rem}
+.ovtree{position:relative}
+.ovtree svg.ovlinks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.ovtree svg.ovlinks path{fill:none;stroke:var(--line);stroke-width:1.5}
+.ovtree svg.ovlinks path.hot{stroke:var(--accent);stroke-width:2.2}
+.ovrow{display:flex;gap:34px;align-items:center}
+.ovroot{flex:none;width:150px;background:var(--accent);color:var(--accent-ink);border-radius:10px;padding:10px 12px;font-family:var(--display);font-weight:700;text-align:center;line-height:1.25}
+.ovroot small{display:block;font-family:var(--body);font-weight:400;opacity:.85;margin-top:2px}
+.ovgrid{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.ovtr{display:grid;grid-template-columns:150px minmax(0,1fr);gap:34px;align-items:center}
+.ovth{font:inherit;font-size:.9rem;text-align:left;background:var(--accent-soft);color:var(--accent);font-weight:700;border-radius:8px;padding:6px 10px;cursor:pointer;border:1px solid transparent}
+.ovth small{font-weight:400;opacity:.8;margin-left:4px}
+.ovth[aria-expanded="true"]{border-color:var(--accent)}
+.ovpl{display:flex;flex-direction:column;gap:6px}
+.ovp{font:inherit;font-size:.92rem;color:var(--ink);display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;background:var(--surface);text-align:left;width:100%}
+.ovp:hover,.ovp[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.ovwho{flex:none;font-size:.78rem;border-radius:999px;padding:1px 8px;white-space:nowrap;background:var(--sunk);color:var(--muted)}
+.ovwho.seul{background:var(--mark);color:var(--mark-ink);font-weight:700}
+.ovdet{border-left:3px solid var(--accent);background:var(--bg);border-radius:0 8px 8px 0;padding:10px 14px;font-size:.92rem}
+.ovdet .muted{font-size:.85rem}
+.ovst{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.ovst span{font-size:.82rem;border-radius:6px;padding:1px 8px;background:var(--sunk)}
+.ovst .pour{background:var(--accent-soft);color:var(--accent);font-weight:700}
+.ovst .contre{background:var(--opp-soft);color:var(--opp)}
+.ovthf{display:flex;flex-wrap:wrap;gap:5px}
+.ovthf button{font:inherit;font-size:.82rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:2px 9px;cursor:pointer;min-height:28px}
+.ovthf button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.ovcg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:start}
+.ovcons{width:100%;height:auto;display:block;max-width:460px;margin:0 auto}
+.ovcons .ring{fill:none;stroke:var(--line);stroke-dasharray:3 4}
+.ovcons .edge{stroke:var(--accent);opacity:.25}
+.ovcons .edge.hot{opacity:.9}
+.ovcons .me circle{fill:var(--accent)}
+.ovcons .me text{fill:var(--accent-ink);font-weight:700}
+.ovcons .o{cursor:pointer;outline:none}
+.ovcons .o circle{fill:var(--surface);stroke:var(--accent);stroke-width:1.5}
+.ovcons .o.hot circle{fill:var(--accent)}
+.ovcons .o.hot text.ini{fill:var(--accent-ink)}
+.ovcons .o:focus-visible circle{stroke-width:3}
+.ovcons text{font-size:11px;fill:var(--ink);text-anchor:middle;dominant-baseline:central;font-family:var(--body)}
+.ovcons text.nm{fill:var(--muted);font-size:10.5px}
+.ovrank{list-style:none;padding:0;margin:0}
+.ovrank button{font:inherit;color:var(--ink);background:none;border:0;width:100%;display:grid;grid-template-columns:155px minmax(0,1fr) 52px;gap:8px;align-items:center;font-size:.88rem;padding:3px 4px;border-radius:6px;cursor:pointer;text-align:left;white-space:nowrap}
+.ovrank button span:first-child{overflow:hidden;text-overflow:ellipsis}
+.ovrank button[aria-pressed="true"]{background:var(--accent-soft)}
+.ovbar{height:8px;border-radius:4px;background:var(--sunk);display:flex;overflow:hidden}
+.ovbar i{display:block;background:var(--accent)}.ovbar u{display:block;background:var(--opp)}
+.ovrank small{color:var(--muted);text-align:right}
+.ovlgd{display:flex;gap:14px;font-size:.82rem;color:var(--muted);margin:8px 0 0;flex-wrap:wrap}
+.ovlgd i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.ovpairs{margin-top:10px;font-size:.88rem;max-height:280px;overflow:auto}
+.ovpairs h4{margin:8px 0 4px;font-size:.88rem;text-transform:none;letter-spacing:0;color:var(--ink)}
+.ovpairs ul{margin:0;padding-left:18px}
+.ovw .rnote{margin:0}
+@media (max-width:760px){
+  .ovw{padding:16px 14px}
+  .ovrow{flex-direction:column;align-items:stretch;gap:6px}
+  .ovroot{width:auto}
+  .ovtr{grid-template-columns:1fr;gap:6px}
+  .ovtree svg.ovlinks{display:none}
+  .ovpl:not(:empty){padding-left:12px;border-left:2px solid var(--line)}
+  .ovp{flex-direction:column;align-items:flex-start;gap:4px}
+  .ovcg{grid-template-columns:1fr}
+  .ovrank button{grid-template-columns:118px minmax(0,1fr) 46px;font-size:.82rem}
+}
+@media print{.ovw{display:none!important}}
+
 .rbody{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:8px 24px;align-items:start}
 .rfig{margin:0;display:grid;gap:8px;min-width:0}
 .rsvg{width:100%;height:auto;display:block;max-width:460px;margin:0 auto;overflow:visible}
@@ -2082,6 +2154,126 @@ function radarHTML(c, themes){
 }
 const f2 = (x) => Math.max(0, Math.min(100, x)).toFixed(1);
 
+/* ---------- Vue d'ensemble d'une fiche candidat ----------
+   Calculée à partir des tableaux « qui défend quoi » (AXES) : rien n'est rédigé en plus.
+   Les positions d'avant 2027 (champ an) ne comptent pas. */
+let ovTab = "marq", ovOpen = null, ovSel = null, ovOther = null, ovThF = "", ovCand = null;
+function ovAxes(){
+  const out = [];
+  THEMES.forEach(t => Object.entries(AXES[t.id] || {}).forEach(([k, axs]) => axs.forEach((ax, j) => {
+    const p = {}; Object.entries(ax.p || {}).forEach(([id, x]) => { if (!x.an) p[id] = {v: x.v ?? 0, n: x.n || ""}; });
+    out.push({th: t.id, k: +k, j, t: ax.t, p});
+  })));
+  return out;
+}
+let OVAX = null;
+const ovFem = c => /e$/.test(c.statut || "");
+function ovSigs(c){
+  OVAX ||= ovAxes();
+  const words = s => new Set((s.toLowerCase().match(/[\p{L}]{4,}/gu) || []));
+  const out = [];
+  for (const ax of OVAX){
+    const me = ax.p[c.id]; if (!me || me.v !== 1) continue;
+    const sup = Object.keys(ax.p).filter(k => ax.p[k].v >= .5);
+    if (sup.length > 2) continue;
+    const w = words(ax.t + " " + me.n);
+    if (out.some(o => o.ax.th === ax.th && [...w].filter(x => o.w.has(x)).length / Math.max(1, Math.min(w.size, o.w.size)) >= .5)) continue;
+    out.push({ax, w, with: sup.filter(k => k !== c.id)});
+  }
+  return out;
+}
+function ovPair(c, o){
+  OVAX ||= ovAxes();
+  const agree = [], oppose = [];
+  for (const ax of OVAX){
+    if (ovThF && ax.th !== ovThF) continue;
+    const a = ax.p[c.id], b = ax.p[o.id];
+    if (!a || !b) continue;
+    if (Math.abs(a.v - b.v) <= .5) { if (a.v >= .5 || b.v >= .5) agree.push(ax); }
+    else oppose.push(ax);
+  }
+  return {agree, oppose};
+}
+function ovStances(ax){
+  const g = {1: [], .5: [], 0: []};
+  Object.entries(ax.p).forEach(([id, x]) => g[x.v === 1 ? 1 : x.v === 0 ? 0 : .5].push(id));
+  const chip = (id, cls) => `<span class="${cls}">${esc(cand(id).nom)}${ax.p[id].n ? " : " + esc(ax.p[id].n) : ""}</span>`;
+  const sans = CANDIDATS.length - Object.keys(ax.p).length;
+  return `<div class="ovst">${g[1].map(id => chip(id, "pour")).join("")}${g[.5].map(id => chip(id, "")).join("")}${g[0].map(id => chip(id, "contre")).join("")}</div>
+    <p class="muted" style="margin:6px 0 0">${g[1].length} pour${g[.5].length ? `, ${g[.5].length} nuancé${g[.5].length > 1 ? "s" : ""}` : ""}${g[0].length ? `, ${g[0].length} contre` : ""}, ${sans} sans position connue · <a href="#theme-${ax.th}-${ax.k}">Voir la question et les réponses sourcées →</a></p>`;
+}
+function ovMarq(c){
+  const sig = ovSigs(c), il = ovFem(c) ? "elle" : "il";
+  if (!sig.length) return `<p class="muted">Pas de position qu'${il} soit seul${ovFem(c) ? "e" : ""} ou presque à défendre, d'après les questions renseignées.</p>`;
+  const by = {}; sig.forEach((s, i) => (by[s.ax.th] ||= []).push(i));
+  const ths = THEMES.map(t => t.id).filter(id => by[id]);
+  if (!ovOpen || !by[ovOpen]) ovOpen = ths.slice().sort((a, b) => by[b].length - by[a].length)[0];
+  if (ovSel === null || sig[ovSel]?.ax.th !== ovOpen) ovSel = by[ovOpen][0];
+  const rows = ths.map(id => `<div class="ovtr"><button class="ovth" data-ovth="${id}" aria-expanded="${id === ovOpen}">${esc(theme(id).nom)}<small>${by[id].length}</small></button>
+    <div class="ovpl">${id === ovOpen ? by[id].map(i => { const s = sig[i], me = s.ax.p[c.id];
+      const who = s.with.length ? `<span class="ovwho">avec ${esc(s.with.map(x => cand(x).nom).join(", "))}</span>` : `<span class="ovwho seul">seul${ovFem(c) ? "e" : ""}</span>`;
+      return `<button class="ovp" data-ovp="${i}" aria-pressed="${i === ovSel}"><span>${esc(s.ax.t)}${me.n ? ` : <b>${esc(me.n)}</b>` : ""}</span>${who}</button>`; }).join("") : ""}</div></div>`).join("");
+  const s = sig[ovSel];
+  return `<p class="muted ovsub">Les positions qu'${il} défend seul${ovFem(c) ? "e" : ""}, ou avec un seul autre candidat. Choisir un thème, puis une position pour voir qui pense quoi.</p>
+    <div class="ovtree"><svg class="ovlinks" aria-hidden="true"></svg><div class="ovrow"><div class="ovroot">${esc(c.nom)}<small>${plur(sig.length, "marqueur", "marqueurs")}</small></div><div class="ovgrid">${rows}</div></div></div>
+    <div class="ovdet" aria-live="polite"><span class="muted">${esc(theme(s.ax.th).nom)} · ${esc(COURT[s.ax.th]?.[s.ax.k] || "")}</span><br><b>${esc(s.ax.t)}</b>${ovStances(s.ax)}</div>`;
+}
+function ovProx(c){
+  const oth = CANDIDATS.filter(x => x !== c).map(o => ({o, ...ovPair(c, o)}));
+  const rk = oth.slice().sort((a, b) => b.agree.length - a.agree.length || a.oppose.length - b.oppose.length);
+  if (!ovOther || ovOther === c.id || !oth.some(x => x.o.id === ovOther)) ovOther = rk[0].o.id;
+  const max = Math.max(1, ...oth.map(x => x.agree.length)), tot = Math.max(1, ...oth.map(x => x.agree.length + x.oppose.length));
+  const cx = 210, cy = 210, n = oth.length, short = nom => nom.replace(/^(.+?) (de |)(\S+)$/, (m, a, de, b) => de ? de.trim() === "de" ? "de " + b : b : b);
+  let edges = "", nodes = "";
+  oth.forEach((x, i) => {
+    const a = -Math.PI / 2 + i * 2 * Math.PI / n, co = Math.cos(a), si = Math.sin(a), r = 62 + 120 * (1 - x.agree.length / max);
+    const px = cx + r * co, py = cy + r * si, side = Math.abs(co) > .3, hot = x.o.id === ovOther ? " hot" : "";
+    const lx = side ? px + 23 * Math.sign(co) : px, ly = side ? py + 18 * si : py + (si > 0 ? 26 : -26);
+    edges += `<line class="edge${hot}" x1="${cx}" y1="${cy}" x2="${px.toFixed(1)}" y2="${py.toFixed(1)}" stroke-width="${(1 + 5 * x.agree.length / max).toFixed(1)}"/>`;
+    nodes += `<g class="o${hot}" data-ovo="${x.o.id}" tabindex="0" role="button" aria-label="${esc(x.o.nom)} : ${x.agree.length} positions partagées, ${x.oppose.length} opposées"><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="16"/><text class="ini" x="${px.toFixed(1)}" y="${py.toFixed(1)}">${initials(x.o.nom)}</text><text class="nm" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" style="text-anchor:${side ? (co > 0 ? "start" : "end") : "middle"}">${esc(x.o.nom.split(" ").slice(-1)[0])}</text></g>`;
+  });
+  const ring = [70, 125, 180].map(r => `<circle class="ring" cx="${cx}" cy="${cy}" r="${r}"/>`).join("");
+  const svg = `<svg class="ovcons" viewBox="-30 -10 480 440" role="group" aria-label="Proximité de ${esc(c.nom)} avec les autres candidats">${ring}${edges}${nodes}<g class="me" aria-hidden="true"><circle cx="${cx}" cy="${cy}" r="26"/><text x="${cx}" y="${cy}">${initials(c.nom)}</text></g></svg>`;
+  const rank = rk.map(x => `<li><button data-ovo="${x.o.id}" aria-pressed="${x.o.id === ovOther}"><span>${esc(x.o.nom)}</span><span class="ovbar" aria-hidden="true"><i style="width:${(100 * x.agree.length / tot).toFixed(1)}%"></i><u style="width:${(100 * x.oppose.length / tot).toFixed(1)}%"></u></span><small>${x.agree.length} · ${x.oppose.length}</small></button></li>`).join("");
+  const sel = oth.find(x => x.o.id === ovOther), li = arr => arr.length ? `<ul>${arr.map(ax => `<li><a href="#theme-${ax.th}-${ax.k}">${esc(ax.t)}</a> <span class="muted">(${esc(theme(ax.th).nom)})</span></li>`).join("")}</ul>` : `<p class="muted" style="margin:0">Aucune.</p>`;
+  const thf = `<div class="ovthf" role="group" aria-label="Thème">${[["", "Tous les thèmes"]].concat(THEMES.map(t => [t.id, t.nom])).map(([id, l]) => `<button data-ovthf="${id}" aria-pressed="${ovThF === id}">${esc(l)}</button>`).join("")}</div>`;
+  return `${thf}<div class="ovcg">${svg}<div><ul class="ovrank">${rank}</ul>
+    <div class="ovlgd"><span><i style="background:var(--accent)"></i>Positions partagées</span><span><i style="background:var(--opp)"></i>Positions opposées</span></div>
+    <div class="ovpairs" aria-live="polite"><h4>D'accord avec ${esc(sel.o.nom)} sur ${plur(sel.agree.length, "position", "positions")}</h4>${li(sel.agree)}<h4>Opposés sur ${sel.oppose.length}</h4>${li(sel.oppose)}</div></div></div>
+    <p class="muted rnote">Plus un candidat est proche du centre, plus il partage de positions avec ${esc(c.nom)}. Ce n'est pas un classement gauche-droite : seules comptent les questions où les deux ont une position connue pour 2027.</p>`;
+}
+function ovHTML(c){
+  OVAX ||= ovAxes();
+  if (!OVAX.some(ax => ax.p[c.id])) return "";
+  if (ovCand !== c.id) { ovCand = c.id; ovOpen = null; ovSel = null; ovOther = null; ovThF = ""; }
+  const lui = ovFem(c) ? "elle" : "lui";
+  const tabs = `<div class="seg" role="group" aria-label="Vue">${[["marq", "Ses marqueurs"], ["prox", `Qui pense comme ${lui}`]].map(([id, l]) => `<button class="btn" data-ovtab="${id}" aria-pressed="${ovTab === id}">${l}</button>`).join("")}</div>`;
+  requestAnimationFrame(ovLinks);
+  return `<section class="ovw" aria-labelledby="h-ovw"><div class="rhead"><div><span class="eyebrow">Vue d'ensemble</span><h2 id="h-ovw">Ce qui distingue son projet</h2></div>${tabs}</div>
+    ${ovTab === "marq" ? ovMarq(c) : ovProx(c)}</section>`;
+}
+function ovLinks(){
+  const el = document.querySelector(".ovtree"), svg = el?.querySelector("svg.ovlinks"); if (!svg) return;
+  const R = el.getBoundingClientRect(), root = el.querySelector(".ovroot").getBoundingClientRect();
+  const P = (r, right) => [(right ? r.right : r.left) - R.left, r.top + r.height / 2 - R.top];
+  const cv = (a, b) => `M${a[0].toFixed(1)},${a[1].toFixed(1)} C${((a[0] + b[0]) / 2).toFixed(1)},${a[1].toFixed(1)} ${((a[0] + b[0]) / 2).toFixed(1)},${b[1].toFixed(1)} ${b[0].toFixed(1)},${b[1].toFixed(1)}`;
+  let h = "";
+  el.querySelectorAll(".ovth").forEach(t => {
+    const tr = t.getBoundingClientRect(), open = t.getAttribute("aria-expanded") === "true";
+    h += `<path class="${open ? "hot" : ""}" d="${cv(P(root, 1), P(tr, 0))}"/>`;
+    if (open) t.parentElement.querySelectorAll(".ovp").forEach(p => h += `<path class="${p.getAttribute("aria-pressed") === "true" ? "hot" : ""}" d="${cv(P(tr, 1), P(p.getBoundingClientRect(), 0))}"/>`);
+  });
+  svg.innerHTML = h;
+}
+function ovRedraw(focusSel){
+  const sec = document.querySelector(".ovw"), c = cand(location.hash.replace("#candidat-", ""));
+  if (!sec || !c) return;
+  sec.outerHTML = ovHTML(c);
+  if (focusSel) document.querySelector(focusSel)?.focus();
+}
+let ovRz; addEventListener("resize", () => { clearTimeout(ovRz); ovRz = setTimeout(ovLinks, 100); });
+document.addEventListener("keydown", e => { const g = e.target.closest?.("[data-ovo]"); if (g && g.tagName === "g" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); g.dispatchEvent(new MouseEvent("click", {bubbles: true})); } });
+
 function candView(c){
   const l = list(), i = l.indexOf(c), prev = l[(i - 1 + l.length) % l.length], next = l[(i + 1) % l.length];
   const side = `<nav class="side" aria-label="Candidats"><p class="side-h">Candidats</p><ul>${l.map(x => `<li><a href="#candidat-${x.id}"${x===c?' aria-current="page"':""}><span>${esc(x.nom)}</span></a></li>`).join("")}</ul></nav>`;
@@ -2122,6 +2314,7 @@ function candView(c){
         <div><span class="eyebrow">${esc(c.statut)}</span><h1>${esc(c.nom)}</h1><p class="muted">${esc(c.parti)} · ${totalAnswered()} question${totalAnswered() > 1 ? "s" : ""} comparée${totalAnswered() > 1 ? "s" : ""} : <b>${plur(cnt.r, "réponse", "réponses")} pour 2027</b>${cnt.o ? ` · ${plur(cnt.o, "position ancienne", "positions anciennes")}` : ""} · ${cnt.u} sans réponse connue</p></div></div>
         ${orderToggle()}</div>
       ${cnt.r * 2 < totalAnswered() ? `<p class="ccov"><b>${esc(c.nom)} a une réponse pour 2027 à ${cnt.r} des ${totalAnswered()} questions comparées.</b> Tous les candidats n'ont pas encore publié de programme complet : une question sans réponse veut dire qu'on n'a pas trouvé de position récente, pas que le candidat s'y oppose. La fiche se complète à chaque nouvelle publication.</p>` : ""}
+      ${ovHTML(c)}
       ${radarHTML(c, withPos)}
       ${withPos.length ? `<div class="ctools"><h2>Ses réponses, thème par thème</h2><span class="toolbar"><button class="btn" data-allc>${withPos.every(t => openC.has(t.id)) ? "Tout replier" : "Tout déplier"}</button><button class="btn" data-print title="Imprimer ou enregistrer en PDF, toutes les réponses dépliées">Imprimer</button></span></div>` : ""}
       <div class="qlist">${sections}</div>
@@ -2481,6 +2674,16 @@ document.addEventListener("click", (e) => {
   const sh = e.target.closest("[data-share]");
   if (sh) { shareLink(sh.dataset.share, sh.dataset.title, sh.dataset.text); return; }
   if (e.target.closest("[data-top]")) { window.scrollTo({top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); return; }
+  const ovt = e.target.closest("[data-ovtab]");
+  if (ovt) { ovTab = ovt.dataset.ovtab; ovRedraw(`[data-ovtab="${ovTab}"]`); return; }
+  const ovh = e.target.closest("[data-ovth]");
+  if (ovh) { ovOpen = ovh.dataset.ovth; ovSel = null; ovRedraw(`[data-ovth="${ovOpen}"]`); return; }
+  const ovp = e.target.closest("[data-ovp]");
+  if (ovp) { ovSel = +ovp.dataset.ovp; ovRedraw(`[data-ovp="${ovSel}"]`); return; }
+  const ovo = e.target.closest("[data-ovo]");
+  if (ovo) { ovOther = ovo.dataset.ovo; ovRedraw(`${ovo.tagName === "g" ? "g" : "button"}[data-ovo="${ovOther}"]`); return; }
+  const ovf = e.target.closest("[data-ovthf]");
+  if (ovf) { ovThF = ovf.dataset.ovthf; ovRedraw(`[data-ovthf="${ovThF}"]`); return; }
   const rb = e.target.closest("[data-radar]");
   if (rb) { radarT = rb.dataset.radar; const sec = document.querySelector(".radar"), c = cand(location.hash.replace("#candidat-", ""));
     if (sec && c) { sec.outerHTML = radarHTML(c, THEMES.filter(t => answered(t).some(k => POSITIONS[c.id]?.[t.id]?.[k]))); document.querySelector(`[data-radar="${radarT}"]`)?.focus(); } return; }
