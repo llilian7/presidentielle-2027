@@ -702,6 +702,45 @@ details.fxmore{border-top:1px solid var(--line);padding-top:10px}
 @media (max-width:640px){.tabs a{padding:7px 8px}}
 @media (max-width:420px){.topbar-in{gap:6px}.tabs{gap:0}.tabs a{padding:6px 6px;font-size:.84rem}}
 @media (max-width:350px){.tabs a{padding:6px 5px;font-size:.8rem}.brand .logo{width:28px;height:28px}}
+
+/* Recherche, nouveautés depuis la dernière visite, signalement (1er décembre 2026) */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.srch-btn{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:999px;color:var(--muted);text-decoration:none;flex:none}
+.srch-btn:hover{background:var(--sunk);color:var(--ink)}
+.srch-btn[aria-current="page"]{background:var(--accent-soft);color:var(--ink)}
+.srch-btn svg{width:18px;height:18px}
+.srch{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.srch input[type=search]{flex:1 1 280px;min-width:0;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 18px;min-height:46px}
+.srch input[type=search]:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:999px}
+.hsrch input[type=search]{min-height:40px;padding:6px 16px;flex-basis:220px}
+.sres{display:grid;gap:24px}
+.sempty{display:grid;gap:8px}
+.scount{color:var(--muted);font-size:.92rem}
+.sgrp{display:grid;gap:8px}
+.sgrp h2{font-size:1.05rem}
+.sgrp h2 a{text-decoration:none;display:grid;gap:3px}
+.sgrp h2 a:hover{text-decoration:underline}
+.slist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.slist a{display:grid;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 14px;text-decoration:none;min-width:0}
+.slist a:hover{border-color:var(--ink)}
+.s-who{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.88rem}
+.s-sub{font-size:.8rem;color:var(--muted)}
+.s-rep{font-weight:700;line-height:1.4}
+.s-snip{font-size:.88rem;color:var(--muted);line-height:1.5}
+.sres mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:0 1px}
+.nouv-b{margin-left:auto;flex:none;font-size:.72rem;font-weight:700;line-height:1.3;padding:2px 8px;border-radius:999px;background:var(--accent);color:var(--accent-ink);white-space:nowrap}
+.s-who .nouv-b,.crow-t .nouv-b,.journal .nouv-b{margin-left:0}
+.crow-t .nouv-b{justify-self:start}
+.nouv{display:grid;gap:10px;border-left:4px solid var(--accent)}
+.nouv-h{display:flex;gap:12px 20px;justify-content:space-between;align-items:start;flex-wrap:wrap}
+.nouv-h>div{display:grid;gap:4px;min-width:0;flex:1 1 300px}
+.nouv-d summary{cursor:pointer;font-size:.9rem;font-weight:700}
+.nouv-l{margin:.5em 0 0;padding-left:1.2em;display:grid;gap:6px;font-size:.92rem}
+.nouv-l ul{margin:.2em 0 0;padding-left:1.1em}
+.tdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-left:6px;vertical-align:middle}
+.meta-row .report{color:var(--muted)}
+.qres-share{display:grid;gap:6px}
+@media (max-width:440px){.srch-btn{width:28px;height:32px}.srch-btn svg{width:17px;height:17px}.topbar-in{column-gap:4px}}
 </style>
 </head>
 <body>
@@ -1247,9 +1286,9 @@ const isUnk = (p) => /^Pas de (réponse|position) connue/.test(p?.reponse || "")
 /* Position ancienne (2017 à 2023) : affichée, mais pas comptée comme une réponse connue pour 2027 */
 const isOld = (p) => /^Pas de réponse récente/.test(p?.reponse || "");
 function toast(msg){ document.querySelector(".toast")?.remove(); const d = document.createElement("div"); d.className = "toast"; d.setAttribute("role", "status"); d.textContent = msg; document.body.appendChild(d); setTimeout(() => d.remove(), 3200); }
-async function shareLink(url, title){
-  if (navigator.share) { try { await navigator.share({title, url}); return; } catch(e) { if (e.name === "AbortError") return; } }
-  try { await navigator.clipboard.writeText(url); toast("Lien copié : vous pouvez le coller où vous voulez."); }
+async function shareLink(url, title, text){
+  if (navigator.share) { try { await navigator.share(text ? {title, text, url} : {title, url}); return; } catch(e) { if (e.name === "AbortError") return; } }
+  try { await navigator.clipboard.writeText(text ? text + " " + url : url); toast(text ? "Résultat et lien copiés : vous pouvez les coller où vous voulez." : "Lien copié : vous pouvez le coller où vous voulez."); }
   catch(e) { toast("Lien à copier : " + url); }
 }
 function daysLeft(){ return Math.max(0, Math.ceil((ROUND1 - new Date()) / 86400000)); }
@@ -1281,6 +1320,7 @@ function topbar(tab){
       <a href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="cmp"?'aria-current="page"':""}>Comparer</a>
       <a href="#qcm" ${tab==="qcm"?'aria-current="page"':""}>QCM</a>
     </nav>
+    <a class="srch-btn" href="#recherche" aria-label="Rechercher" title="Rechercher" ${tab==="search"?'aria-current="page"':""}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
     <span class="countdown" title="Premier tour dans ${daysLeft()} jours"><span class="cd-l">1er tour dans <b>${daysLeft()}</b> jours</span><b class="cd-s">J-${daysLeft()}</b></span>
   </div></header>`;
 }
@@ -1295,7 +1335,7 @@ function home(){
   const themesHTML = THEMES.slice().sort((a, b) => (answered(b).length > 0) - (answered(a).length > 0)).map(t => { const n = answered(t).length;
     return `<a class="tile${n ? "" : " empty"}" href="#theme-${t.id}">
       <h3>${esc(t.nom)}</h3>
-      <span class="meta">${n ? `<b>${n}</b> sur ${t.sa.length} questions` : `${t.sa.length} questions à venir`}</span>
+      <span class="meta">${n ? `<b>${n}</b> sur ${t.sa.length} questions` : `${t.sa.length} questions à venir`}${(() => { const m = nouvKeys(x => x.tid === t.id).length; return m ? ` · <b>${plur(m, "nouveauté", "nouveautés")}</b>` : ""; })()}</span>
       <span class="bar" aria-hidden="true"><i style="width:${n / t.sa.length * 100}%"></i></span>
     </a>`; }).join("");
   const candHTML = list().map(c => `
@@ -1314,6 +1354,7 @@ function home(){
         <span class="eyebrow">Élection présidentielle · 18 avril et 2 mai 2027</span>
         <h1>Les mêmes questions à chaque candidat</h1>
         <p class="lede">Une réponse courte par candidat, puis ses chiffres, ses mesures expliquées simplement et ses sources. Pas de classement : les seules notes portent sur la faisabilité, selon une grille publique.</p>
+        <form class="srch hsrch" role="search" data-srchgo><input type="search" name="q" placeholder="Rechercher : retraites, 49.3, nucléaire…" aria-label="Rechercher dans le comparateur" enterkeyhint="search"><button class="btn">Rechercher</button></form>
         <div class="share-row"><a class="btn" href="#theme-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Voir les thèmes →</a><a class="btn" href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Comparer des candidats</a><a class="btn" href="#qcm">De qui êtes-vous proche ? QCM</a><button class="btn" data-share="${BASE}" data-title="Comparateur Présidentielle 2027">Partager le site</button></div>
       </div>
       <dl class="stats">
@@ -1323,6 +1364,8 @@ function home(){
       </dl>
     </div>
 
+
+    ${nouvBanner()}
 
     <section class="hsec" id="themes" aria-labelledby="h-themes">
       <div class="phead"><div><h2 id="h-themes">Thèmes</h2><p class="muted">Chaque thème est découpé en questions précises, ajoutées au fil de la collecte.</p></div></div>
@@ -1346,6 +1389,7 @@ function home(){
 
 /* Journal public et daté des corrections */
 const JOURNAL = [
+  {date: "1er décembre 2026", texte: "Nouveautés du site : une recherche dans toutes les questions et réponses (loupe en haut de page) ; un lien « Signaler une erreur » sous chaque réponse ; le résultat du questionnaire peut être partagé par un lien ; à chaque visite, les réponses ajoutées ou modifiées depuis la précédente sont signalées."},
   {date: "30 novembre 2026", texte: "Nouveau questionnaire « De quel candidat êtes-vous le plus proche ? » : 20 affirmations en version courte, 31 en version longue, tirées des questions du site. La position de chaque candidat est codée à partir de ses réponses pour 2027 ; un candidat sans position connue n'est jamais compté comme opposé. Méthode et détail de chaque codage sur la page du questionnaire."},
   {date: "30 novembre 2026", texte: "Fiches candidat : une note signale les candidats qui ont une réponse pour 2027 sur moins de la moitié des questions, car tous n'ont pas encore publié de programme complet. Chaque page a son propre titre d'onglet, et un lien « Aller au contenu » permet de passer le menu au clavier. Retraite de Bruno Retailleau : page « Retraites » de son programme ajoutée aux sources ; l'adresse courte de sa mesure n°108 est bien la sienne."},
   {date: "30 novembre 2026", texte: "Veille des nouvelles propositions. Éducation : service national obligatoire d'Édouard Philippe et de Nicolas Dupont-Aignan ajouté, d'après les pages Défense de leurs programmes mises à jour en novembre (même mesure et même note que dans le thème International). Immigration : l'abrogation du droit du sol redevient une position de 2027 pour Marine Le Pen (programme Outre-mer du 27 novembre, périmètre non précisé). International : suppression de l'aide au développement aux Comores annoncée par Jordan Bardella, affichée comme propos d'un représentant, sans note. Budget : Dominique de Villepin veut stabiliser strictement le nombre de fonctionnaires (proposition 63 de son programme)."},
@@ -1380,7 +1424,7 @@ function footer(){
   return `<footer>
     <p><b>Qui est suivi ?</b> Tout candidat qui remplit l'un de ces critères : au moins 3 % dans deux sondages récents d'instituts différents ; soutien d'un parti ayant un groupe à l'Assemblée nationale ou un élu au Parlement européen ; parti qualifié à la présidentielle de 2022. La liste sera remplacée par la liste officielle du Conseil constitutionnel en mars 2027.</p>
     <p><b>D'où viennent les positions ?</b> Programmes officiels, discours et votes au Parlement, chacun avec son lien et sa date. Mise à jour : ${UPDATED}.</p>
-    <details><summary><b>Journal des modifications</b></summary><ul class="journal">${JOURNAL.map(j => `<li><b>${esc(j.date)}</b> : ${esc(j.texte)}</li>`).join("")}</ul></details>
+    <details><summary><b>Journal des modifications</b></summary><ul class="journal">${JOURNAL.map(j => `<li>${journalNew(j) ? `<span class="nouv-b">Nouveau</span> ` : ""}<b>${esc(j.date)}</b> : ${esc(j.texte)}</li>`).join("")}</ul></details>
   </footer>`;
 }
 
@@ -1692,7 +1736,7 @@ function answerBody(c, t, k, p){
       ${q ? `<figure class="quote"><blockquote>${esc(q.texte)}</blockquote><figcaption>${esc(q.auteur || c.nom)}${q.date ? `, ${esc(q.date)}` : ""}</figcaption></figure>` : ""}
       <details class="more"><summary>Lire le résumé complet</summary><p>${esc(p.texte)}</p></details>`
     : `<p>${esc(p.texte)}</p>`}
-    <div class="meta-row">${srcLink(p)}${p.date ? `<span>Position du ${esc(p.date)}</span>` : ""}</div>
+    <div class="meta-row">${srcLink(p)}${p.date ? `<span>Position du ${esc(p.date)}</span>` : ""}${reportLink(c, t, k, p)}</div>
 
   </div>`;
 }
@@ -1712,7 +1756,7 @@ const whoHTML = (c) => `<span class="mono" aria-hidden="true">${initials(c.nom)}
 
 function themeSide(t){
   return `<nav class="side" aria-label="Thèmes"><p class="side-h">Thèmes</p><ul>${THEMES.map(x => { const d = answered(x);
-    return `<li><a href="#theme-${x.id}"${x===t?' aria-current="page"':""}><span>${esc(x.nom)}</span><span class="n${d.length?" has":""}">${d.length}/${x.sa.length}</span></a>
+    return `<li><a href="#theme-${x.id}"${x===t?' aria-current="page"':""}><span>${esc(x.nom)}${nouvKeys(y => y.tid === x.id).length ? `<span class="tdot" title="Nouveautés depuis votre dernière visite"></span>` : ""}</span><span class="n${d.length?" has":""}">${d.length}/${x.sa.length}</span></a>
       ${x===t && d.length ? `<ul class="sub">${d.map(k => `<li><a href="#theme-${x.id}-${k}">${esc(saShort(x.sa[k]))}</a></li>`).join("")}</ul>` : ""}</li>`; }).join("")}</ul></nav>`;
 }
 
@@ -1725,7 +1769,7 @@ function cardHTML(c, t, k){
     </article>`;
   return `<article class="card" id="c-${t.id}-${k}-${c.id}">
       <button class="card-btn" data-open="${c.id}|${t.id}|${k}" aria-expanded="false">
-        <span class="card-top">${whoHTML(c)}</span>
+        <span class="card-top">${whoHTML(c)}${nouvTag(c.id, t.id, k)}</span>
         <span class="rep">${esc(p.reponse || p.texte)}</span>
         <span class="card-foot">${scoreBadgeS(NOTES[c.id]?.[t.id]?.[k])}<span class="go">${p.mesures ? `${p.mesures.length} mesure${p.mesures.length > 1 ? "s" : ""} · ` : ""}${lbl}</span></span>
       </button>
@@ -1853,11 +1897,11 @@ function themeView(t){
     const known = L.filter(c => { const p = POSITIONS[c.id]?.[t.id]?.[k]; return p && !isUnk(p); });
     const unk = L.filter(c => !known.includes(c));
     const nKnown = CANDIDATS.filter(c => { const p = POSITIONS[c.id]?.[t.id]?.[k]; return p && !isUnk(p) && !isOld(p); }).length;
-    const nOld = CANDIDATS.filter(c => isOld(POSITIONS[c.id]?.[t.id]?.[k])).length;
+    const nOld = CANDIDATS.filter(c => isOld(POSITIONS[c.id]?.[t.id]?.[k])).length, nNv = nouvKeys(x => x.tid === t.id && x.k === k).length;
     return `
     <details class="qsec" id="q-${k}" data-q="${t.id}-${k}"${openQ.has(t.id + "-" + k) ? " open" : ""}>
       <summary><span class="qsum-t"><span class="eyebrow">${esc(saShort(t.sa[k]))}</span><h2 id="qh-${k}">${esc(qText(t, k))}</h2>
-        <span class="qmeta">${nKnown} candidat${nKnown > 1 ? "s" : ""} sur ${CANDIDATS.length} ${nKnown > 1 ? "ont" : "a"} une réponse connue pour 2027${nOld ? ` · ${nOld} position${nOld > 1 ? "s" : ""} ancienne${nOld > 1 ? "s" : ""}` : ""}</span></span><span class="chev" aria-hidden="true"></span></summary>
+        <span class="qmeta">${nKnown} candidat${nKnown > 1 ? "s" : ""} sur ${CANDIDATS.length} ${nKnown > 1 ? "ont" : "a"} une réponse connue pour 2027${nOld ? ` · ${nOld} position${nOld > 1 ? "s" : ""} ancienne${nOld > 1 ? "s" : ""}` : ""}${nNv ? ` · <b>${plur(nNv, "nouveauté", "nouveautés")} depuis votre dernière visite</b>` : ""}</span></span><span class="chev" aria-hidden="true"></span></summary>
       <div class="qbody">
         ${reperesHTML(t, k)}
         ${known.length ? `<div class="cards">${known.map(c => cardHTML(c, t, k)).join("")}</div>` : ""}
@@ -1978,7 +2022,7 @@ function candView(c){
       <div class="qbody">
         <div class="crows">${known.map(k => { const p = POSITIONS[c.id][t.id][k], id = `${t.id}-${k}`;
           return `<details class="crow" id="q-${id}" data-ck="${id}"${openC.has(id) ? " open" : ""}>
-            <summary><span class="crow-t"><span class="eyebrow">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}</span><b>${esc(p.reponse || "")}</b></span><span class="crow-s">${scoreBadgeS(NOTES[c.id]?.[t.id]?.[k])}</span><span class="chev" aria-hidden="true"></span></summary>
+            <summary><span class="crow-t"><span class="eyebrow">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}</span>${nouvTag(c.id, t.id, k)}<b>${esc(p.reponse || "")}</b></span><span class="crow-s">${scoreBadgeS(NOTES[c.id]?.[t.id]?.[k])}</span><span class="chev" aria-hidden="true"></span></summary>
             <article class="ccard">
               <div class="top"><span class="eyebrow">${esc(saShort(t.sa[k]))}</span><h3>${esc(qText(t, k))}</h3></div>
               ${answerBody(c, t, k, p)}
@@ -2144,13 +2188,13 @@ let qcm = {mode: "court", i: 0, ans: {}};
 try { const s = JSON.parse(localStorage.getItem("qcm") || "null"); if (s && s.ans) qcm = Object.assign(qcm, s); } catch(e) {}
 function qcmSave(){ try { localStorage.setItem("qcm", JSON.stringify(qcm)); } catch(e) {} }
 const qcmList = (mode) => QCM.filter(q => mode === "long" || q.c);
-const qcmDone = (mode) => qcmList(mode).filter(q => q.id in qcm.ans).length;
+const qcmDone = (mode, ans = qcm.ans) => qcmList(mode).filter(q => q.id in ans).length;
 
-function qcmScores(mode){
+function qcmScores(mode, ans = qcm.ans){
   const qs = qcmList(mode);
   return list().map(c => {
     let s = 0, w = 0, n = 0;
-    for (const q of qs) { const a = qcm.ans[q.id], p = q.p[c.id];
+    for (const q of qs) { const a = ans[q.id], p = q.p[c.id];
       if (!a || a.v === 0 || p === undefined) continue;
       const wt = a.imp ? 2 : 1; s += wt * (1 - Math.abs(a.v - p) / 4); w += wt; n++; }
     return {c, n, ok: n >= QCM_MIN[mode], pct: Math.round((s + QCM_K * .5) / (w + QCM_K) * 100)};
@@ -2163,7 +2207,7 @@ function qcmMethod(){
       <p>Chaque affirmation reprend une question du comparateur. Pour chaque candidat, nous avons codé sa position à partir de ses réponses pour 2027 publiées sur ce site, avec leurs sources : d'accord, plutôt d'accord, plutôt pas d'accord ou pas d'accord. <b>Un candidat qui ne s'est pas prononcé n'est jamais compté comme opposé</b> : la question est simplement retirée de son calcul. Les positions anciennes (avant 2026) ne comptent pas.</p>
       <p>Sur chaque question, l'accord vaut 100 % si votre réponse est identique à celle du candidat, 0 % si elle est opposée, et entre les deux sinon. Une question marquée « important pour moi » compte double. Le score est la moyenne de ces accords, ramenée vers 50 % quand un candidat a peu de positions connues, pour qu'un score sur 4 questions ne pèse pas autant qu'un score sur 20. En dessous de ${QCM_MIN.court} questions en commun (${QCM_MIN.long} pour la version longue), aucun pourcentage n'est affiché.</p>
       <p><b>Limites.</b> Un questionnaire simplifie : le choix des affirmations est un parti pris, et un « plutôt d'accord » résume parfois une position plus nuancée. Plusieurs candidats n'ont pas encore publié de programme complet, et leur résultat repose sur moins de questions. Les candidats aux positions modérées sont mécaniquement un peu plus proches d'un répondant qui hésite. Le détail de chaque question, plus bas, permet de vérifier chaque codage dans la fiche du candidat.</p>
-      <p>Vos réponses restent dans votre navigateur : rien n'est envoyé ni enregistré ailleurs.</p>
+      <p>Vos réponses restent dans votre navigateur : rien n'est envoyé ni enregistré ailleurs. Si vous partagez votre résultat, vos réponses sont écrites dans le lien, et seules les personnes à qui vous l'envoyez les voient.</p>
     </div></details>`;
 }
 
@@ -2208,43 +2252,50 @@ function qcmQuestion(mode){
   ${footer()}`;
 }
 
-function qcmResult(){
-  const mode = qcm.mode, qs = qcmList(mode), done = qcmDone(mode);
-  const sc = qcmScores(mode), ok = sc.filter(x => x.ok);
+function qcmResult(shared){
+  const mode = shared ? shared.mode : qcm.mode, ans = shared ? shared.ans : qcm.ans, qs = qcmList(mode), done = qcmDone(mode, ans);
+  const sc = qcmScores(mode, ans), ok = sc.filter(x => x.ok), vos = shared ? "ces réponses" : "vos réponses";
   const top = ok[0], close = ok.filter(x => top && top.pct - x.pct < 5);
   let lead;
-  if (!top) lead = `Vos réponses ne recoupent pas assez de positions connues pour afficher un résultat. Répondez à plus d'affirmations ou passez à la version longue.`;
-  else if (close.length > 1) lead = `Plusieurs candidats sont proches de vos réponses, à moins de 5 points d'écart : <b>${close.map(x => esc(x.c.nom)).join(", ")}</b>.`;
-  else lead = `Le candidat le plus proche de vos réponses est <b>${esc(top.c.nom)}</b>, avec ${top.pct} % d'accord sur ${top.n} affirmations.`;
+  if (!top) lead = shared ? `Ces réponses ne recoupent pas assez de positions connues pour afficher un résultat.` : `Vos réponses ne recoupent pas assez de positions connues pour afficher un résultat. Répondez à plus d'affirmations ou passez à la version longue.`;
+  else if (close.length > 1) lead = `Plusieurs candidats sont proches de ${vos}, à moins de 5 points d'écart : <b>${close.map(x => esc(x.c.nom)).join(", ")}</b>.`;
+  else lead = `Le candidat le plus proche de ${vos} est <b>${esc(top.c.nom)}</b>, avec ${top.pct} % d'accord sur ${top.n} affirmations.`;
+  const shareURL = `${BASE}#qcm-partage-${mode}-${qcmEncode(mode, ans)}`;
+  const shareTxt = top ? `Mon résultat au questionnaire Présidentielle 2027 : ${ok.slice(0, 3).map(x => `${x.c.nom} ${x.pct} %`).join(", ")}. Et vous ?` : "";
   const rows = sc.map(x => `<li class="qrow${x.ok ? "" : " few"}">
       <a class="qwho" href="#candidat-${x.c.id}"><b>${esc(x.c.nom)}</b><small>${esc(x.c.parti)}</small></a>
       ${x.ok ? `<span class="qmeter" aria-hidden="true"><i style="width:${x.pct}%"></i></span><span class="qpct"><b>${x.pct} %</b><small>sur ${x.n} affirmation${x.n > 1 ? "s" : ""}</small></span>`
         : `<span class="qpct qfew"><small>Trop peu de positions connues (${x.n})</small></span>`}
     </li>`).join("");
-  const det = qs.map((q, i) => { const a = qcm.ans[q.id];
+  const det = qs.map((q, i) => { const a = ans[q.id];
     const groups = [...QCM_REP, [null, "Pas de position connue"]].map(([v, l]) => {
       const cs = list().filter(c => v === null ? q.p[c.id] === undefined : q.p[c.id] === v);
       return cs.length ? `<div class="qg"><dt>${l}</dt><dd>${cs.map(c => `<a href="#theme-${q.t}-${q.k}-${c.id}">${esc(c.nom)}</a>`).join(", ")}</dd></div>` : ""; }).join("");
-    return `<details class="qdet"><summary><span class="eyebrow">${esc(theme(q.t).nom)}</span><b>${esc(q.q)}</b><span class="qyou">Vous : ${a ? qcmLab(a.v) + (a.imp ? " · important" : "") : "pas répondu"} · <u>voir les candidats</u></span></summary>
+    return `<details class="qdet"><summary><span class="eyebrow">${esc(theme(q.t).nom)}</span><b>${esc(q.q)}</b><span class="qyou">${shared ? "Réponse partagée" : "Vous"} : ${a ? qcmLab(a.v) + (a.imp ? " · important" : "") : "pas répondu"} · <u>voir les candidats</u></span></summary>
       <dl class="qgroups">${groups}</dl>
       <p class="muted">Chaque nom renvoie à la réponse du candidat, avec ses sources, dans le thème ${esc(theme(q.t).nom)}.</p></details>`; }).join("");
   return `${topbar("qcm")}
   <div class="shell full"><main class="main qcm" id="contenu" tabindex="-1">
     <div class="panel qres">
-      <span class="eyebrow">Votre résultat · version ${mode === "long" ? "longue" : "courte"} · ${done} réponse${done > 1 ? "s" : ""} sur ${qs.length}</span>
-      <h1>Vos réponses comparées aux candidats</h1>
+      <span class="eyebrow">${shared ? "Résultat partagé" : "Votre résultat"} · version ${mode === "long" ? "longue" : "courte"} · ${done} réponse${done > 1 ? "s" : ""} sur ${qs.length}</span>
+      <h1>${shared ? "Un résultat qu'on vous a partagé" : "Vos réponses comparées aux candidats"}</h1>
       <p class="lede">${lead}</p>
       <ol class="qrank">${rows}</ol>
       <p class="muted">Pourcentage d'accord sur les affirmations où vous avez répondu et où le candidat a une position connue. Ce n'est pas une consigne de vote : ouvrez le détail pour vérifier chaque position.</p>
-      <div class="share-row">
+      ${shared ? `<div class="share-row">
+        <a class="btn" href="#qcm">Faire le questionnaire à mon tour →</a>
+        ${qcmDone("long") ? `<a class="btn" href="#qcm-resultat">Voir mon propre résultat</a>` : ""}
+      </div>` : `<div class="share-row">
+        ${top ? `<button class="btn" data-share="${esc(shareURL)}" data-title="Mon résultat au questionnaire Présidentielle 2027" data-text="${esc(shareTxt)}">Partager mon résultat</button>` : ""}
         ${mode === "court" ? `<a class="btn" href="#qcm-long" data-qstart="long">Continuer avec la version longue</a>` : ""}
         <a class="btn" href="#qcm-${mode}" data-qstart="${mode}">Modifier mes réponses</a>
         <button class="btn" data-qreset>Recommencer</button>
         <button class="btn" data-share="${BASE}#qcm" data-title="De quel candidat êtes-vous le plus proche ?">Partager le questionnaire</button>
       </div>
+      ${top ? `<p class="muted">« Partager mon résultat » crée un lien qui contient vos réponses : la personne qui l'ouvre voit le même classement et le détail de vos réponses.</p>` : ""}`}
     </div>
     <section class="hsec" aria-labelledby="h-qdet">
-      <div class="phead"><div><h2 id="h-qdet">Le détail, affirmation par affirmation</h2><p class="muted">Votre réponse, puis la position de chaque candidat.</p></div></div>
+      <div class="phead"><div><h2 id="h-qdet">Le détail, affirmation par affirmation</h2><p class="muted">${shared ? "La réponse partagée" : "Votre réponse"}, puis la position de chaque candidat.</p></div></div>
       <div class="qdets">${det}</div>
     </section>
     ${qcmMethod()}
@@ -2276,19 +2327,22 @@ function render(){
   const h = location.hash.slice(1);
   let html, anchor = null;
   const m = h.match(/^theme-([a-z]+)(?:-(\d+)(?:-([a-z-]+))?)?$/), mc = h.match(/^comparer-([a-z]+)(?:\/(.*))?$/);
-  const mq = h.match(/^qcm(?:-(court|long|resultat))?$/);
-  if (mq) html = mq[1] === "resultat" ? (qcmDone(qcm.mode) ? qcmResult() : qcmIntro()) : mq[1] ? qcmQuestion(mq[1]) : qcmIntro();
+  const mq = h.match(/^qcm(?:-(court|long|resultat))?$/), mp = h.match(/^qcm-partage-(court|long)-([abcdABCD0_]+)$/), ms = h.match(/^recherche(?:\/(.*))?$/);
+  if (ms) { try { srchQ = decodeURIComponent(ms[1] || ""); } catch(e) { srchQ = ms[1] || ""; } html = searchView(); }
+  else if (mp) html = qcmResult({mode: mp[1], ans: qcmDecode(mp[1], mp[2])});
+  else if (mq) html = mq[1] === "resultat" ? (qcmDone(qcm.mode) ? qcmResult() : qcmIntro()) : mq[1] ? qcmQuestion(mq[1]) : qcmIntro();
   else if (mc && theme(mc[1])) html = compareView(theme(mc[1]), cmpIds(mc[2]));
   else if (m && theme(m[1])) { if (m[2] !== undefined) { openQ.add(m[1] + "-" + m[2]); anchor = "q-" + m[2]; if (m[3] && focusC && focusC !== m[3]) focusC = ""; } html = themeView(theme(m[1])); }
   else if (h.startsWith("candidat-") && cand(h.slice(9))) html = candView(cand(h.slice(9)));
   else { html = home(); if (["themes","candidats","tableau"].includes(h)) anchor = h; }
   $("#app").innerHTML = html;
   const SUF = "Comparateur Présidentielle 2027";
-  document.title = mq ? `QCM : de quel candidat êtes-vous le plus proche ? · ${SUF}` : mc && theme(mc[1]) ? `Comparer · ${theme(mc[1]).nom} · ${SUF}`
+  document.title = ms ? `Recherche${srchQ.trim() ? ` : ${srchQ.trim()}` : ""} · ${SUF}` : mp ? `Résultat partagé · QCM · ${SUF}` : mq ? `QCM : de quel candidat êtes-vous le plus proche ? · ${SUF}` : mc && theme(mc[1]) ? `Comparer · ${theme(mc[1]).nom} · ${SUF}`
     : m && theme(m[1]) ? `${m[2] !== undefined && theme(m[1]).sa[+m[2]] ? (COURT[m[1]]?.[+m[2]] || saShort(theme(m[1]).sa[+m[2]])) + " · " : ""}${theme(m[1]).nom} · ${SUF}`
     : h.startsWith("candidat-") && cand(h.slice(9)) ? `${cand(h.slice(9)).nom} · ${SUF}` : SUF;
   const tb = document.querySelector(".topbar"); if (tb) document.documentElement.style.setProperty("--tb", tb.offsetHeight + "px");
   if (anchor) document.getElementById(anchor)?.scrollIntoView(); else window.scrollTo(0,0);
+  if (ms && !srchQ) { const i = $("#sq"); if (i) i.focus(); }
   const btn = m?.[3] && document.querySelector(`#q-${m[2]} [data-open^="${m[3]}|"]`);
   if (btn) { toggleCard(btn); btn.closest(".card").scrollIntoView({block: "start"}); }
   const on = document.querySelector(".mnav .on");
@@ -2298,6 +2352,8 @@ function render(){
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".cards").forEach(g => { if (g.querySelector(".detail")) { const c = g.querySelector(".card.sel .card-btn"); closePanel(g); c?.focus(); } }); });
 document.addEventListener("click", (e) => {
   if (qcmClick(e)) return;
+  if (e.target.closest("[data-nouvhide]")) { NOUV.hide = true; nouvSave(); const y = window.scrollY; render(); window.scrollTo(0, y); toast("Les nouveautés sont masquées pour cette visite."); return; }
+  if (e.target.closest("[data-srchall]")) { srchC = ""; const sel = document.querySelector("[data-srchc]"); if (sel) sel.value = ""; const r = $("#sres"); if (r) r.innerHTML = searchResults(); return; }
   if (e.target.closest("[data-skip]")) { e.preventDefault(); const mn = document.getElementById("contenu"); if (mn) { mn.focus(); mn.scrollIntoView(); } return; }
   const fs = e.target.closest("[data-fxsort]");
   if (fs) { const sec = fs.closest(".fxsum"), t = theme(sec.dataset.t), openD = [...sec.querySelectorAll("details")].map(d => d.open);
@@ -2314,7 +2370,7 @@ document.addEventListener("click", (e) => {
     if (ids.includes(id)) ids = ids.filter(x => x !== id); else if (ids.length >= 4) { toast("Quatre candidats au maximum : retirez-en un d'abord."); return; } else ids.push(id);
     history.replaceState(null, "", cmpHref(mc[1], ids)); const y = window.scrollY; render(); window.scrollTo(0, y); return; }
   const sh = e.target.closest("[data-share]");
-  if (sh) { shareLink(sh.dataset.share, sh.dataset.title); return; }
+  if (sh) { shareLink(sh.dataset.share, sh.dataset.title, sh.dataset.text); return; }
   if (e.target.closest("[data-top]")) { window.scrollTo({top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); return; }
   const rb = e.target.closest("[data-radar]");
   if (rb) { radarT = rb.dataset.radar; const sec = document.querySelector(".radar"), c = cand(location.hash.replace("#candidat-", ""));
@@ -2353,6 +2409,193 @@ const toTop = document.createElement("button");
 toTop.className = "totop"; toTop.dataset.top = ""; toTop.setAttribute("aria-label", "Revenir en haut de la page"); toTop.textContent = "↑";
 document.body.appendChild(toTop);
 addEventListener("scroll", () => toTop.classList.toggle("on", window.scrollY > 700), {passive: true});
+
+/* ===== Nouveautés depuis la dernière visite (1er décembre 2026) =====
+   Le navigateur garde une empreinte de chaque réponse vue (localStorage « vu »). À la visite suivante, les réponses
+   ajoutées ou modifiées depuis sont signalées pendant toute la visite (sessionStorage « nouv »). Rien n'est envoyé. */
+const fnv = (s) => { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
+const NOUV = (() => {
+  const vide = {at: null, m: {}, hide: false};
+  try { const s = JSON.parse(sessionStorage.getItem("nouv") || "null"); if (s && s.m) return s; } catch(e) {}
+  const cur = {};
+  THEMES.forEach(t => answered(t).forEach(k => CANDIDATS.forEach(c => { const p = POSITIONS[c.id]?.[t.id]?.[k]; if (noPos(p)) return;
+    cur[`${c.id}|${t.id}|${k}`] = fnv(JSON.stringify([p.reponse, p.texte, p.date, p.chiffres, (p.mesures || []).map(m => m.titre), scoreOf(c.id, t.id, k)])); })));
+  const res = Object.assign({}, vide, {m: {}});
+  try {
+    const prev = JSON.parse(localStorage.getItem("vu") || "null");
+    if (prev && prev.h) { for (const [key, h] of Object.entries(cur)) if (prev.h[key] !== h) res.m[key] = prev.h[key] ? "maj" : "new"; res.at = prev.at; }
+    localStorage.setItem("vu", JSON.stringify({at: new Date().toISOString(), h: cur}));
+    sessionStorage.setItem("nouv", JSON.stringify(res));
+  } catch(e) { return vide; }
+  return res;
+})();
+const nouvSave = () => { try { sessionStorage.setItem("nouv", JSON.stringify(NOUV)); } catch(e) {} };
+const nouvOf = (cid, tid, k) => NOUV.hide ? null : NOUV.m[`${cid}|${tid}|${k}`] || null;
+const nouvTag = (cid, tid, k) => { const s = nouvOf(cid, tid, k); return s ? `<span class="nouv-b" title="Depuis votre dernière visite">${s === "new" ? "Nouveau" : "Mis à jour"}</span>` : ""; };
+const nouvKeys = (f) => NOUV.hide ? [] : Object.keys(NOUV.m).map(key => { const [cid, tid, k] = key.split("|"); return {cid, tid, k: +k, s: NOUV.m[key]}; }).filter(x => cand(x.cid) && theme(x.tid) && (!f || f(x)));
+const nouvDate = () => { try { return new Date(NOUV.at).toLocaleDateString("fr-FR", {day: "numeric", month: "long"}); } catch(e) { return ""; } };
+const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+const dateFr = (s) => { const m = /^(\d{1,2})(?:er)? (\S+) (\d{4})$/.exec(s || ""); const i = m ? MOIS.indexOf(m[2]) : -1; return i < 0 ? null : new Date(+m[3], i, +m[1]); };
+/* Une entrée du journal est nouvelle si sa date est postérieure au jour de la dernière visite */
+const journalNew = (j) => { if (NOUV.hide || !NOUV.at) return false; const d = dateFr(j.date), v = new Date(NOUV.at); return !!d && d > new Date(v.getFullYear(), v.getMonth(), v.getDate()); };
+
+function nouvBanner(){
+  const L = nouvKeys();
+  if (!L.length) return "";
+  const nNew = L.filter(x => x.s === "new").length, nMaj = L.length - nNew;
+  const parts = [nNew ? plur(nNew, "réponse ajoutée", "réponses ajoutées") : "", nMaj ? plur(nMaj, "réponse modifiée", "réponses modifiées") : ""].filter(Boolean).join(" et ");
+  const byT = THEMES.map(t => ({t, xs: L.filter(x => x.tid === t.id)})).filter(g => g.xs.length);
+  const det = byT.map(({t, xs}) => { const ks = [...new Set(xs.map(x => x.k))].sort((a, b) => a - b);
+    return `<li><b><a href="#theme-${t.id}">${esc(t.nom)}</a></b><ul>${ks.map(k => `<li><a href="#theme-${t.id}-${k}">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}</a> : ${
+      list().filter(c => nouvOf(c.id, t.id, k)).map(c => `<a href="#theme-${t.id}-${k}-${c.id}">${esc(c.nom)}</a>${nouvOf(c.id, t.id, k) === "new" ? "" : " <small>(modifiée)</small>"}`).join(", ")}</li>`).join("")}</ul></li>`; }).join("");
+  return `<section class="panel nouv" aria-labelledby="h-nouv">
+    <div class="nouv-h"><div><span class="eyebrow">Depuis votre dernière visite${NOUV.at ? `, le ${esc(nouvDate())}` : ""}</span>
+      <h2 id="h-nouv">${parts}</h2>
+      <p class="muted">${byT.map(g => `${esc(g.t.nom)} (${g.xs.length})`).join(" · ")}. Ces réponses portent l'étiquette « Nouveau » ou « Mis à jour » pendant votre visite.</p></div>
+      <button class="btn" data-nouvhide>Masquer</button></div>
+    <details class="nouv-d"><summary>Voir le détail, question par question</summary><ul class="nouv-l">${det}</ul></details>
+  </section>`;
+}
+
+/* ===== Partage du résultat du QCM : les réponses sont codées dans le lien (une lettre par affirmation) ===== */
+const QCM_CODE = {"2": "a", "1": "b", "-1": "c", "-2": "d", "0": "0"}, QCM_DECODE = {a: 2, b: 1, c: -1, d: -2, "0": 0};
+const qcmEncode = (mode, ans) => qcmList(mode).map(q => { const a = ans[q.id], ch = a ? QCM_CODE[a.v] : undefined; return ch ? (a.imp ? ch.toUpperCase() : ch) : "_"; }).join("").replace(/_+$/, "");
+const qcmDecode = (mode, code) => { const ans = {}; qcmList(mode).forEach((q, i) => { const ch = code[i], v = ch && QCM_DECODE[ch.toLowerCase()]; if (v !== undefined && v !== null) ans[q.id] = {v, imp: ch !== ch.toLowerCase()}; }); return ans; };
+
+/* ===== Signaler une erreur : ouvre un ticket prérempli sur GitHub ===== */
+const REPO = "https://github.com/llilian7/presidentielle-2027";
+function reportURL(c, t, k, p){
+  const manque = noPos(p), sujet = COURT[t.id]?.[k] || saShort(t.sa[k]);
+  const title = `${manque ? "Position manquante" : "Erreur"} : ${c.nom} · ${t.nom} · ${sujet}`;
+  const body = [`Réponse concernée : ${SITE}#theme-${t.id}-${k}-${c.id}`, `Question : ${qText(t, k)}`,
+    manque ? "" : `Ce que le site indique : ${p.reponse || p.texte || ""}`, "",
+    manque ? "Position du candidat que vous avez trouvée :" : "Ce qui est inexact ou manquant :", "", "",
+    "Source qui le montre (lien et date) :", "", ""].filter((x, i) => i !== 2 || x).join("\n");
+  return `${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+}
+const reportLink = (c, t, k, p) => `<a class="report" href="${esc(reportURL(c, t, k, p))}" target="_blank" rel="noopener" title="Ouvre un formulaire prérempli sur GitHub (compte gratuit nécessaire)">${noPos(p) ? "Signaler une position" : "Signaler une erreur"}</a>`;
+
+/* ===== Recherche dans les questions et les réponses ===== */
+const norm1 = (ch) => { const n = ch.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); return n === "’" ? "'" : n; };
+function normMap(s){ let out = ""; const map = []; for (let i = 0; i < s.length; i++) for (const x of norm1(s[i])) { out += x; map.push(i); } return {out, map}; }
+const normS = (s) => normMap(String(s || "")).out;
+const STOP = new Set("le la les un une des du de et ou au aux en pour sur par que qui est il elle ils faut ce ces se sa son ses dans avec ne pas plus quel quelle quels quelles comment faire".split(" "));
+function searchTokens(q){
+  const all = normS(q).split(/[^a-z0-9.%œæ]+/).map(w => w.replace(/^\.+|\.+$/g, "")).filter(w => w.length > 1 || /\d/.test(w));
+  const keep = all.filter(w => !STOP.has(w));
+  return [...new Set(keep.length ? keep : all)];
+}
+/* Texte normalisé, mots séparés par des espaces : un mot cherché doit commencer un mot du texte (« rail » ne trouve pas « travail ») */
+const wordsN = (s) => " " + normS(s).replace(/[^a-z0-9.%œæ]+/g, " ") + " ";
+/* Un nom de candidat dans la recherche (« Le Pen », « Mélenchon ») devient un filtre sur ce candidat */
+const CNOMS = CANDIDATS.map(c => ({c, ns: [...new Set([c.nom, sortKey(c), c.tri || ""].filter(Boolean).map(x => normS(x).replace(/[^a-z0-9]+/g, " ").trim()))].sort((a, b) => b.length - a.length)}));
+function searchCand(q){
+  let n = " " + normS(q).replace(/[^a-z0-9.%œæ]+/g, " ") + " ", found = null;
+  for (const {c, ns} of CNOMS) for (const x of ns) if (n.includes(" " + x + " ")) { found = found || c; if (found === c) n = n.replace(" " + x + " ", " "); }
+  return {c: found, rest: n.trim()};
+}
+let SIDX = null;
+function searchIndex(){
+  if (SIDX) return SIDX;
+  SIDX = [];
+  const sujet = (t, k) => COURT[t.id]?.[k] || saShort(t.sa[k]);
+  THEMES.forEach(t => {
+    SIDX.push({kind: "t", href: `#theme-${t.id}`, title: t.nom, sub: `Thème · ${plur(answered(t).length, "question", "questions")}`, txt: t.nom, more: t.sa.join(" · ")});
+    answered(t).forEach(k => SIDX.push({kind: "q", t, k, href: `#theme-${t.id}-${k}`, title: qText(t, k), sub: `${t.nom} · ${sujet(t, k)}`, txt: qText(t, k), more: `${t.sa[k]} · ${sujet(t, k)} · ${t.nom}`}));
+  });
+  CANDIDATS.forEach(c => SIDX.push({kind: "c", c, href: `#candidat-${c.id}`, title: c.nom, sub: c.parti, txt: c.nom, more: c.parti}));
+  THEMES.forEach(t => answered(t).forEach(k => CANDIDATS.forEach(c => { const p = POSITIONS[c.id]?.[t.id]?.[k]; if (noPos(p)) return;
+    SIDX.push({kind: "r", c, t, k, href: `#theme-${t.id}-${k}-${c.id}`, title: p.reponse || p.texte, body: p.texte || "", old: isOld(p),
+      txt: [p.reponse, ...(p.mesures || []).map(m => m.titre)].join(" · "),
+      more: [p.texte, ...(p.chiffres || []), ...(p.mesures || []).map(m => m.explication || ""), c.nom, c.parti, t.nom, t.sa[k], qText(t, k)].join(" · ")}); })));
+  SIDX.forEach(e => { e.nt = wordsN(e.txt); e.nm = wordsN(e.more); });
+  return SIDX;
+}
+/* Tous les mots doivent être trouvés ; un mot dans le titre ou la réponse courte compte plus que dans le reste */
+function searchRun(q){
+  const sc = searchCand(q), toks = searchTokens(sc.c ? sc.rest : q), hits = [];
+  if (!toks.length && !sc.c) return {toks, hits, c: null};
+  for (const e of searchIndex()) { let s = 0, ok = true;
+    if (sc.c && toks.length && e.kind !== "r") continue;
+    if (sc.c && e.c && e.c !== sc.c) continue;
+    if (sc.c && !toks.length && e.kind !== "c") continue;
+    for (const w of toks) { if (e.nt.includes(" " + w)) s += 3; else if (e.nm.includes(" " + w)) s += 1; else { ok = false; break; } }
+    if (ok) hits.push({e, s}); }
+  return {toks, hits, c: sc.c};
+}
+function hl(s, toks){
+  s = String(s || ""); const {out, map} = normMap(s), on = new Array(s.length).fill(false);
+  const debut = (i) => i === 0 || !/[a-z0-9œæ]/.test(out[i - 1]);
+  for (const w of toks) { let i = out.indexOf(w); while (i >= 0) { if (debut(i)) for (let j = i; j < i + w.length; j++) on[map[j]] = true; i = out.indexOf(w, i + 1); } }
+  let r = "", o = false;
+  for (let i = 0; i < s.length; i++) { if (on[i] !== o) { r += on[i] ? "<mark>" : "</mark>"; o = on[i]; } r += esc(s[i]); }
+  return r + (o ? "</mark>" : "");
+}
+function snippet(s, toks, n = 200){
+  const t = normS(s); let pos = -1;
+  for (const w of toks) { const m = new RegExp("(^|[^a-z0-9œæ])" + w.replace(/[.%]/g, "\\$&")).exec(t); const i = m ? m.index + m[1].length : -1; if (i >= 0 && (pos < 0 || i < pos)) pos = i; }
+  if (pos < 0) return "";
+  let a = Math.max(0, pos - 70); if (a) { const sp = s.indexOf(" ", a); if (sp > 0 && sp < pos) a = sp + 1; }
+  let b = Math.min(s.length, a + n); if (b < s.length) { const sp = s.lastIndexOf(" ", b); if (sp > pos) b = sp; }
+  return (a ? "…" : "") + hl(s.slice(a, b), toks) + (b < s.length ? "…" : "");
+}
+let srchQ = "", srchC = "";
+function searchResults(){
+  const q = srchQ.trim();
+  if (!q) return `<div class="sempty"><p class="muted">Quelques idées :</p><div class="share-row">${["retraites", "49.3", "nucléaire", "SMIC", "déserts médicaux", "droit du sol", "Ukraine", "cannabis"].map(x => `<a class="btn" href="#recherche/${encodeURIComponent(x)}">${esc(x)}</a>`).join("")}</div></div>`;
+  const {toks, hits, c: qc} = searchRun(q);
+  const fc = srchC || qc?.id || "";
+  const of = (k) => hits.filter(h => h.e.kind === k).sort((a, b) => b.s - a.s);
+  const tq = [...of("t"), ...of("q")].sort((a, b) => b.s - a.s).slice(0, 8), cs = srchC ? [] : of("c");
+  const rs = of("r").filter(h => !fc || h.e.c.id === fc);
+  /* Réponses regroupées par question ; dans chaque question, les candidats dans l'ordre choisi (aléatoire par défaut) */
+  const groups = new Map();
+  for (const h of rs) { const key = h.e.t.id + "-" + h.e.k; if (!groups.has(key)) groups.set(key, {t: h.e.t, k: h.e.k, best: 0, hs: []}); const g = groups.get(key); g.hs.push(h); g.best = Math.max(g.best, h.s); }
+  const G = [...groups.values()].sort((a, b) => (b.best - a.best) || (b.hs.length - a.hs.length));
+  const MAXG = 15, rank = new Map(list().map((c, i) => [c.id, i]));
+  const total = rs.length, shownG = G.slice(0, MAXG);
+  const row = (h) => { const e = h.e, inTitle = !toks.length || toks.some(w => wordsN(e.title).includes(" " + w)), sn = !inTitle ? snippet(e.body, toks) : "";
+    return `<li><a href="${e.href}"><span class="s-who"><b>${esc(e.c.nom)}</b>${e.old ? ` <small class="muted">· position ancienne</small>` : ""}${nouvTag(e.c.id, e.t.id, e.k)}</span><span class="s-rep">${hl(e.title, toks)}</span>${sn ? `<span class="s-snip">${sn}</span>` : ""}</a></li>`; };
+  if (qc && !toks.length) return `<p class="scount">Toutes les réponses de ${esc(qc.nom)} sont sur sa fiche. Ajoutez un sujet pour chercher dans ses réponses, par exemple « ${esc(sortKey(qc))} retraites ».</p><ul class="slist"><li><a href="#candidat-${qc.id}"><span class="s-sub">${esc(qc.parti)}</span><span class="s-rep">Voir la fiche de ${esc(qc.nom)} →</span></a></li></ul>`;
+  if (!tq.length && !cs.length && !total) return `<p class="sempty">Aucun résultat pour « ${esc(q)} »${fc ? ` chez ${esc(cand(fc).nom)}` : ""}. Essayez un autre mot, ou un seul mot${srchC ? `, ou <button class="linkbtn" data-srchall>tous les candidats</button>` : ""}.</p>`;
+  return `
+    <p class="scount" role="status">${plur(total, "réponse", "réponses")} de candidat${fc ? ` chez ${esc(cand(fc).nom)}` : ""}${total ? ` dans ${plur(G.length, "question", "questions")}` : ""}${tq.length ? ` · ${plur(tq.length, "thème ou question", "thèmes ou questions")}` : ""}.</p>
+    ${tq.length || cs.length ? `<section class="sgrp" aria-labelledby="h-s1"><h2 id="h-s1">Thèmes, questions et candidats</h2><ul class="slist">${[...tq, ...cs].map(({e}) => `<li><a href="${e.href}"><span class="s-sub">${esc(e.sub)}</span><span class="s-rep">${hl(e.title, toks)}</span></a></li>`).join("")}</ul></section>` : ""}
+    ${shownG.map(g => `<section class="sgrp"><h2><a href="#theme-${g.t.id}-${g.k}"><span class="eyebrow">${esc(g.t.nom)} · ${esc(COURT[g.t.id]?.[g.k] || saShort(g.t.sa[g.k]))}</span>${esc(qText(g.t, g.k))}</a></h2>
+      <ul class="slist">${g.hs.sort((a, b) => rank.get(a.e.c.id) - rank.get(b.e.c.id)).map(row).join("")}</ul></section>`).join("")}
+    ${G.length > MAXG ? `<p class="muted">${plur(G.length - MAXG, "autre question correspond", "autres questions correspondent")} : ajoutez un mot pour préciser la recherche.</p>` : ""}`;
+}
+function searchView(){
+  return `${topbar("search")}
+  <div class="shell full"><main class="main srchp" id="contenu" tabindex="-1">
+    <div class="phead"><div><span class="eyebrow">Recherche</span><h1>Rechercher dans le comparateur</h1>
+      <p class="muted">Un sujet, une mesure ou un nom. La recherche porte sur les ${totalAnswered()} questions et sur toutes les réponses des candidats, accents ou non.</p></div></div>
+    <form class="srch" role="search" data-srch>
+      <label class="vh" for="sq">Rechercher</label>
+      <input id="sq" type="search" value="${esc(srchQ)}" placeholder="Ex. : retraites, 49.3, nucléaire" autocomplete="off" enterkeyhint="search">
+      <label class="pick"><span class="muted">Candidat</span><select data-srchc aria-label="Limiter à un candidat"><option value="">Tous les candidats</option>${byName.map(c => `<option value="${c.id}"${c.id === srchC ? " selected" : ""}>${esc(c.nom)}</option>`).join("")}</select></label>
+    </form>
+    <div class="sres" id="sres">${searchResults()}</div>
+  </main></div>
+  ${footer()}`;
+}
+let srchT;
+document.addEventListener("input", (e) => {
+  if (e.target.id !== "sq") return;
+  srchQ = e.target.value;
+  clearTimeout(srchT);
+  srchT = setTimeout(() => { history.replaceState(null, "", "#recherche" + (srchQ.trim() ? "/" + encodeURIComponent(srchQ.trim()) : "")); const r = $("#sres"); if (r) r.innerHTML = searchResults(); }, 150);
+});
+document.addEventListener("change", (e) => {
+  if (!e.target.matches("[data-srchc]")) return;
+  srchC = e.target.value; const r = $("#sres"); if (r) r.innerHTML = searchResults();
+});
+document.addEventListener("submit", (e) => {
+  const f = e.target;
+  if (f.matches("[data-srch]")) { e.preventDefault(); clearTimeout(srchT); srchQ = $("#sq").value; const r = $("#sres"); if (r) r.innerHTML = searchResults(); $("#sq").blur(); return; }
+  if (f.matches("[data-srchgo]")) { e.preventDefault(); const q = f.querySelector("input").value.trim(); location.hash = "recherche" + (q ? "/" + encodeURIComponent(q) : ""); }
+});
+
 render();
 </script>
 </body>
