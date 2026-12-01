@@ -7,7 +7,7 @@ const js = html.slice(html.lastIndexOf("<script>") + 8, html.lastIndexOf("</scri
 /* Le navigateur est remplacé par un objet factice qui accepte tout */
 const dummy = new Proxy(function(){}, {get: (t, k) => k === Symbol.toPrimitive ? () => "" : k === "then" ? undefined : dummy, apply: () => dummy, construct: () => dummy});
 const names = ["document", "window", "location", "localStorage", "sessionStorage", "history", "navigator", "addEventListener", "matchMedia", "MutationObserver", "NodeFilter", "innerWidth", "innerHeight", "scrollTo"];
-const run = new Function(...names, js + "\nreturn {UPDATED, CANDIDATS, THEMES, QUESTIONS, POSITIONS, NOTES, FAISABILITE, REPERES, AXES, QCM, COURT, noteSur10, noteMot, isOld, noPos};");
+const run = new Function(...names, js + "\nreturn {UPDATED, CANDIDATS, THEMES, QUESTIONS, POSITIONS, NOTES, FAISABILITE, REPERES, AXES, QCM, QCM1, COURT, noteSur10, noteMot, isOld, noPos};");
 const D = run(...names.map(() => dummy));
 
 const SITE = "https://llilian7.github.io/presidentielle-2027/";
@@ -36,8 +36,10 @@ const data = {
   candidats: D.CANDIDATS.map(c => ({id: c.id, nom: c.nom, ...(c.tri ? {tri: c.tri} : {}), parti: c.parti, statut: c.statut, url: `${SITE}#candidat-${c.id}`})),
   themes, reponses, points_de_comparaison: points,
   questionnaire: {
-    methode: "Chaque question propose des réponses rangées d'un bout à l'autre (indice 0 = première réponse). positions : indice de la réponse la plus proche des positions 2027 du candidat publiées sur le site (x.5 = entre deux réponses) ; candidat absent = pas de position connue.",
-    questions: D.QCM.map(q => ({id: q.id, theme: q.t, question: q.k, intitule: q.q, repere: q.x || null, reponses: q.o.map(([libelle, explication]) => ({libelle, explication})), version_courte: !!q.c, positions: q.p}))
+    methode: "Trois questionnaires. Rapide : affirmations, positions de 2 (d'accord) à -2 (pas d'accord). Complet : chaque question propose des réponses rangées d'un bout à l'autre (indice 0 = première réponse). positions : indice de la réponse la plus proche des positions 2027 du candidat publiées sur le site (x.5 = entre deux réponses) ; candidat absent = pas de position connue. Approfondi : mesures concrètes, avec les candidats qui les défendent ou les rejettent explicitement.",
+    questions: D.QCM.map(q => ({id: q.id, theme: q.t, question: q.k, intitule: q.q, repere: q.x || null, reponses: q.o.map(([libelle, explication]) => ({libelle, explication})), positions: q.p,
+      mesures: (q.m || []).map(x => ({mesure: x.l, defendue_par: Object.keys(x.p).filter(c => x.p[c] === 1), rejetee_par: Object.keys(x.p).filter(c => x.p[c] === 0), ...(x.k !== undefined ? {question_source: x.k} : {})}))})),
+    rapide: (D.QCM1 || []).map(q => ({id: q.id, theme: q.t, question: q.k, affirmation: q.q, positions: q.p}))
   }
 };
 fs.mkdirSync(out, {recursive: true});
