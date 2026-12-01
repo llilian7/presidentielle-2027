@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Les mêmes questions à chaque candidat à la présidentielle 2027 : réponses courtes, chiffres, mesures expliquées, sources et faisabilité.">
+<link rel="canonical" href="https://llilian7.github.io/presidentielle-2027/">
 <meta property="og:title" content="Comparateur Présidentielle 2027">
 <meta property="og:description" content="Les mêmes questions à chaque candidat : réponses, mesures, sources et faisabilité.">
 <meta property="og:type" content="website">
@@ -11,6 +12,7 @@
 <meta property="og:image" content="https://llilian7.github.io/presidentielle-2027/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#264a6e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23264a6e%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-size=%2211%22 font-family=%22sans-serif%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3E2027%3C/text%3E%3C/svg%3E">
@@ -1451,6 +1453,7 @@ function home(){
 
 /* Journal public et daté des corrections */
 const JOURNAL = [
+  {date: "1er décembre 2026", texte: "Chaque thème, chaque candidat et chaque duel a maintenant sa propre adresse (par exemple /themes/sante/ ou /duels/le-pen-et-melenchon/), avec son titre et son image d'aperçu, pour être trouvé par les moteurs de recherche et partagé. Les données du site sont téléchargeables en JSON et en CSV sous Licence Ouverte 2.0."},
   {date: "1er décembre 2026", texte: "Nouveautés du site : duel entre deux candidats sur tous les thèmes, avec un filtre (ils s'opposent, ils sont d'accord, un seul se prononce) ; page « Ce que coûtent les programmes » (chiffrage annoncé par chaque candidat et propositions de plus de 1 Md€ par an sans financement complet) ; résultat du questionnaire thème par thème ; bouton Imprimer sur les fiches, les thèmes et les duels ; définition des sigles (OQTF, 49.3, AME…) au survol ou au toucher."},
   {date: "1er décembre 2026", texte: "Tableau « Avancement de la collecte » refait : pour chaque candidat et chaque thème, le nombre de réponses pour 2027 et le nombre de réponses notées, au lieu du nombre de questions renseignées (qui comptait aussi les positions anciennes et les questions sans réponse connue). Une colonne Total a été ajoutée."},
   {date: "1er décembre 2026", texte: "Nouveautés du site : une recherche dans toutes les questions et réponses (loupe en haut de page) ; un lien « Signaler une erreur » sous chaque réponse ; le résultat du questionnaire peut être partagé par un lien ; à chaque visite, les réponses ajoutées ou modifiées depuis la précédente sont signalées."},
@@ -1487,6 +1490,7 @@ const JOURNAL = [
 function footer(){
   return `<footer>
     <p><b>Qui est suivi ?</b> Tout candidat qui remplit l'un de ces critères : au moins 3 % dans deux sondages récents d'instituts différents ; soutien d'un parti ayant un groupe à l'Assemblée nationale ou un élu au Parlement européen ; parti qualifié à la présidentielle de 2022. La liste sera remplacée par la liste officielle du Conseil constitutionnel en mars 2027.</p>
+    <p><b>Données ouvertes.</b> Toutes les réponses, notes, sources et points de comparaison sont téléchargeables, sous Licence Ouverte 2.0 (Etalab) : <a href="${SITE}donnees/comparateur-presidentielle-2027.json">fichier JSON complet</a> · <a href="${SITE}donnees/reponses.csv">tableau CSV des réponses</a>. Les citations restent la propriété de leurs auteurs.</p>
     <p><b>D'où viennent les positions ?</b> Programmes officiels, discours et votes au Parlement, chacun avec son lien et sa date. Mise à jour : ${UPDATED}.</p>
     <details><summary><b>Journal des modifications</b></summary><ul class="journal">${JOURNAL.map(j => `<li>${journalNew(j) ? `<span class="nouv-b">Nouveau</span> ` : ""}<b>${esc(j.date)}</b> : ${esc(j.texte)}</li>`).join("")}</ul></details>
   </footer>`;
@@ -2870,6 +2874,7 @@ document.addEventListener("click", (e) => { const g = e.target.closest?.("abbr.g
 addEventListener("scroll", glHide, {passive: true});
 new MutationObserver(() => glossify(document.getElementById("app"))).observe(document.getElementById("app"), {childList: true, subtree: true});
 
+if (!location.hash && window.ROUTE) history.replaceState(null, "", "#" + window.ROUTE);
 document.addEventListener("change", (e) => { if (e.target.matches("[data-duelwith]") && e.target.value) location.hash = `duel/${e.target.dataset.duelwith}/${e.target.value}`; });
 render();
 </script>
