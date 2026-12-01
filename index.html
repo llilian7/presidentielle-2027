@@ -741,6 +741,27 @@ details.fxmore{border-top:1px solid var(--line);padding-top:10px}
 .meta-row .report{color:var(--muted)}
 .qres-share{display:grid;gap:6px}
 @media (max-width:440px){.srch-btn{width:28px;height:32px}.srch-btn svg{width:17px;height:17px}.topbar-in{column-gap:4px}}
+
+/* Avancement de la collecte : réponses pour 2027 et réponses notées (1er décembre 2026) */
+.matrix td a.av{display:grid;gap:1px;justify-items:center;min-width:54px;padding:5px 4px;border-radius:6px;color:var(--ink);line-height:1.2}
+.matrix td a.av b{font-variant-numeric:tabular-nums;font-size:.9rem}
+.matrix td a.av b small{font-weight:400;color:var(--muted);font-size:.74rem}
+.matrix td a.av span{font-size:.7rem;color:var(--muted);white-space:nowrap}
+.av.z3{background:color-mix(in srgb,var(--accent) 36%,var(--surface))}
+.av.z2{background:color-mix(in srgb,var(--accent) 21%,var(--surface))}
+.av.z1{background:color-mix(in srgb,var(--accent) 10%,var(--surface))}
+.av.z0{background:transparent;outline:1px dashed var(--line);outline-offset:-1px}
+.matrix td a.av.z0 b{color:var(--todo)}
+.matrix td a.av:hover{outline:2px solid var(--ink);outline-offset:-2px}
+.matrix .tot{border-left:1px solid var(--line)}
+.matrix thead th.tot{color:var(--ink)}
+.avleg{display:grid;gap:8px;font-size:.88rem;color:var(--muted);margin:10px 0}
+.avleg p{max-width:90ch}
+.avkey{display:flex;flex-wrap:wrap;gap:6px 16px}
+.avkey span{display:inline-flex;align-items:center;gap:6px}
+#tableau>details,#tableau .scroll{min-width:0;max-width:100%}
+.avkey i{display:inline-block;width:18px;height:14px;border-radius:4px;box-shadow:inset 0 0 0 1px var(--line)}
+.matrix:has(.av) td{padding:6px 3px}
 </style>
 </head>
 <body>
@@ -1343,9 +1364,16 @@ function home(){
       <span class="mono" aria-hidden="true">${initials(c.nom)}</span>
       <span class="who"><b>${esc(c.nom)}</b><small>${esc(c.parti)}</small></span>
     </a>`).join("");
-  const head = THEMES.map(t => `<th scope="col"><a href="#theme-${t.id}">${esc(t.nom)}</a></th>`).join("");
-  const rows = list().map(c => `<tr><th scope="row"><a href="#candidat-${c.id}">${esc(c.nom)}</a></th>${
-    THEMES.map(t => { const f = filled(c.id, t.id); return `<td><a class="${f ? "has" : ""}" href="#theme-${t.id}" title="${esc(c.nom)} · ${esc(t.nom)}">${f}/${t.sa.length}</a></td>`; }).join("")}</tr>`).join("");
+  /* Avancement : pour chaque candidat et chaque thème, réponses pour 2027, positions anciennes, sans réponse connue, et réponses notées */
+  const avc = (c, t) => { const r = {q: answered(t).length, r: 0, o: 0, u: 0, n: 0};
+    answered(t).forEach(k => { const p = POSITIONS[c.id]?.[t.id]?.[k]; if (noPos(p)) r.u++; else if (isOld(p)) r.o++; else { r.r++; if (scoreOf(c.id, t.id, k) !== null) r.n++; } });
+    return r; };
+  const niv = (a) => !a.q ? "" : a.r === 0 ? "z0" : a.r * 3 < a.q ? "z1" : a.r * 3 < a.q * 2 ? "z2" : "z3";
+  const cell = (c, t, a, href) => `<td><a class="av ${niv(a)}" href="${href}" title="${esc(c ? c.nom + " · " : "")}${esc(t ? t.nom : "Tous les thèmes")} : ${plur(a.r, "réponse", "réponses")} pour 2027 sur ${a.q}${a.o ? `, ${plur(a.o, "position ancienne", "positions anciennes")}` : ""}, ${a.u} sans réponse connue ; ${plur(a.n, "réponse notée", "réponses notées")}"><b>${a.r}<small>/${a.q}</small></b><span>${a.n ? plur(a.n, "notée", "notées") : "aucune notée"}</span></a></td>`;
+  const sum = (L) => L.reduce((x, a) => ({q: x.q + a.q, r: x.r + a.r, o: x.o + a.o, u: x.u + a.u, n: x.n + a.n}), {q: 0, r: 0, o: 0, u: 0, n: 0});
+  const head = THEMES.map(t => `<th scope="col"><a href="#theme-${t.id}">${esc(t.nom)}</a></th>`).join("") + `<th scope="col" class="tot">Total</th>`;
+  const rows = list().map(c => { const as = THEMES.map(t => avc(c, t));
+    return `<tr><th scope="row"><a href="#candidat-${c.id}">${esc(c.nom)}</a></th>${THEMES.map((t, i) => cell(c, t, as[i], `#candidat-${c.id}`)).join("")}${cell(c, null, sum(as), `#candidat-${c.id}`).replace("<td>", '<td class="tot">')}</tr>`; }).join("");
 
   return `${topbar("home")}
   <div class="shell full"><main class="main" id="contenu" tabindex="-1">
@@ -1380,7 +1408,9 @@ function home(){
     </section>
 
     <section class="hsec" id="tableau" aria-labelledby="h-tab">
-      <details class="adv"><summary><div><h2 id="h-tab">Avancement de la collecte</h2><p class="muted">Questions renseignées pour chaque candidat, thème par thème.</p></div></summary>
+      <details class="adv"><summary><div><h2 id="h-tab">Avancement de la collecte</h2><p class="muted">Pour chaque candidat et chaque thème : combien de questions ont une réponse pour 2027, et combien de ces réponses sont notées.</p></div></summary>
+      <div class="avleg"><p>Dans chaque case, le grand chiffre compte les réponses pour 2027 sur le nombre de questions du thème ; dessous, celles qui ont une note de faisabilité. Une réponse peut rester sans note si elle est trop vague, déjà décidée, ou si elle ne contient pas de proposition. Les positions anciennes (avant 2026) ne sont comptées ni comme réponses ni comme notes. Sur ordinateur, survolez une case pour le détail ; un clic ouvre la fiche du candidat.</p>
+        <p class="avkey" aria-hidden="true"><span><i class="av z3"></i>Deux tiers ou plus</span><span><i class="av z2"></i>Entre un et deux tiers</span><span><i class="av z1"></i>Moins d'un tiers</span><span><i class="av z0"></i>Aucune réponse pour 2027</span></p></div>
       <div class="scroll"><table class="matrix"><thead><tr><th scope="col"><span class="eyebrow">Candidat</span></th>${head}</tr></thead><tbody>${rows}</tbody></table></div></details>
     </section>
   </main></div>
@@ -1389,6 +1419,7 @@ function home(){
 
 /* Journal public et daté des corrections */
 const JOURNAL = [
+  {date: "1er décembre 2026", texte: "Tableau « Avancement de la collecte » refait : pour chaque candidat et chaque thème, le nombre de réponses pour 2027 et le nombre de réponses notées, au lieu du nombre de questions renseignées (qui comptait aussi les positions anciennes et les questions sans réponse connue). Une colonne Total a été ajoutée."},
   {date: "1er décembre 2026", texte: "Nouveautés du site : une recherche dans toutes les questions et réponses (loupe en haut de page) ; un lien « Signaler une erreur » sous chaque réponse ; le résultat du questionnaire peut être partagé par un lien ; à chaque visite, les réponses ajoutées ou modifiées depuis la précédente sont signalées."},
   {date: "30 novembre 2026", texte: "Nouveau questionnaire « De quel candidat êtes-vous le plus proche ? » : 20 affirmations en version courte, 31 en version longue, tirées des questions du site. La position de chaque candidat est codée à partir de ses réponses pour 2027 ; un candidat sans position connue n'est jamais compté comme opposé. Méthode et détail de chaque codage sur la page du questionnaire."},
   {date: "30 novembre 2026", texte: "Fiches candidat : une note signale les candidats qui ont une réponse pour 2027 sur moins de la moitié des questions, car tous n'ont pas encore publié de programme complet. Chaque page a son propre titre d'onglet, et un lien « Aller au contenu » permet de passer le menu au clavier. Retraite de Bruno Retailleau : page « Retraites » de son programme ajoutée aux sources ; l'adresse courte de sa mesure n°108 est bien la sienne."},
