@@ -66481,7 +66481,7 @@
   }
  ],
  "questionnaire": {
-  "methode": "Trois questionnaires. Rapide : affirmations, positions de 2 (d'accord) à -2 (pas d'accord). Complet : chaque question propose des réponses rangées d'un bout à l'autre (indice 0 = première réponse). positions : indice de la réponse la plus proche des positions 2027 du candidat publiées sur le site (x.5 = entre deux réponses) ; candidat absent = pas de position connue. Approfondi : mesures concrètes, avec les candidats qui les défendent ou les rejettent explicitement.",
+  "methode": "Trois questionnaires. Rapide : affirmations, positions de 2 (d'accord) à -2 (pas d'accord). Complet et approfondi : chaque question propose des réponses rangées d'un bout à l'autre (indice 0 = première réponse). positions : indice de la réponse la plus proche des positions 2027 du candidat publiées sur le site (x.5 = entre deux réponses) ; candidat absent = pas de position connue. Approfondi : parcours thème par thème, chaque question précédée d'une fiche de faits sourcés.",
   "questions": [
    {
     "id": "ec-croissance",
@@ -66521,82 +66521,7 @@
      "melenchon": 3,
      "roussel": 3,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Baisser la dépense publique de plus de 100 Md€ par an d'ici 2032",
-      "defendue_par": [
-       "le-pen",
-       "lisnard",
-       "retailleau",
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Investir 200 Md€ d'argent public dans la transition écologique et l'industrie",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Planifier l'économie : l'État oriente la production selon les besoins et l'écologie",
-      "defendue_par": [
-       "melenchon",
-       "tondelier",
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un État stratège qui planifie seulement quelques secteurs clés (IA, énergie, défense)",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Garantir aux entreprises des impôts et des règles stables pendant plusieurs années",
-      "defendue_par": [
-       "attal",
-       "philippe",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer massivement des normes et des réglementations",
-      "defendue_par": [
-       "lisnard",
-       "zemmour",
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Basculer une grande partie des cotisations vers la CSG ou la TVA",
-      "defendue_par": [
-       "villepin",
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Ne plus faire de la croissance du PIB l'objectif principal",
-      "defendue_par": [
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Prendre sur les profits pour garantir à chacun au moins 2 200 € net par mois",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "ec-commerce",
@@ -66635,75 +66560,7 @@
      "dupont-aignan": 3,
      "melenchon": 3,
      "roussel": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Réserver les achats publics aux entreprises qui produisent en France",
-      "defendue_par": [
-       "dupont-aignan",
-       "le-pen",
-       "roussel"
-      ],
-      "rejetee_par": [
-       "arthaud"
-      ]
-     },
-     {
-      "mesure": "Réserver les achats publics européens aux productions européennes",
-      "defendue_par": [
-       "glucksmann",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Suspendre ou renégocier les accords de libre-échange",
-      "defendue_par": [
-       "melenchon",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Refuser l'accord de libre-échange avec le Mercosur",
-      "defendue_par": [
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une taxe carbone aux frontières de l'Europe, élargie à plus de produits",
-      "defendue_par": [
-       "philippe",
-       "retailleau",
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Imposer à la Chine des transferts de technologie et des quotas de production",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Contrôler physiquement beaucoup plus de produits importés",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des droits de douane nationaux contre la concurrence déloyale",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": [
-       "arthaud"
-      ]
-     }
-    ]
+    }
    },
    {
     "id": "ec-nationalisations",
@@ -66738,66 +66595,7 @@
      "melenchon": 2,
      "roussel": 3,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Renationaliser les autoroutes",
-      "defendue_par": [
-       "tondelier",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Rétablir le monopole public d'EDF sur l'électricité",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Revenir sur la privatisation des aéroports et de la Française des jeux",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Nationaliser des groupes stratégiques ou des banques (TotalEnergies, ArcelorMittal…)",
-      "defendue_par": [
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Exproprier sans indemnité les grands groupes",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Privatiser des agences de l'État, comme France Travail",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Confier au privé une partie du fonctionnement de l'État (immobilier, informatique)",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Privatiser une partie de l'audiovisuel public",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "ec-prix",
@@ -66834,75 +66632,7 @@
      "villepin": 2,
      "roussel": 2,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Bloquer les prix de l'alimentation, de l'énergie et des carburants",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Baisser la TVA sur l'électricité, le gaz ou les carburants à 5,5 %",
-      "defendue_par": [
-       "le-pen",
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer les certificats d'économies d'énergie ajoutés au prix de l'essence ou de l'électricité",
-      "defendue_par": [
-       "dupont-aignan",
-       "roussel",
-       "retailleau"
-      ],
-      "rejetee_par": [
-       "philippe"
-      ]
-     },
-     {
-      "mesure": "Fixer le prix de l'électricité sur son coût de production en France",
-      "defendue_par": [
-       "retailleau",
-       "villepin",
-       "dupont-aignan",
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une TVA nulle sur des produits de première nécessité",
-      "defendue_par": [
-       "dupont-aignan",
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des chèques énergie plus gros, réservés aux ménages modestes et moyens",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Aider à changer de chauffage ou de voiture plutôt que baisser les taxes",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Indexer salaires, pensions et allocations sur les prix",
-      "defendue_par": [
-       "arthaud",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "tr-salaires",
@@ -66942,80 +66672,7 @@
      "melenchon": 3,
      "roussel": 3,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Porter le SMIC à environ 1 700 € net (ou 2 000 € brut)",
-      "defendue_par": [
-       "glucksmann",
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Au moins 2 200 € net par mois pour tous",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Indexer tous les salaires sur l'inflation",
-      "defendue_par": [
-       "melenchon",
-       "arthaud",
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Baisser les cotisations des salariés pour augmenter le net",
-      "defendue_par": [
-       "attal",
-       "dupont-aignan",
-       "lisnard",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer la CSG des actifs",
-      "defendue_par": [
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Exonérer de cotisations les entreprises qui augmentent les salaires de 10 %",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Basculer des cotisations vers la CSG",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Limiter l'écart des salaires de 1 à 20 dans une entreprise",
-      "defendue_par": [
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Laisser les partenaires sociaux fixer la hausse du SMIC",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "tr-temps",
@@ -67055,63 +66712,7 @@
      "tondelier": 3,
      "melenchon": 3.5,
      "arthaud": 4
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer la durée légale de 35 heures : chaque entreprise fixe la sienne par accord",
-      "defendue_par": [
-       "philippe",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Exonérer de cotisations les heures supplémentaires",
-      "defendue_par": [
-       "philippe",
-       "dupont-aignan",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer le plafond d'heures supplémentaires",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Encourager la semaine de quatre jours",
-      "defendue_par": [
-       "attal",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "32 heures sans perte de salaire dans les métiers pénibles ou de nuit",
-      "defendue_par": [
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une sixième semaine de congés payés pour tous",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Réduire le temps de travail de tous sans perte de salaire",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "tr-chomage",
@@ -67143,62 +66744,7 @@
      "attal": 1,
      "tondelier": 3,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Réduire la durée d'indemnisation à 12 mois (au lieu de 18) pour les moins de 50 ans",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Plafonner les allocations chômage les plus élevées et les rendre plus vite dégressives",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Arrêter l'indemnisation après des offres d'emploi refusées",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Limiter l'indemnisation après une rupture conventionnelle",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Durcir l'assurance-chômage pour économiser environ 5 Md€",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": [
-       "tondelier"
-      ]
-     },
-     {
-      "mesure": "Annuler les réformes de l'assurance-chômage faites depuis 2017",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Indemniser dès le premier jour après la fin du contrat",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "tr-emploi",
@@ -67233,67 +66779,7 @@
      "lisnard": 1,
      "melenchon": 2,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Un emploi garanti au SMIC pour tout chômeur de longue durée",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer les 15 heures d'activité demandées aux allocataires du RSA",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Exonérer de cotisations l'embauche de jeunes ou de chômeurs de longue durée",
-      "defendue_par": [
-       "dupont-aignan",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Exonérer de cotisations les seniors qui continuent à travailler",
-      "defendue_par": [
-       "le-pen",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un contrat de travail unique qui fusionne CDI et CDD",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Limiter les contrats précaires à 5 à 10 % des effectifs",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Plafonner l'ensemble des aides sociales à 70 % du SMIC",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Répartir le travail entre tous, sans perte de salaire",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "bu-depenses",
@@ -67333,77 +66819,7 @@
      "melenchon": 3,
      "roussel": 3,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Plus de 140 Md€ d'économies par an d'ici 2032",
-      "defendue_par": [
-       "le-pen",
-       "lisnard",
-       "philippe",
-       "retailleau",
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Geler toutes les prestations sociales pendant un an (sauf petites retraites)",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer ou fusionner des agences de l'État",
-      "defendue_par": [
-       "philippe",
-       "retailleau",
-       "dupont-aignan",
-       "zemmour",
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Réduire la contribution de la France au budget européen",
-      "defendue_par": [
-       "le-pen",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Économiser sur les dépenses liées à l'immigration",
-      "defendue_par": [
-       "le-pen",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Augmenter fortement l'investissement public (plusieurs centaines de milliards)",
-      "defendue_par": [
-       "glucksmann",
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Augmenter les dépenses des ministères et des services publics de plus de 80 Md€",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Dépenser moins pour l'armée et plus pour les hôpitaux et les écoles",
-      "defendue_par": [
-       "arthaud",
-       "roussel"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "bu-dette",
@@ -67443,68 +66859,7 @@
      "melenchon": 3,
      "roussel": 3,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Revenir sous 3 % de déficit en 2030 ou 2031",
-      "defendue_par": [
-       "le-pen",
-       "retailleau",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Inscrire une règle d'or budgétaire dans la Constitution",
-      "defendue_par": [
-       "le-pen",
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Revenir à zéro déficit en dix ans",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Stabiliser la dette sans objectif de déficit chiffré",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire emprunter l'État auprès de la Banque de France",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire annuler par la Banque centrale européenne une partie de la dette",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Accepter plus de dette pour investir",
-      "defendue_par": [
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire payer la dette aux plus riches plutôt qu'aux services publics",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "bu-patrimoine",
@@ -67545,79 +66900,7 @@
      "tondelier": 3,
      "villepin": 3,
      "melenchon": 4
-    },
-    "mesures": [
-     {
-      "mesure": "Rétablir un impôt sur la fortune (ISF)",
-      "defendue_par": [
-       "roussel",
-       "tondelier",
-       "villepin",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un impôt minimum de 2 % sur les patrimoines de plus de 100 M€ (taxe Zucman)",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 M€",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Remplacer l'impôt sur la fortune immobilière par un impôt sur la fortune financière",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Taxer davantage les très gros héritages",
-      "defendue_par": [
-       "glucksmann",
-       "tondelier",
-       "villepin",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Plafonner l'héritage (par exemple à 12 M€ par personne)",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer les droits de succession",
-      "defendue_par": [
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Exonérer la résidence principale des droits de succession",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Doubler les montants qu'on peut donner à ses enfants sans impôt",
-      "defendue_par": [
-       "philippe",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "bu-entreprises",
@@ -67657,69 +66940,7 @@
      "roussel": 2,
      "melenchon": 3,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer ou diviser par deux les impôts de production",
-      "defendue_par": [
-       "zemmour",
-       "lisnard",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Baisser les impôts de production en supprimant autant d'aides aux entreprises",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Rendre environ 40 Md€ aux entreprises (cotisations et impôts de production)",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Taxer davantage les rachats d'actions",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Taxer les superprofits des groupes pétroliers et gaziers",
-      "defendue_par": [
-       "glucksmann",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Conditionner les aides publiques aux entreprises à des critères sociaux et écologiques",
-      "defendue_par": [
-       "roussel",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un impôt sur les sociétés progressif, plus lourd pour les grands groupes",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Confisquer les profits des grands groupes",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "bu-fonctionnaires",
@@ -67754,73 +66975,7 @@
      "lisnard": 1,
      "villepin": 2,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer 800 000 postes de fonctionnaires",
-      "defendue_par": [
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Ne pas remplacer 400 000 départs à la retraite en cinq ans",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer 250 000 postes, surtout dans les fonctions de bureau, grâce à l'IA",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer 100 000 postes de l'État, en épargnant école, armée, justice et police",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Réserver le statut de fonctionnaire aux missions régaliennes",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Augmenter le point d'indice des fonctionnaires de 10 %",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Indexer le salaire des fonctionnaires sur l'inflation",
-      "defendue_par": [
-       "dupont-aignan",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Stabiliser le nombre de fonctionnaires en redéployant vers le terrain",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Embaucher des centaines de milliers d'agents dans les hôpitaux, les écoles, les Ehpad",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "so-retraites",
@@ -67860,87 +67015,7 @@
      "tondelier": 3,
      "glucksmann": 3,
      "melenchon": 4
-    },
-    "mesures": [
-     {
-      "mesure": "Porter l'âge de départ à 65 ans",
-      "defendue_par": [
-       "philippe",
-       "lisnard",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer l'âge légal : partir selon sa durée de cotisation, avec décote et surcote",
-      "defendue_par": [
-       "attal",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un système de retraite par points",
-      "defendue_par": [
-       "attal",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Ajouter une part de retraite par capitalisation",
-      "defendue_par": [
-       "philippe",
-       "lisnard",
-       "retailleau",
-       "attal",
-       "villepin",
-       "le-pen"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Revenir à 62 ans",
-      "defendue_par": [
-       "le-pen",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Partir plus tôt selon la pénibilité de son métier",
-      "defendue_par": [
-       "glucksmann",
-       "tondelier",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Revenir à 60 ans avec 40 années de cotisation",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Indexer les pensions sur les prix",
-      "defendue_par": [
-       "dupont-aignan",
-       "arthaud"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Aucune pension sous 2 200 € net",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "so-etrangers",
@@ -67977,69 +67052,7 @@
      "roussel": 3,
      "melenchon": 3,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Réserver en priorité aux Français certaines prestations sociales (« priorité nationale »)",
-      "defendue_par": [
-       "le-pen",
-       "zemmour"
-      ],
-      "rejetee_par": [
-       "glucksmann",
-       "roussel",
-       "melenchon",
-       "arthaud"
-      ]
-     },
-     {
-      "mesure": "Réserver en priorité aux Français les logements sociaux",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": [
-       "glucksmann",
-       "roussel"
-      ]
-     },
-     {
-      "mesure": "Cinq ans de résidence avant les aides non contributives",
-      "defendue_par": [
-       "dupont-aignan",
-       "lisnard",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Inscrire ce délai dans la Constitution",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Aligner les aides versées aux étrangers sur la moyenne européenne",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Retirer les aides sociales aux étrangers condamnés",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Renvoyer les étrangers qui vivent uniquement des aides sociales",
-      "defendue_par": [
-       "zemmour"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "so-rsa",
@@ -68072,58 +67085,7 @@
      "attal": 1,
      "melenchon": 3,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Fusionner les aides sociales et les plafonner à 70 % du SMIC",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Limiter la durée pendant laquelle on touche le RSA",
-      "defendue_par": [
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Réduire de 30 % le nombre d'allocataires du RSA",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Payer une partie du salaire des allocataires du RSA embauchés (« charges négatives »)",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Remplacer le RSA par un revenu au seuil de pauvreté, versé automatiquement",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer les 15 heures d'activité demandées aux allocataires",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Aucun revenu sous 2 200 € net",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "so-logement",
@@ -68153,92 +67115,7 @@
      "villepin": 1,
      "melenchon": 1.5,
      "tondelier": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer l'encadrement des loyers",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": [
-       "tondelier"
-      ]
-     },
-     {
-      "mesure": "Supprimer l'obligation pour les communes d'avoir 20 à 25 % de logements sociaux",
-      "defendue_par": [
-       "lisnard",
-       "le-pen"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Porter cette obligation à 30 %",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Suspendre l'interdiction de louer les logements mal isolés (passoires thermiques)",
-      "defendue_par": [
-       "philippe",
-       "dupont-aignan"
-      ],
-      "rejetee_par": [
-       "tondelier"
-      ]
-     },
-     {
-      "mesure": "Construire 400 000 à 500 000 logements par an",
-      "defendue_par": [
-       "philippe",
-       "melenchon",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Déduire des impôts les intérêts d'emprunt des familles qui achètent",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer les frais de notaire pour le premier achat avant 35 ans",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Baisser les loyers de 30 % par un encadrement renforcé",
-      "defendue_par": [
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Réquisitionner les logements vides",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Donner la priorité aux Français dans les logements sociaux",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": [
-       "glucksmann",
-       "roussel"
-      ]
-     }
-    ]
+    }
    },
    {
     "id": "sa-deserts",
@@ -68268,76 +67145,7 @@
      "philippe": 1,
      "tondelier": 2,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Garder la liberté totale d'installation des médecins",
-      "defendue_par": [
-       "attal",
-       "lisnard",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Mieux payer les actes dans les déserts médicaux",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire revenir les médecins retraités (aides, exonération d'impôt)",
-      "defendue_par": [
-       "retailleau",
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Confier plus de soins aux infirmiers, pharmaciens et kinés",
-      "defendue_par": [
-       "attal",
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Obliger chaque médecin à exercer quelques jours par an en zone sous-dotée",
-      "defendue_par": [
-       "philippe",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Conditionner l'installation en zone bien dotée au départ d'un autre médecin",
-      "defendue_par": [
-       "tondelier",
-       "melenchon"
-      ],
-      "rejetee_par": [
-       "attal",
-       "lisnard",
-       "retailleau"
-      ]
-     },
-     {
-      "mesure": "Ouvrir des centres de santé avec des médecins salariés",
-      "defendue_par": [
-       "tondelier",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Développer les maisons de santé et les équipes mobiles",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "sa-hopital",
@@ -68369,75 +67177,7 @@
      "tondelier": 2,
      "melenchon": 2,
      "arthaud": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer les agences régionales de santé (ARS)",
-      "defendue_par": [
-       "lisnard",
-       "zemmour",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Confier la direction des hôpitaux aux soignants",
-      "defendue_par": [
-       "retailleau",
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Confier la présidence des hôpitaux aux maires",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Lier une partie du financement des hôpitaux à la qualité des soins",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Donner aux hôpitaux un budget sur plusieurs années",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Sortir de la tarification à l'activité (T2A)",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Arrêter les fermetures de lits et de services pour raisons budgétaires",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Créer environ 80 000 postes à l'hôpital",
-      "defendue_par": [
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Augmenter de 10 % les salaires des soignants",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "sa-soignants",
@@ -68472,67 +67212,7 @@
      "tondelier": 2,
      "melenchon": 3,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Former environ 14 000 médecins par an",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Former 20 000 médecins par an ou doubler le nombre d'étudiants",
-      "defendue_par": [
-       "attal",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer toute limite au nombre d'étudiants en médecine",
-      "defendue_par": [
-       "zemmour",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Libérer les médecins des tâches administratives grâce à l'IA",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Recruter des assistants médicaux et des infirmiers en pratique avancée",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Recruter 100 000 soignants et médecins de plus à l'hôpital",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Fixer un nombre minimum de soignants par patient",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Payer les étudiants infirmiers au SMIC pendant leur formation",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "ed-college",
@@ -68565,78 +67245,7 @@
      "philippe": 2,
      "melenchon": 3,
      "roussel": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Un examen d'entrée en sixième",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des groupes de niveau en français et en maths",
-      "defendue_par": [
-       "attal",
-       "retailleau"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Mettre fin au collège unique",
-      "defendue_par": [
-       "retailleau",
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Orienter vers le professionnel dès la quatrième",
-      "defendue_par": [
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Le brevet obligatoire pour entrer au lycée",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un soutien scolaire gratuit pour tous",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Interdire strictement le téléphone portable au collège et au lycée",
-      "defendue_par": [
-       "philippe",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Rétablir un bac national et revenir sur la réforme du lycée",
-      "defendue_par": [
-       "melenchon",
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "École obligatoire jusqu'à 18 ans",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "ed-universite",
@@ -68669,69 +67278,7 @@
      "villepin": 1,
      "glucksmann": 2,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Laisser chaque université choisir ses étudiants",
-      "defendue_par": [
-       "philippe",
-       "retailleau"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Fermer les formations où peu d'étudiants réussissent ou trouvent un emploi",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Réformer Parcoursup avec plus de mentorat et de stages",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Remplacer Parcoursup",
-      "defendue_par": [
-       "glucksmann",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Permettre aux universités d'augmenter les frais d'inscription, payés plus tard selon les revenus",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Former 100 000 ingénieurs par an",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Université gratuite et sans sélection",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Créer 250 000 places de plus à l'université",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "ed-autorite",
@@ -68759,60 +67306,7 @@
      "attal": 0,
      "lisnard": 1,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Un barème national des sanctions scolaires",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un conseil de discipline dès l'école primaire",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une amende pour les parents d'enfants harceleurs ou absentéistes",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des internats disciplinaires",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Reconnaître le professeur comme dépositaire de l'autorité publique",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Encourager l'uniforme",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Plus de surveillants et de conseillers d'éducation contre le harcèlement",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "ed-prive",
@@ -68845,56 +67339,7 @@
      "glucksmann": 2,
      "villepin": 2,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer la carte scolaire",
-      "defendue_par": [
-       "lisnard",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un chèque-éducation : l'argent public suit l'élève, public ou privé",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des écoles publiques autonomes, qui recrutent leurs équipes",
-      "defendue_par": [
-       "philippe",
-       "retailleau",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Ne pas toucher au financement du privé sous contrat",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Conditionner l'argent public du privé à la mixité sociale",
-      "defendue_par": [
-       "glucksmann",
-       "melenchon",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer l'obligation pour les communes de financer les écoles privées (loi Carle)",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "ed-service",
@@ -68923,60 +67368,7 @@
      "philippe": 2,
      "glucksmann": 2,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Un service national obligatoire, civil ou militaire, pour tous les jeunes",
-      "defendue_par": [
-       "philippe",
-       "glucksmann",
-       "melenchon",
-       "dupont-aignan",
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un service long (neuf à dix mois)",
-      "defendue_par": [
-       "glucksmann",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un service court (un à trois mois)",
-      "defendue_par": [
-       "attal",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Payer les jeunes au SMIC pendant leur service",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Garder un volet militaire volontaire",
-      "defendue_par": [
-       "dupont-aignan",
-       "glucksmann"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Un droit au service, sans obligation, et une bourse d'autonomie de 400 € par mois",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "eco-nucleaire",
@@ -69013,72 +67405,7 @@
      "attal": 2,
      "melenchon": 3,
      "tondelier": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Construire 14 nouveaux réacteurs ou plus",
-      "defendue_par": [
-       "philippe",
-       "le-pen"
-      ],
-      "rejetee_par": [
-       "melenchon",
-       "tondelier"
-      ]
-     },
-     {
-      "mesure": "Construire les 6 réacteurs EPR2 déjà lancés",
-      "defendue_par": [
-       "retailleau",
-       "villepin"
-      ],
-      "rejetee_par": [
-       "melenchon",
-       "tondelier"
-      ]
-     },
-     {
-      "mesure": "Prolonger les centrales existantes le plus longtemps possible",
-      "defendue_par": [
-       "retailleau",
-       "lisnard",
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Relancer la recherche sur les réacteurs de 4e génération (Astrid)",
-      "defendue_par": [
-       "retailleau",
-       "roussel",
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire fixer le nombre de nouveaux réacteurs après une expertise indépendante",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Fermer progressivement les centrales nucléaires",
-      "defendue_par": [
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Abandonner le stockage des déchets nucléaires à Bure (Cigéo)",
-      "defendue_par": [
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "eco-renouvelables",
@@ -69113,64 +67440,7 @@
      "glucksmann": 2,
      "tondelier": 3,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Arrêter de construire des éoliennes et des panneaux solaires",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": [
-       "attal"
-      ]
-     },
-     {
-      "mesure": "Arrêter les subventions à l'éolien et au solaire",
-      "defendue_par": [
-       "retailleau",
-       "le-pen"
-      ],
-      "rejetee_par": [
-       "attal"
-      ]
-     },
-     {
-      "mesure": "Renoncer au prochain grand appel d'offres d'éolien en mer",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Développer le solaire sur les toits et les bâtiments agricoles",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Plus que doubler la production renouvelable d'ici 2035",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Atteindre 44 % d'électricité renouvelable en 2030",
-      "defendue_par": [
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Aller vers 100 % d'électricité renouvelable",
-      "defendue_par": [
-       "tondelier",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "eco-climat",
@@ -69206,70 +67476,7 @@
      "glucksmann": 2,
      "tondelier": 3,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Tripler le rythme de baisse des émissions d'ici 2030",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Baisser les émissions de 65 % d'ici 2033",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Inscrire une « règle verte » dans la Constitution",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Sortir des énergies fossiles par une loi de programmation",
-      "defendue_par": [
-       "glucksmann",
-       "tondelier",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Électrifier massivement les usages (voitures, chauffage)",
-      "defendue_par": [
-       "philippe",
-       "villepin",
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Retirer le principe de précaution de la Constitution",
-      "defendue_par": [
-       "retailleau",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Interdire d'aller plus loin que les normes européennes (surtransposition)",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Miser sur l'adaptation plutôt que sur les objectifs de baisse",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "eco-voiture",
@@ -69299,69 +67506,7 @@
      "glucksmann": 2,
      "tondelier": 2,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer les zones à faibles émissions (ZFE)",
-      "defendue_par": [
-       "le-pen",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Revenir sur la fin de la vente des voitures thermiques neuves en 2035",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": [
-       "tondelier"
-      ]
-     },
-     {
-      "mesure": "Baisser la TVA sur les carburants",
-      "defendue_par": [
-       "le-pen",
-       "roussel"
-      ],
-      "rejetee_par": [
-       "attal",
-       "philippe"
-      ]
-     },
-     {
-      "mesure": "Bloquer le prix de l'essence (1,60 ou 1,70 € le litre)",
-      "defendue_par": [
-       "melenchon",
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Aider de façon ciblée ceux qui dépendent de leur voiture",
-      "defendue_par": [
-       "attal",
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un leasing social d'un million de voitures électriques",
-      "defendue_par": [
-       "glucksmann",
-       "tondelier",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Limiter la vitesse sur autoroute à 110 km/h",
-      "defendue_par": [
-       "tondelier"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "eco-eau",
@@ -69391,64 +67536,7 @@
      "attal": 1,
      "melenchon": 2,
      "tondelier": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Faciliter le stockage de l'eau pour l'agriculture (retenues, bassines)",
-      "defendue_par": [
-       "retailleau",
-       "philippe"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Un moratoire sur les méga-bassines",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer la règle « zéro artificialisation nette »",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Assouplir la règle « zéro artificialisation nette »",
-      "defendue_par": [
-       "attal",
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer l'Office français de la biodiversité",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Confier l'eau à des régies publiques locales",
-      "defendue_par": [
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Interdire les polluants éternels (PFAS)",
-      "defendue_par": [
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "se-peines",
@@ -69480,79 +67568,7 @@
      "villepin": 1,
      "melenchon": 2,
      "tondelier": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Rétablir les peines planchers",
-      "defendue_par": [
-       "dupont-aignan",
-       "lisnard",
-       "philippe",
-       "retailleau",
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer les réductions de peine automatiques",
-      "defendue_par": [
-       "attal",
-       "lisnard",
-       "zemmour"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer le juge de l'application des peines",
-      "defendue_par": [
-       "attal",
-       "philippe",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des courtes peines de prison dès la première infraction",
-      "defendue_par": [
-       "philippe",
-       "lisnard",
-       "retailleau",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Construire 20 000 à 40 000 places de prison",
-      "defendue_par": [
-       "dupont-aignan",
-       "lisnard",
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Exécuter les courtes peines dans des centres à sécurité réduite ou avec un bracelet",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Pas plus de détenus que de places (régulation carcérale)",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Miser sur la prévention et la réinsertion plutôt que sur la prison",
-      "defendue_par": [
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "se-mineurs",
@@ -69580,62 +67596,7 @@
      "retailleau": 0,
      "attal": 1,
      "philippe": 1
-    },
-    "mesures": [
-     {
-      "mesure": "Abaisser la majorité pénale à 16 ans",
-      "defendue_par": [
-       "dupont-aignan",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Abaisser la majorité pénale à 15 ans",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Comparution immédiate pour les mineurs récidivistes ou dans les cas graves",
-      "defendue_par": [
-       "attal",
-       "lisnard",
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Atténuer l'« excuse de minorité » pour les actes les plus graves",
-      "defendue_par": [
-       "attal",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Lever l'excuse de minorité seulement pour le trafic de drogue",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Suspendre les aides sociales des familles de mineurs délinquants",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des internats disciplinaires fermés pour les mineurs",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "se-drogue",
@@ -69663,60 +67624,7 @@
      "lisnard": 1,
      "villepin": 1,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Un « état d'urgence » dans les zones les plus touchées par le trafic",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des amendes plus fortes pour les consommateurs",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des peines minimales de 10 ans pour les trafiquants armés",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une agence antidrogue nationale et des brigades spécialisées",
-      "defendue_par": [
-       "villepin",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Saisir l'argent et les biens des trafiquants",
-      "defendue_par": [
-       "philippe",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Légaliser le cannabis sous monopole d'État",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Généraliser les salles de consommation à moindre risque",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "se-police",
@@ -69743,47 +67651,7 @@
      "lisnard": 0,
      "melenchon": 2,
      "roussel": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Une présomption de légitime défense pour les policiers",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Permettre aux communes d'armer leur police municipale",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Interdire les lanceurs de balles de défense (LBD)",
-      "defendue_par": [
-       "melenchon",
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Interdire les pistolets à impulsion électrique et les grenades de désencerclement",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Interdire le plaquage ventral et la clé d'étranglement",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "im-niveau",
@@ -69819,71 +67687,7 @@
      "attal": 1,
      "villepin": 2,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Diviser par huit les titres de séjour",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Diviser l'immigration légale par deux",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des quotas d'immigration (par métier, par pays)",
-      "defendue_par": [
-       "attal",
-       "retailleau",
-       "philippe",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un système à points, comme au Canada",
-      "defendue_par": [
-       "retailleau",
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Diviser par deux le nombre d'étudiants étrangers ou les limiter par quotas",
-      "defendue_par": [
-       "retailleau",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Dénoncer l'accord franco-algérien de 1968",
-      "defendue_par": [
-       "lisnard",
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une loi d'objectifs annuels par catégorie, après un livre blanc",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faciliter les visas et une carte de séjour de dix ans par défaut",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "im-ame",
@@ -69918,49 +67722,7 @@
      "lisnard": 1,
      "dupont-aignan": 1,
      "melenchon": 4
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer l'AME",
-      "defendue_par": [
-       "retailleau",
-       "lisnard",
-       "dupont-aignan"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Remplacer l'AME par une aide médicale d'urgence ou des dispensaires",
-      "defendue_par": [
-       "lisnard",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Intégrer l'AME à la Sécurité sociale",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Revenir sur les restrictions d'accès à l'AME décidées en 2026",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Garantir l'AME aux demandeurs d'asile",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "im-sol",
@@ -69993,65 +67755,7 @@
      "philippe": 1,
      "lisnard": 1,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer le droit du sol",
-      "defendue_par": [
-       "dupont-aignan",
-       "retailleau",
-       "le-pen"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Le faire par référendum",
-      "defendue_par": [
-       "dupont-aignan",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Mettre fin à l'automaticité : la nationalité doit être demandée",
-      "defendue_par": [
-       "philippe",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Suspendre le droit du sol à Mayotte",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Exiger dix ans de résidence (au lieu de cinq) pour être naturalisé",
-      "defendue_par": [
-       "dupont-aignan",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un droit du sol intégral dès la naissance",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Le droit de vote des étrangers aux élections locales",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "im-regularisations",
@@ -70084,56 +67788,7 @@
      "tondelier": 2,
      "melenchon": 2,
      "arthaud": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Interdire toute régularisation des sans-papiers",
-      "defendue_par": [
-       "dupont-aignan",
-       "retailleau"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Supprimer la régularisation pour les métiers en tension",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Interdire les régularisations massives par un verrou européen",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Régulariser les sans-papiers qui travaillent",
-      "defendue_par": [
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Régulariser les parents d'enfants scolarisés",
-      "defendue_par": [
-       "melenchon",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Régulariser tous les sans-papiers",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "im-frontieres",
@@ -70169,60 +67824,7 @@
      "philippe": 2,
      "melenchon": 3,
      "arthaud": 4
-    },
-    "mesures": [
-     {
-      "mesure": "Sortir de l'espace Schengen",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des contrôles permanents aux frontières avec nos voisins",
-      "defendue_par": [
-       "retailleau",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Retenir les demandeurs d'asile à la frontière",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Ramener les migrants secourus en mer à leur point de départ",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des sanctions européennes contre les passeurs",
-      "defendue_par": [
-       "philippe",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Refuser d'appliquer le pacte européen sur la migration et l'asile",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Liberté de circulation et d'installation pour tous",
-      "defendue_par": [
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "soc-findevie",
@@ -70248,43 +67850,7 @@
      "dupont-aignan": 0,
      "retailleau": 0,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Abroger la loi sur l'aide à mourir",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Un référendum sur l'aide à mourir",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Inscrire le droit de mourir dans la dignité dans la Constitution",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": [
-       "dupont-aignan"
-      ]
-     },
-     {
-      "mesure": "Développer fortement les soins palliatifs",
-      "defendue_par": [
-       "villepin",
-       "dupont-aignan",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "soc-voile",
@@ -70310,38 +67876,7 @@
      "le-pen": 0,
      "lisnard": 1,
      "dupont-aignan": 1
-    },
-    "mesures": [
-     {
-      "mesure": "Interdire le voile dans tout l'espace public, avec une amende",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Interdire le voile à l'université",
-      "defendue_par": [
-       "lisnard",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Interdire les signes religieux à l'hôpital et en entreprise",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une loi contre les idéologies islamistes soumise à référendum",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "soc-audiovisuel",
@@ -70367,52 +67902,7 @@
      "dupont-aignan": 0,
      "villepin": 1,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Réduire l'audiovisuel public à deux chaînes de télé et deux radios",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Diviser son budget par deux",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Le financer par une part fixe de l'impôt sur le revenu",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une redevance progressive dédiée",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une loi contre la concentration des médias privés",
-      "defendue_par": [
-       "melenchon",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire élire par le Parlement les présidents de l'audiovisuel public",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "te-organisation",
@@ -70443,69 +67933,7 @@
      "philippe": 1,
      "villepin": 1,
      "melenchon": 1
-    },
-    "mesures": [
-     {
-      "mesure": "Supprimer un échelon de collectivités",
-      "defendue_par": [
-       "attal",
-       "dupont-aignan",
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer les conseils régionaux",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Remplacer départements et régions par 40 à 50 provinces",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un même élu pour le département et la région",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Rendre l'adhésion aux intercommunalités facultative",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer les métropoles",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Donner plus de pouvoirs aux maires",
-      "defendue_par": [
-       "attal",
-       "philippe",
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un délégué de l'État dédié à chaque commune",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "te-finances",
@@ -70536,61 +67964,7 @@
      "dupont-aignan": 2,
      "melenchon": 2,
      "roussel": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Imposer des économies aux collectivités (8 à 10 Md€)",
-      "defendue_par": [
-       "le-pen",
-       "retailleau"
-      ],
-      "rejetee_par": [
-       "roussel"
-      ]
-     },
-     {
-      "mesure": "Donner aux communes la TVA des logements neufs construits chez elles",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Leur affecter une nouvelle taxe sur les terrains",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Leur donner une part des impôts nationaux",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Augmenter les dotations des petites communes",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Rétablir une taxe d'habitation progressive",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un « choc d'investissement » pour les communes",
-      "defendue_par": [
-       "roussel"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "te-corse",
@@ -70616,32 +67990,7 @@
      "retailleau": 0,
      "le-pen": 1,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Inscrire l'autonomie de la Corse dans la Constitution",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": [
-       "retailleau"
-      ]
-     },
-     {
-      "mesure": "Une autonomie encadrée par le Parlement",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une priorité aux Corses pour l'emploi et le logement",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "te-services",
@@ -70668,48 +68017,7 @@
      "villepin": 1,
      "dupont-aignan": 1.5,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Un moratoire sur les fermetures d'écoles, de maternités, de postes et de gares",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Arrêter les fermetures de maternités",
-      "defendue_par": [
-       "dupont-aignan",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Chaque service essentiel à moins de 20 à 45 minutes de chez soi",
-      "defendue_par": [
-       "melenchon",
-       "villepin",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Renforcer les Maisons France services ou les sous-préfectures",
-      "defendue_par": [
-       "dupont-aignan",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Regrouper les communes rurales autour de la mairie et de l'école",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "in-ue",
@@ -70749,74 +68057,7 @@
      "retailleau": 2,
      "melenchon": 3,
      "dupont-aignan": 4
-    },
-    "mesures": [
-     {
-      "mesure": "Aller vers des « États-Unis d'Europe » avec un président européen élu",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer le droit de veto des États dans l'Union",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un grand emprunt européen commun",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire évoluer les traités vers une Europe fédérale",
-      "defendue_par": [
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un conseil de sécurité européen entre grands pays",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire passer la Constitution française avant le droit européen",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un nouveau traité qui rende des compétences aux États",
-      "defendue_par": [
-       "lisnard"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Désobéir aux règles européennes qui bloquent le programme",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Sortir de l'Union européenne par référendum",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     }
-    ]
+    }
    },
    {
     "id": "in-ukraine",
@@ -70852,69 +68093,7 @@
      "le-pen": 2,
      "dupont-aignan": 3,
      "zemmour": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Saisir les avoirs russes gelés pour aider l'Ukraine",
-      "defendue_par": [
-       "attal",
-       "glucksmann",
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire entrer l'Ukraine dans l'OTAN",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des troupes européennes en Ukraine après la paix",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Maintenir l'aide à l'Ukraine au niveau actuel",
-      "defendue_par": [
-       "retailleau",
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Arrêter l'aide financière à l'Ukraine",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Couper tout soutien à l'Ukraine",
-      "defendue_par": [
-       "zemmour",
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Faire valider tout changement de frontières par un vote des populations",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Relancer un partenariat avec la Russie",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "in-otan",
@@ -70947,42 +68126,7 @@
      "dupont-aignan": 2,
      "le-pen": 2,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Rester dans l'OTAN et son commandement intégré",
-      "defendue_par": [
-       "philippe",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Construire un pilier européen au sein de l'OTAN",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Quitter le commandement intégré de l'OTAN",
-      "defendue_par": [
-       "dupont-aignan",
-       "le-pen",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Quitter l'OTAN",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": [
-       "tondelier"
-      ]
-     }
-    ]
+    }
    },
    {
     "id": "in-armees",
@@ -71011,60 +68155,7 @@
      "le-pen": 1,
      "roussel": 2,
      "arthaud": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Viser 3,5 % du PIB pour la défense",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Viser 2,5 % du PIB pour la défense",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Passer de 45 000 à 250 000 réservistes",
-      "defendue_par": [
-       "philippe"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Plus de navires de guerre (frégates)",
-      "defendue_par": [
-       "dupont-aignan",
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Acheter beaucoup moins d'armement hors d'Europe",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un pôle public de l'armement",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Réduire les dépenses militaires",
-      "defendue_par": [
-       "roussel",
-       "arthaud"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "in-procheorient",
@@ -71095,55 +68186,7 @@
      "glucksmann": 2,
      "roussel": 2,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Œuvrer à un accord de paix durable entre Israël et les Palestiniens",
-      "defendue_par": [
-       "villepin",
-       "dupont-aignan",
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un État de Palestine aux côtés de l'État d'Israël",
-      "defendue_par": [
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Conditionner l'accord entre l'Union et Israël aux progrès vers la paix",
-      "defendue_par": [
-       "villepin"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Suspendre l'accord entre l'Union et Israël",
-      "defendue_par": [
-       "glucksmann",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des sanctions contre le gouvernement israélien",
-      "defendue_par": [
-       "melenchon",
-       "roussel"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un embargo sur les armes",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "de-referendum",
@@ -71178,71 +68221,7 @@
      "villepin": 2,
      "dupont-aignan": 3,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Un référendum chaque année à date fixe",
-      "defendue_par": [
-       "attal"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Ouvrir le référendum à tous les sujets de loi",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Des référendums sans passer par le Parlement (article 11)",
-      "defendue_par": [
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Abaisser le nombre de signatures pour un référendum d'initiative partagée",
-      "defendue_par": [
-       "retailleau"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un référendum déclenché par pétition citoyenne",
-      "defendue_par": [
-       "lisnard",
-       "villepin",
-       "glucksmann",
-       "dupont-aignan",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un référendum d'initiative citoyenne pour changer la Constitution",
-      "defendue_par": [
-       "dupont-aignan",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Pouvoir révoquer des élus par référendum",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Un référendum obligatoire pour toute révision de la Constitution",
-      "defendue_par": [
-       "dupont-aignan",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     }
-    ]
+    }
    },
    {
     "id": "de-constitution",
@@ -71278,64 +68257,7 @@
      "glucksmann": 2,
      "tondelier": 2,
      "melenchon": 3
-    },
-    "mesures": [
-     {
-      "mesure": "Garder la Ve République",
-      "defendue_par": [
-       "villepin",
-       "attal",
-       "retailleau",
-       "le-pen",
-       "lisnard",
-       "dupont-aignan"
-      ],
-      "rejetee_par": [
-       "melenchon"
-      ]
-     },
-     {
-      "mesure": "Une grande révision de la Constitution soumise à référendum",
-      "defendue_par": [
-       "attal",
-       "retailleau",
-       "le-pen"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Revenir au septennat",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Inscrire que la République est écologique",
-      "defendue_par": [
-       "glucksmann",
-       "tondelier"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Mettre fin au « présidentialisme »",
-      "defendue_par": [
-       "tondelier",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une assemblée constituante pour une VIe République",
-      "defendue_par": [
-       "melenchon"
-      ],
-      "rejetee_par": [
-       "villepin"
-      ]
-     }
-    ]
+    }
    },
    {
     "id": "de-proportionnelle",
@@ -71360,51 +68282,668 @@
     "positions": {
      "glucksmann": 2,
      "melenchon": 2
-    },
-    "mesures": [
-     {
-      "mesure": "Élire tous les députés à la proportionnelle",
-      "defendue_par": [
-       "glucksmann",
-       "melenchon"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Une proportionnelle par région",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": []
-     },
-     {
-      "mesure": "Supprimer le 49.3",
-      "defendue_par": [
-       "glucksmann",
-       "melenchon"
-      ],
-      "rejetee_par": [],
-      "question_source": 2
-     },
-     {
-      "mesure": "Faire investir le Premier ministre par un vote de l'Assemblée",
-      "defendue_par": [
-       "glucksmann"
-      ],
-      "rejetee_par": [],
-      "question_source": 2
-     },
-     {
-      "mesure": "Réduire le nombre de parlementaires",
-      "defendue_par": [
-       "dupont-aignan"
-      ],
-      "rejetee_par": [],
-      "question_source": 2
-     }
-    ]
+    }
    }
   ],
+  "approfondi": {
+   "themes": [
+    {
+     "theme": "economie",
+     "presentation": "Ce que le pays produit, comment cette richesse est créée et partagée, et le rôle que doit y jouer l'État.",
+     "chiffres": [
+      {
+       "valeur": "+0,9 %",
+       "libelle": "croissance du PIB en 2025, en volume",
+       "source": "Insee",
+       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8956575/IR78-APU-ann%C3%A9e2025.pdf"
+      },
+      {
+       "valeur": "+0,9 %",
+       "libelle": "hausse moyenne des prix à la consommation en 2025",
+       "source": "Insee",
+       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8997691/ip2106.pdf"
+      },
+      {
+       "valeur": "8,3 %",
+       "libelle": "taux de chômage au 2e trimestre 2026",
+       "source": "Insee",
+       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+      },
+      {
+       "valeur": "5,1 %",
+       "libelle": "du PIB : le déficit public en 2025 (152,5 Md€)",
+       "source": "Insee",
+       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8956575/IR78-APU-ann%C3%A9e2025.pdf"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "L'État agit sur l'économie par le budget voté chaque année (impôts et dépenses), par les règles (normes, droit du travail) et par les entreprises qu'il possède. Deux leviers sont européens : la politique commerciale (droits de douane, accords de libre-échange), compétence exclusive de l'Union européenne, et les taux d'intérêt de la zone euro, fixés par la Banque centrale européenne.",
+      "source": "Vie publique",
+      "url": "https://www.vie-publique.fr/node/20401"
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "ap-ec-modele",
+     "theme": "economie",
+     "question": 0,
+     "sujet": "Le rôle de l'État dans l'économie",
+     "intitule": "Qui doit tirer l'économie ?",
+     "reponses": [
+      {
+       "libelle": "Les entreprises, avec un État beaucoup plus léger",
+       "explication": "Baisser fortement les dépenses publiques et les impôts, supprimer des normes : c'est au privé de créer la richesse."
+      },
+      {
+       "libelle": "Les entreprises, avec un État stratège",
+       "explication": "Garder l'économie de marché et réduire le déficit, mais l'État choisit et soutient quelques secteurs clés (énergie, IA, défense)."
+      },
+      {
+       "libelle": "L'État, par un grand plan d'investissement",
+       "explication": "Des centaines de milliards d'argent public pour la transition écologique et l'industrie, financés en partie par les plus aisés, aux côtés du privé."
+      },
+      {
+       "libelle": "L'État, en planifiant l'économie",
+       "explication": "L'État fixe les grandes productions selon les besoins et l'écologie ; le marché passe au second plan."
+      },
+      {
+       "libelle": "Les travailleurs, en sortant du capitalisme",
+       "explication": "Les grandes entreprises passent sous le contrôle de ceux qui y travaillent ; la production n'obéit plus au profit."
+      }
+     ],
+     "positions": {
+      "le-pen": 0,
+      "lisnard": 0,
+      "retailleau": 0,
+      "philippe": 0,
+      "zemmour": 0,
+      "attal": 1,
+      "villepin": 1,
+      "dupont-aignan": 1,
+      "glucksmann": 2,
+      "tondelier": 2,
+      "melenchon": 3,
+      "roussel": 3,
+      "arthaud": 4
+     },
+     "fiche": {
+      "resume": "En France, l'argent public pèse plus de la moitié de la richesse produite chaque année. Les candidats s'opposent sur une question de fond : faut-il réduire ce poids pour laisser plus de place aux entreprises, ou l'augmenter pour que l'État oriente davantage l'économie ?",
+      "notions": [
+       {
+        "notion": "PIB",
+        "definition": "La valeur de tout ce qui est produit en France en un an. Sa hausse d'une année sur l'autre, c'est la croissance."
+       },
+       {
+        "notion": "Politique de l'offre",
+        "definition": "Aider les entreprises à produire : moins d'impôts, de cotisations et de normes."
+       },
+       {
+        "notion": "Politique de la demande",
+        "definition": "Soutenir ceux qui achètent et investissent : salaires, prestations, investissement public."
+       },
+       {
+        "notion": "Planification",
+        "definition": "L'État fixe des objectifs de production à plusieurs années et y oriente l'argent, au lieu de laisser le marché décider seul."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "57,3 %",
+        "libelle": "du PIB : les dépenses publiques en 2025",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8997691/ip2106.pdf"
+       },
+       {
+        "valeur": "43,6 %",
+        "libelle": "du PIB : impôts et cotisations (prélèvements obligatoires) en 2025",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8997691/ip2106.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Le déficit public atteint 152,5 Md€ en 2025, soit 5,1 % du PIB. La dette publique représente 115,6 % du PIB, soit 3 460 Md€.",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8956575/IR78-APU-ann%C3%A9e2025.pdf"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "En 2024, la France fait partie des pays de la zone euro qui dépensent le plus (57,2 % du PIB), juste derrière la Finlande.",
+        "source": "Banque de France",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ou-la-france-depense-t-elle-davantage-que-ses-voisins-de-la-zone-euro"
+       },
+       {
+        "texte": "En 2023, la France dépensait 7,5 points de PIB de plus que la moyenne de la zone euro. Les deux tiers de cet écart viennent de la protection sociale (retraites, santé, chômage).",
+        "source": "Banque de France",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ou-la-france-depense-t-elle-davantage-que-ses-voisins-de-la-zone-euro"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-ec-entreprises",
+     "theme": "economie",
+     "question": 2,
+     "sujet": "Les impôts et les aides des entreprises",
+     "intitule": "Comment aider les entreprises ?",
+     "reponses": [
+      {
+       "libelle": "Baisser fortement leurs impôts et leurs normes",
+       "explication": "Moins d'impôts de production et de démarches, financés par des économies sur la dépense publique."
+      },
+      {
+       "libelle": "Baisser leurs impôts, mais supprimer des aides",
+       "explication": "Un échange : moins d'impôts contre moins de subventions et de niches fiscales."
+      },
+      {
+       "libelle": "Aider seulement sous conditions",
+       "explication": "Les aides publiques sont réservées aux entreprises qui respectent des engagements sociaux et écologiques (emplois, transition)."
+      },
+      {
+       "libelle": "Ne plus les aider et prendre sur leurs profits",
+       "explication": "L'argent public versé aux entreprises va plutôt aux salaires et aux services publics."
+      }
+     ],
+     "positions": {
+      "lisnard": 0,
+      "retailleau": 0,
+      "dupont-aignan": 0,
+      "le-pen": 0,
+      "attal": 0,
+      "philippe": 1,
+      "villepin": 1,
+      "tondelier": 2,
+      "melenchon": 2,
+      "roussel": 2,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Les entreprises paient des impôts (sur leurs bénéfices, mais aussi des impôts « de production » dus même sans bénéfice) et reçoivent des aides publiques (subventions, crédits d'impôt, baisses de cotisations). Faut-il baisser les uns, conditionner les autres, ou les deux ?",
+      "notions": [
+       {
+        "notion": "Impôts de production",
+        "definition": "Impôts payés par les entreprises quel que soit leur bénéfice, par exemple sur leur chiffre d'affaires ou leurs locaux (CVAE, CFE, C3S)."
+       },
+       {
+        "notion": "Aides publiques aux entreprises",
+        "definition": "Subventions, crédits d'impôt (recherche, innovation) et allègements de cotisations sur les salaires."
+       },
+       {
+        "notion": "Aides conditionnées",
+        "definition": "Aides versées seulement si l'entreprise prend des engagements : garder ses emplois, réduire ses émissions, ne pas délocaliser."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "166 Md€",
+        "libelle": "d'aides publiques aux entreprises en 2024 selon le gouvernement (5,7 % du PIB), toutes formes comprises",
+        "source": "Vie publique",
+        "url": "https://www.vie-publique.fr/eclairage/289629-aides-publiques-aux-entreprises-etat-des-lieux"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Le montant dépend de ce qu'on compte : de 82 à 187 Md€ par an selon le Haut-Commissariat au plan (2026), 211 Md€ selon une commission d'enquête du Sénat (2023, au sens large). L'écart vient surtout des baisses générales de cotisations sociales.",
+        "source": "Haut-Commissariat au plan, via la Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/aides-publiques-aux-entreprises-priorite-levaluation-selon-le-haut-commissariat-la-strategie-et-au"
+       },
+       {
+        "texte": "Ces aides prennent quatre formes : subventions, réductions d'impôts (comme le crédit d'impôt recherche), baisses de cotisations sociales, prêts et garanties.",
+        "source": "Vie publique",
+        "url": "https://www.vie-publique.fr/eclairage/289629-aides-publiques-aux-entreprises-etat-des-lieux"
+       },
+       {
+        "texte": "Le droit européen interdit en principe les aides d'État aux entreprises, sauf exceptions encadrées par l'Union européenne.",
+        "source": "Vie publique",
+        "url": "https://www.vie-publique.fr/eclairage/289629-aides-publiques-aux-entreprises-etat-des-lieux"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-ec-industrie",
+     "theme": "economie",
+     "question": 1,
+     "sujet": "Faire revenir des usines",
+     "intitule": "Comment faire revenir des usines en France ?",
+     "reponses": [
+      {
+       "libelle": "Baisser les coûts, sans choisir de secteurs",
+       "explication": "Moins d'impôts de production et de normes, énergie et terrains moins chers : ce sont les entreprises qui choisissent où investir."
+      },
+      {
+       "libelle": "Aider les entreprises à moderniser leurs usines",
+       "explication": "Avantages fiscaux pour acheter des machines et des robots, fonds d'aide à la modernisation, électricité moins chère pour l'industrie."
+      },
+      {
+       "libelle": "Un État stratège qui finance des filières",
+       "explication": "Plans par filière (batteries, IA, énergie), fonds public d'investissement, achats publics tournés vers la production locale."
+      },
+      {
+       "libelle": "Planifier et financer par des banques publiques",
+       "explication": "L'État planifie le retour des productions essentielles et prête directement aux projets industriels par des banques publiques."
+      }
+     ],
+     "positions": {
+      "lisnard": 0,
+      "philippe": 0,
+      "retailleau": 1,
+      "le-pen": 1,
+      "zemmour": 1,
+      "attal": 2,
+      "dupont-aignan": 2,
+      "glucksmann": 2,
+      "tondelier": 2,
+      "melenchon": 3,
+      "roussel": 3
+     },
+     "fiche": {
+      "resume": "Depuis les années 1980, la France a perdu une grande partie de ses usines, délocalisées ou fermées. Tous les candidats veulent réindustrialiser ; ils divergent sur le rôle de l'État : créer de bonnes conditions et laisser faire les entreprises, ou choisir et financer lui-même les filières.",
+      "notions": [
+       {
+        "notion": "Réindustrialisation",
+        "definition": "Faire revenir ou créer des usines et des emplois industriels sur le territoire."
+       },
+       {
+        "notion": "Filière",
+        "definition": "Toute la chaîne d'un produit, des matières premières à la fabrication (batteries, médicaments, semi-conducteurs…)."
+       },
+       {
+        "notion": "Suramortissement",
+        "definition": "Avantage fiscal : une entreprise déduit de son bénéfice plus que le prix réel de la machine qu'elle achète."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "≈ 10 %",
+        "libelle": "du PIB : le poids de l'industrie manufacturière en 2025, contre 22 % en 1970",
+        "source": "Rexecode pour France Industrie",
+        "url": "https://www.franceindustrie.org/app/uploads/2026/07/Portrait_industrie_manufacturiere_2025_vf.pdf"
+       },
+       {
+        "valeur": "2,84 millions",
+        "libelle": "de salariés dans l'industrie manufacturière en 2025 (13 000 de moins qu'en 2024)",
+        "source": "Rexecode pour France Industrie",
+        "url": "https://www.franceindustrie.org/app/uploads/2026/07/Portrait_industrie_manufacturiere_2025_vf.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Entre 2016 et 2024, l'industrie manufacturière a créé près de 80 000 emplois nets.",
+        "source": "Rexecode pour France Industrie",
+        "url": "https://www.franceindustrie.org/app/uploads/2026/07/Portrait_industrie_manufacturiere_2025_vf.pdf"
+       },
+       {
+        "texte": "Le solde entre ouvertures et fermetures d'usines est passé d'environ +89 en 2024 à environ +19 en 2025, selon le ministère de l'Économie.",
+        "source": "Rexecode pour France Industrie",
+        "url": "https://www.franceindustrie.org/app/uploads/2026/07/Portrait_industrie_manufacturiere_2025_vf.pdf"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "Production industrielle par habitant : un peu plus de 4 000 € en France, un peu plus de 6 000 € en moyenne dans la zone euro, près de 9 500 € en Allemagne.",
+        "source": "Rexecode pour France Industrie",
+        "url": "https://www.franceindustrie.org/app/uploads/2026/07/Portrait_industrie_manufacturiere_2025_vf.pdf"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-ec-commerce",
+     "theme": "economie",
+     "question": 3,
+     "sujet": "Le commerce avec le reste du monde",
+     "intitule": "Faut-il protéger nos produits de la concurrence étrangère ?",
+     "reponses": [
+      {
+       "libelle": "Non, pas de protection supplémentaire",
+       "explication": "Ni nouvelles barrières commerciales, ni préférence pour les produits nationaux ou européens."
+      },
+      {
+       "libelle": "Rester ouvert, mais exiger la réciprocité",
+       "explication": "Contrôler davantage les importations et poser des conditions à la Chine, sans fermer le marché."
+      },
+      {
+       "libelle": "Oui, à l'échelle européenne",
+       "explication": "Réserver les achats publics européens aux productions européennes, taxer le carbone aux frontières de l'Union."
+      },
+      {
+       "libelle": "Oui, à l'échelle de la France",
+       "explication": "Réserver les achats publics aux entreprises installées en France, suspendre ou renégocier les accords de libre-échange."
+      }
+     ],
+     "positions": {
+      "arthaud": 0,
+      "philippe": 1,
+      "retailleau": 1,
+      "attal": 1.5,
+      "glucksmann": 2,
+      "tondelier": 2,
+      "zemmour": 2,
+      "villepin": 2,
+      "le-pen": 3,
+      "dupont-aignan": 3,
+      "melenchon": 3,
+      "roussel": 3
+     },
+     "fiche": {
+      "resume": "La France achète et vend une grande partie de ses produits à l'étranger. Les candidats proposent plus ou moins de protection face à la concurrence étrangère, à l'échelle de la France ou de l'Europe, ou pas de protection supplémentaire.",
+      "notions": [
+       {
+        "notion": "Libre-échange",
+        "definition": "Laisser circuler les marchandises sans droits de douane ni quotas. L'Union européenne signe des accords de libre-échange avec d'autres pays (Canada, Mercosur…)."
+       },
+       {
+        "notion": "Protectionnisme",
+        "definition": "Protéger la production par des droits de douane, des quotas ou des achats publics réservés."
+       },
+       {
+        "notion": "Réciprocité",
+        "definition": "N'ouvrir son marché qu'aux pays qui ouvrent le leur et respectent les mêmes règles."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "−69,2 Md€",
+        "libelle": "le déficit commercial de la France pour les biens en 2025",
+        "source": "Douane",
+        "url": "https://www.douane.gouv.fr/actualites/resultats-du-commerce-exterieur-de-la-france-pour-le-mois-de-decembre-et-pour-lannee"
+       },
+       {
+        "valeur": "+56 Md€",
+        "libelle": "l'excédent pour les services en 2025",
+        "source": "France Diplomatie",
+        "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/commerce-exterieur-2025-une-amelioration-confirmee-et-un-cap-clair-pour-2026"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "En 2025, la France a exporté pour 614,7 Md€ de biens et en a importé pour 703,6 Md€.",
+        "source": "Douane",
+        "url": "https://www.douane.gouv.fr/actualites/resultats-du-commerce-exterieur-de-la-france-pour-le-mois-de-decembre-et-pour-lannee"
+       },
+       {
+        "texte": "Les plus gros excédents en 2025 : aéronautique et spatial (33 Md€), parfums et cosmétiques (17 Md€), boissons (14 Md€).",
+        "source": "France Diplomatie",
+        "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/commerce-exterieur-2025-une-amelioration-confirmee-et-un-cap-clair-pour-2026"
+       },
+       {
+        "texte": "L'excédent agroalimentaire est tombé à 0,2 Md€ en 2025, son plus bas niveau depuis au moins l'an 2000.",
+        "source": "Douane",
+        "url": "https://www.douane.gouv.fr/actualites/resultats-du-commerce-exterieur-de-la-france-pour-le-mois-de-decembre-et-pour-lannee"
+       },
+       {
+        "texte": "125 700 entreprises exportaient au 3e trimestre 2025, un record.",
+        "source": "France Diplomatie",
+        "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/commerce-exterieur-2025-une-amelioration-confirmee-et-un-cap-clair-pour-2026"
+       },
+       {
+        "texte": "Les droits de douane et les accords commerciaux sont décidés par l'Union européenne, pas par la France seule.",
+        "source": "Vie publique",
+        "url": "https://www.vie-publique.fr/node/20401"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-ec-etat",
+     "theme": "economie",
+     "question": 5,
+     "sujet": "Les entreprises de l'État",
+     "intitule": "L'État doit-il posséder plus ou moins d'entreprises ?",
+     "reponses": [
+      {
+       "libelle": "Moins : confier davantage au privé",
+       "explication": "Privatiser ou déléguer au privé des agences et des activités de l'État (France Travail, audiovisuel public, informatique)."
+      },
+      {
+       "libelle": "Ni plus ni moins",
+       "explication": "Pas de nouvelles privatisations ni de nationalisations."
+      },
+      {
+       "libelle": "Plus : reprendre certains services",
+       "explication": "Renationaliser les autoroutes, l'énergie ou l'eau, et revenir sur des privatisations passées."
+      },
+      {
+       "libelle": "Beaucoup plus : nationaliser grands groupes et banques",
+       "explication": "L'État prend le contrôle d'entreprises stratégiques de l'énergie, de la banque et de l'industrie."
+      },
+      {
+       "libelle": "Tout : exproprier les grands groupes",
+       "explication": "Les grandes entreprises sont prises à leurs propriétaires sans indemnité ni rachat."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "retailleau": 0,
+      "le-pen": 0,
+      "tondelier": 2,
+      "dupont-aignan": 2,
+      "melenchon": 2,
+      "roussel": 3,
+      "arthaud": 4
+     },
+     "fiche": {
+      "resume": "L'État possède en tout ou en partie de grandes entreprises (EDF, SNCF, La Poste…). Depuis les années 1980, il en a vendu beaucoup (banques, télécoms, autoroutes). Certains candidats veulent continuer, d'autres revenir en arrière.",
+      "notions": [
+       {
+        "notion": "Nationaliser",
+        "definition": "Faire passer une entreprise sous le contrôle de l'État, en rachetant ses actions."
+       },
+       {
+        "notion": "Privatiser",
+        "definition": "Vendre une entreprise publique ou confier une activité de l'État au privé."
+       },
+       {
+        "notion": "Concession",
+        "definition": "Contrat par lequel l'État confie l'exploitation d'un service à une entreprise privée pour une longue durée, comme les autoroutes."
+       },
+       {
+        "notion": "Exproprier",
+        "definition": "Prendre un bien à son propriétaire. La Constitution impose en principe une juste et préalable indemnité."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "87",
+        "libelle": "entreprises détenues en tout ou partie par l'État via l'Agence des participations de l'État (juin 2026), dont 11 cotées en Bourse",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/rap/a26-157-8/a26-157-8-syn.pdf"
+       },
+       {
+        "valeur": "230 Md€",
+        "libelle": "la valeur de ces participations",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/rap/a26-157-8/a26-157-8-syn.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "En 2025, l'État a reçu 4,88 Md€ de dividendes de ces entreprises, dont 2 Md€ exceptionnels versés par EDF.",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/rap/a26-157-8/a26-157-8-syn.pdf"
+       },
+       {
+        "texte": "En 2026, l'État a cédé à la Caisse des dépôts, un organisme public, des sociétés d'autoroutes et de tunnels alpins pour 1,54 Md€. Il a aussi repris une activité du groupe informatique Bull (600 M€) et doit devenir le premier actionnaire d'Eramet, un groupe minier (500 M€).",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/rap/a26-157-8/a26-157-8-syn.pdf"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-ec-prix",
+     "theme": "economie",
+     "question": 9,
+     "sujet": "Les prix et le pouvoir d'achat",
+     "intitule": "Quand les prix de l'énergie montent, que doit faire l'État ?",
+     "reponses": [
+      {
+       "libelle": "Aider à consommer moins plutôt que baisser les prix",
+       "explication": "Financer la rénovation, les pompes à chaleur ou les voitures électriques, sans baisse générale des taxes."
+      },
+      {
+       "libelle": "Aider ceux qui en ont le plus besoin",
+       "explication": "Chèque énergie ou crédit d'impôt pour les ménages modestes et moyens, plutôt qu'une baisse pour tous."
+      },
+      {
+       "libelle": "Baisser les taxes pour tous",
+       "explication": "TVA réduite ou taxes en moins sur l'électricité, le gaz et les carburants ; prix de l'électricité calé sur le coût de production."
+      },
+      {
+       "libelle": "Bloquer les prix ou indexer les salaires",
+       "explication": "L'État fixe un prix maximum (énergie, alimentation), ou les salaires suivent automatiquement les prix."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "glucksmann": 1,
+      "tondelier": 1,
+      "attal": 2,
+      "le-pen": 2,
+      "dupont-aignan": 2,
+      "retailleau": 2,
+      "villepin": 2,
+      "roussel": 2,
+      "melenchon": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Les prix de l'énergie (électricité, gaz, carburants) pèsent lourd dans le budget des ménages, et une grande partie de ce prix est faite de taxes. Quand ils montent, l'État peut baisser ses taxes, aider certains ménages, bloquer les prix, ou aider à consommer moins.",
+      "notions": [
+       {
+        "notion": "Pouvoir d'achat",
+        "definition": "Ce qu'on peut acheter avec son revenu. Il baisse quand les prix montent plus vite que les revenus."
+       },
+       {
+        "notion": "Taxes sur l'énergie",
+        "definition": "TVA et accises : sur un litre de carburant, elles représentent une grande partie du prix payé."
+       },
+       {
+        "notion": "Blocage des prix",
+        "definition": "L'État fixe un prix de vente maximum, que les vendeurs ne peuvent pas dépasser."
+       },
+       {
+        "notion": "Indexation",
+        "definition": "Faire suivre automatiquement aux salaires ou aux pensions la hausse des prix."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "≈ 50 %",
+        "libelle": "du prix du carburant : la part des taxes (43,9 % pour le gazole et 50,1 % pour le SP95 en août 2026)",
+        "source": "Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/afp/tva-accise-regle-dor-comment-fonctionne-la-fiscalite-sur-les-carburants-260922"
+       },
+       {
+        "valeur": "68,1 %",
+        "libelle": "de l'électricité produite en France en 2025 vient du nucléaire",
+        "source": "RTE, via Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/la-production-electrique-bas-carbone-de-la-france-atteint-un-maximum-historique-en-2025"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Le prix d'un litre comprend une taxe fixe, l'accise (0,61 € par litre de gazole, 0,67 € pour le SP95-E10), et la TVA à 20 %, calculée y compris sur l'accise.",
+        "source": "ministère de la Transition écologique",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Prix%20des%20produits%20p%C3%A9troliers%20en%202024.pdf"
+       },
+       {
+        "texte": "En 2024, le litre de gazole coûtait en moyenne 1,69 € et le SP95-E10 1,78 €.",
+        "source": "ministère de la Transition écologique",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/Prix%20des%20produits%20p%C3%A9troliers%20en%202024.pdf"
+       },
+       {
+        "texte": "Les taxes sur les produits énergétiques ont rapporté 16 Md€ à l'État en 2024.",
+        "source": "Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/afp/tva-accise-regle-dor-comment-fonctionne-la-fiscalite-sur-les-carburants-260922"
+       },
+       {
+        "texte": "En 2025, les prix à la consommation ont augmenté de 0,9 % en moyenne.",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8997691/ip2106.pdf"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-ec-ia",
+     "theme": "economie",
+     "question": 8,
+     "sujet": "L'intelligence artificielle",
+     "intitule": "Que faire face à l'intelligence artificielle ?",
+     "reponses": [
+      {
+       "libelle": "Alléger les règles pour innover",
+       "explication": "Déroger au règlement européen sur l'IA et au RGPD pour des projets stratégiques, supprimer des normes."
+      },
+      {
+       "libelle": "Investir massivement, avec les règles actuelles",
+       "explication": "Grands plans publics et privés (centres de calcul, recherche), priorité aux achats européens."
+      },
+      {
+       "libelle": "Encadrer plus strictement",
+       "explication": "Appliquer strictement les règles européennes, étiqueter les contenus créés par IA, rendre les plateformes responsables, taxer l'usage des données."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "zemmour": 0,
+      "attal": 1,
+      "philippe": 1,
+      "glucksmann": 1,
+      "tondelier": 2,
+      "melenchon": 2,
+      "dupont-aignan": 2
+     },
+     "fiche": {
+      "resume": "L'intelligence artificielle transforme le travail et l'économie. Les grandes entreprises du secteur sont surtout américaines et chinoises. L'Union européenne a adopté en 2024 un règlement qui encadre ses usages selon leur niveau de risque. Faut-il alléger ces règles pour rattraper le retard, investir massivement, ou encadrer plus strictement ?",
+      "notions": [
+       {
+        "notion": "Règlement européen sur l'IA",
+        "definition": "Loi européenne qui interdit certains usages (notation sociale des citoyens…) et impose des obligations aux usages à risque (recrutement, santé…)."
+       },
+       {
+        "notion": "RGPD",
+        "definition": "Le règlement européen sur la protection des données personnelles."
+       },
+       {
+        "notion": "Souveraineté numérique",
+        "definition": "Ne pas dépendre d'entreprises ou de serveurs étrangers pour les outils et les données essentiels."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "109 Md€",
+        "libelle": "d'investissements privés dans l'IA en France annoncés en février 2025, « dans les prochaines années »",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/economie/intelligence-artificielle-emmanuel-macron-annonce-109-milliards-deuros-dinvestissements-prives"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Une grande partie de ces investissements vient de l'étranger : les Émirats arabes unis (un campus de centres de données de 30 à 50 Md€) ou le fonds canadien Brookfield (20 Md€ à Cambrai).",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/economie/intelligence-artificielle-emmanuel-macron-annonce-109-milliards-deuros-dinvestissements-prives"
+       },
+       {
+        "texte": "Le règlement européen sur l'IA, adopté en 2024, s'applique par étapes. Il impose notamment aux grands modèles d'IA d'être transparents sur leur conception et sur les contenus protégés utilisés pour les entraîner.",
+        "source": "Euronews",
+        "url": "https://fr.euronews.com/2026/08/02/les-nouvelles-regles-de-lue-sur-lia-entrent-en-vigueur-ce-quil-faut-savoir"
+       }
+      ],
+      "europe": []
+     }
+    }
+   ]
+  },
   "rapide": [
    {
     "id": "eco1",
