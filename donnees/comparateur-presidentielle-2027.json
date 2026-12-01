@@ -1,7 +1,7 @@
 {
  "titre": "Comparateur Présidentielle 2027 : positions des candidats",
  "site": "https://llilian7.github.io/presidentielle-2027/",
- "mise_a_jour": "30 novembre 2026",
+ "mise_a_jour": "1er décembre 2026",
  "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
  "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
  "avertissement": "Les citations et documents cités restent la propriété de leurs auteurs. Chaque réponse renvoie à sa source. Une question sans réponse connue ne signifie pas que le candidat s'y oppose.",
@@ -68989,8 +68989,7 @@
      "tondelier": 2,
      "retailleau": -2,
      "philippe": -1,
-     "le-pen": -1,
-     "zemmour": -1
+     "le-pen": -1
     }
    },
    {
@@ -69037,7 +69036,6 @@
      "philippe": 2,
      "lisnard": 2,
      "retailleau": 2,
-     "zemmour": 2,
      "attal": 1,
      "dupont-aignan": 1,
      "le-pen": 1,
@@ -69219,7 +69217,6 @@
     "affirmation": "Il faut privatiser ou réduire fortement l'audiovisuel public.",
     "positions": {
      "dupont-aignan": 1,
-     "le-pen": 2,
      "melenchon": -2,
      "villepin": -2
     }

@@ -768,6 +768,11 @@ a.qhub-t:hover{border-color:var(--accent)}
 .qfi-f a{font-size:.78rem;color:var(--muted);white-space:nowrap}
 .qfi-q{padding:16px 18px;border-radius:var(--r);background:var(--surface);border:2px solid var(--accent);display:grid;gap:4px}
 .qfi-q b{font-size:1.25rem;line-height:1.3}
+.qgrp{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:14px 4px 4px;border-bottom:2px solid var(--line)}
+.qgrp:first-child{padding-top:2px}
+.qgrp b{font-size:.95rem}
+.qgrp small{color:var(--muted);font-size:.8rem}
+.qgrp-0{border-bottom-color:var(--accent)}
 .qprio{grid-column:1/-1;font-size:.8rem;color:var(--muted);margin-top:-4px}
 .qap-how{padding:10px 16px 0;margin:0;font-size:.86rem}
 .qap-l{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 16px}
