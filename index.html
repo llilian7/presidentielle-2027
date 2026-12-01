@@ -796,6 +796,10 @@ abbr.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
   .ab .meta-row a[href^="http"]::after{content:" (" attr(href) ")";font-size:8pt;word-break:break-all}
   abbr.gl{text-decoration:none}
 }
+.cmp-mode{justify-self:start}
+.cmp-mode .btn small{color:var(--muted);font-size:.78rem}
+.cmp-mode .btn[aria-current="page"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow);font-weight:700}
+@media (max-width:520px){.cmp-mode{display:grid;grid-template-columns:1fr 1fr;border-radius:14px}.cmp-mode .btn{white-space:normal;border-radius:11px;justify-content:center;text-align:center;flex-direction:column;gap:0;line-height:1.25;padding:6px 8px}}
 </style>
 </head>
 <body>
@@ -2179,6 +2183,7 @@ function compareView(t, ids){
     return `<button class="chip${on ? " on" : ""}" data-cmp="${c.id}" aria-pressed="${on}">${esc(c.nom)}</button>`; }).join("");
   const head = `<div class="phead"><div><span class="eyebrow">Comparer · ${esc(t.nom)}</span><h1>${n >= 2 ? sel.map(c => esc(lastName(c))).join(" · ") : "Comparer des candidats"}</h1>
       <p class="muted">Choisissez 2 à 4 candidats : leurs réponses côte à côte, ce qui les rapproche et ce qui les oppose, question par question.</p></div></div>
+    ${cmpMode("theme", ids, t.id)}
     <nav class="cmp-tnav" aria-label="Thèmes">${tnav}</nav>
     ${n >= 2 ? `<details class="cmp-pick cmp-sel"><summary class="btn">Changer de candidats (${n} sur 4)</summary><div class="chips" role="group" aria-label="Candidats à comparer">${picker}</div></details>`
       : `<div class="cmp-pick" role="group" aria-label="Candidats à comparer"><div class="chips">${picker}</div></div>`}`;
@@ -2674,6 +2679,13 @@ document.addEventListener("submit", (e) => {
 /* ===== Duel : deux candidats sur tous les thèmes (1er décembre 2026) ===== */
 let duelF = "tout";
 const duelHref = (a, b) => `#duel/${a}/${b}`;
+function cmpMode(cur, ids, tid){
+  const t0 = tid || (THEMES.find(t => answered(t).length) || THEMES[0]).id;
+  const d = ids.length ? duelHref(ids[0], ids[1] || "") : "#duel";
+  return `<nav class="seg cmp-mode" aria-label="Mode de comparaison">
+    <a class="btn" href="${cmpHref(t0, ids)}"${cur === "theme" ? ' aria-current="page"' : ""}>Thème par thème <small>· 2 à 4 candidats</small></a>
+    <a class="btn" href="${d}"${cur === "duel" ? ' aria-current="page"' : ""}>Duel sur tous les thèmes <small>· 2 candidats</small></a></nav>`;
+}
 function duelIds(s){ const [a, b] = (s || "").split("/"); return [cand(a) ? a : "", cand(b) && b !== a ? b : ""]; }
 function duelView(a, b){
   const A = cand(a), B = cand(b), ids = [a, b].filter(Boolean), sel = ids.map(cand);
@@ -2682,7 +2694,7 @@ function duelView(a, b){
     <span class="duel-vs" aria-hidden="true">et</span>
     <label class="pick"><span class="muted">Candidat 2</span><select data-duel="1" aria-label="Second candidat">${opt(b, a)}</select></label></div>`;
   const head = `<div class="phead"><div><span class="eyebrow">Duel · tous les thèmes</span><h1>${A && B ? `${esc(A.nom)} et ${esc(B.nom)}` : "Deux candidats, tous les thèmes"}</h1>
-    <p class="muted">Ce qui rapproche et ce qui oppose deux candidats sur l'ensemble des questions, à partir des points de comparaison de chaque thème.</p></div></div>${pick}`;
+    <p class="muted">Ce qui rapproche et ce qui oppose deux candidats sur l'ensemble des questions, à partir des points de comparaison de chaque thème.</p></div></div>${cmpMode("duel", ids)}${pick}`;
   let body = "";
   if (!A || !B) body = `<div class="panel cmp-empty"><h2>Choisissez deux candidats</h2><p class="muted">Avec les deux menus ci-dessus.</p></div>`;
   else {
