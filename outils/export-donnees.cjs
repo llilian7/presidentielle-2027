@@ -35,7 +35,10 @@ const data = {
     faisabilite: "Grille du site : technique et droit sur 3, financement et précision sur 2 ; note sur 10 ; null si non notée (trop vague, déjà décidée)"},
   candidats: D.CANDIDATS.map(c => ({id: c.id, nom: c.nom, ...(c.tri ? {tri: c.tri} : {}), parti: c.parti, statut: c.statut, url: `${SITE}#candidat-${c.id}`})),
   themes, reponses, points_de_comparaison: points,
-  questionnaire: D.QCM.map(q => ({id: q.id, theme: q.t, question: q.k, affirmation: q.q, version_courte: !!q.c, positions: q.p}))
+  questionnaire: {
+    methode: "Chaque question propose des réponses rangées d'un bout à l'autre (indice 0 = première réponse). positions : indice de la réponse la plus proche des positions 2027 du candidat publiées sur le site (x.5 = entre deux réponses) ; candidat absent = pas de position connue.",
+    questions: D.QCM.map(q => ({id: q.id, theme: q.t, question: q.k, intitule: q.q, repere: q.x || null, reponses: q.o.map(([libelle, explication]) => ({libelle, explication})), version_courte: !!q.c, positions: q.p}))
+  }
 };
 fs.mkdirSync(out, {recursive: true});
 fs.writeFileSync(path.join(out, "comparateur-presidentielle-2027.json"), JSON.stringify(data, null, 1));
