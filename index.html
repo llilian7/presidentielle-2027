@@ -633,6 +633,75 @@ details.fxmore{border-top:1px solid var(--line);padding-top:10px}
 .skip:focus{top:12px}
 #contenu:focus{outline:none}
 .ccov{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--r);padding:12px 16px;margin:4px 0 8px;font-size:.92rem}
+
+/* QCM de proximité */
+.qcm{max-width:880px;width:100%;margin:0 auto}
+.qintro,.qres{display:grid;gap:14px}
+.qintro .lede,.qres .lede{color:var(--muted);max-width:68ch}
+.qres .lede b{color:var(--ink)}
+.qpicks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.qpick{display:grid;gap:4px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;background:var(--bg)}
+.qpick:hover{border-color:var(--ink)}
+.qpick b{font-family:var(--display);font-size:1.08rem}
+.qpick span{font-size:.9rem}
+.linkbtn{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.linkbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.qrun{display:grid;gap:18px;padding:22px 24px}
+.qprog{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.88rem}
+.qbar{height:6px;background:var(--sunk);border-radius:999px;overflow:hidden}
+.qbar i{display:block;height:100%;background:var(--meter);border-radius:999px}
+.qstmt{font-size:clamp(1.3rem,2.4vw,1.7rem);min-height:3.6em;display:flex;align-items:center}
+.qstmt:focus{outline:none}
+.qans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.qa{border:1px solid var(--line);background:var(--surface);border-radius:var(--r-sm);padding:12px 10px;min-height:52px;cursor:pointer;font-weight:700;text-align:center}
+.qa:hover{border-color:var(--ink)}
+.qa[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.qa.qskip{grid-column:1/-1;font-weight:400;color:var(--muted);min-height:44px;background:transparent}
+.qa.qskip[aria-pressed="true"]{color:var(--accent-ink);background:var(--accent)}
+.qimp{display:flex;gap:8px;align-items:center;font-size:.94rem;cursor:pointer;width:max-content;max-width:100%;flex-wrap:wrap}
+.qimp input{width:20px;height:20px;accent-color:var(--accent);margin:0}
+.qnav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding-top:12px;border-top:1px solid var(--line)}
+.qnav .btn[disabled]{opacity:.45;cursor:default}
+.qrank{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.qrow{display:grid;grid-template-columns:minmax(0,13em) minmax(40px,1fr) 7.5em;gap:12px;align-items:center;padding:8px 4px;border-bottom:1px solid var(--line)}
+.qrow:last-child{border-bottom:0}
+.qwho{display:grid;line-height:1.25;text-decoration:none;min-width:0}
+.qwho small{color:var(--muted);font-size:.8rem}
+.qwho:hover b{text-decoration:underline}
+.qmeter{height:12px;background:var(--sunk);border-radius:999px;overflow:hidden}
+.qmeter i{display:block;height:100%;background:var(--meter);border-radius:999px}
+.qpct{display:grid;line-height:1.2;text-align:right;font-variant-numeric:tabular-nums}
+.qpct b{font-family:var(--display);font-size:1.05rem}
+.qpct small{color:var(--muted);font-size:.78rem}
+.qrow.few .qfew{grid-column:2/-1;text-align:left}
+.qrow.few .qwho b{color:var(--muted)}
+.qdets{display:grid;gap:8px}
+.qdet{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.qdet>summary{cursor:pointer;display:grid;gap:4px;padding:14px 16px;list-style:none}
+.qdet>summary::-webkit-details-marker{display:none}
+.qdet>summary b{font-weight:700;line-height:1.35}
+.qdet[open]>summary{border-bottom:1px solid var(--line)}
+.qyou{font-size:.88rem;color:var(--muted)}
+.qgroups{margin:0;padding:12px 16px 4px;display:grid;gap:8px}
+.qg{display:grid;grid-template-columns:11em minmax(0,1fr);gap:12px}
+.qg dt{font-weight:700;font-size:.9rem}
+.qg dd{margin:0}
+.qdet>p{padding:4px 16px 14px;font-size:.84rem}
+.qmeth-b{display:grid;gap:10px;padding-top:12px;max-width:75ch}
+@media (max-width:640px){
+  .qpicks{grid-template-columns:1fr}
+  .qrun{padding:16px 14px;gap:14px}
+  .qstmt{min-height:4.2em}
+  .qans{grid-template-columns:1fr 1fr}
+  .qrow{grid-template-columns:minmax(0,1fr) auto;row-gap:6px}
+  .qmeter{grid-column:1/-1;grid-row:2}
+  .qrow.few .qfew{grid-column:1/-1}
+  .qg{grid-template-columns:1fr;gap:2px}
+}
+/* Cinq onglets dans la barre du haut sur téléphone */
+@media (max-width:640px){.tabs a{padding:7px 8px}}
+@media (max-width:420px){.topbar-in{gap:6px}.tabs{gap:0}.tabs a{padding:6px 6px;font-size:.84rem}}
+@media (max-width:350px){.tabs a{padding:6px 5px;font-size:.8rem}.brand .logo{width:28px;height:28px}}
 </style>
 </head>
 <body>
@@ -1210,6 +1279,7 @@ function topbar(tab){
       <a href="#theme-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="theme"?'aria-current="page"':""}>Thèmes</a>
       <a href="#candidat-${list()[0].id}" ${tab==="cand"?'aria-current="page"':""}>Candidats</a>
       <a href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="cmp"?'aria-current="page"':""}>Comparer</a>
+      <a href="#qcm" ${tab==="qcm"?'aria-current="page"':""}>QCM</a>
     </nav>
     <span class="countdown" title="Premier tour dans ${daysLeft()} jours"><span class="cd-l">1er tour dans <b>${daysLeft()}</b> jours</span><b class="cd-s">J-${daysLeft()}</b></span>
   </div></header>`;
@@ -1244,7 +1314,7 @@ function home(){
         <span class="eyebrow">Élection présidentielle · 18 avril et 2 mai 2027</span>
         <h1>Les mêmes questions à chaque candidat</h1>
         <p class="lede">Une réponse courte par candidat, puis ses chiffres, ses mesures expliquées simplement et ses sources. Pas de classement : les seules notes portent sur la faisabilité, selon une grille publique.</p>
-        <div class="share-row"><a class="btn" href="#theme-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Voir les thèmes →</a><a class="btn" href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Comparer des candidats</a><button class="btn" data-share="${BASE}" data-title="Comparateur Présidentielle 2027">Partager le site</button></div>
+        <div class="share-row"><a class="btn" href="#theme-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Voir les thèmes →</a><a class="btn" href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Comparer des candidats</a><a class="btn" href="#qcm">De qui êtes-vous proche ? QCM</a><button class="btn" data-share="${BASE}" data-title="Comparateur Présidentielle 2027">Partager le site</button></div>
       </div>
       <dl class="stats">
         <div><dt>Premier tour dans</dt><dd>${daysLeft()} <small>jours</small></dd></div>
@@ -1276,6 +1346,7 @@ function home(){
 
 /* Journal public et daté des corrections */
 const JOURNAL = [
+  {date: "30 novembre 2026", texte: "Nouveau questionnaire « De quel candidat êtes-vous le plus proche ? » : 20 affirmations en version courte, 31 en version longue, tirées des questions du site. La position de chaque candidat est codée à partir de ses réponses pour 2027 ; un candidat sans position connue n'est jamais compté comme opposé. Méthode et détail de chaque codage sur la page du questionnaire."},
   {date: "30 novembre 2026", texte: "Fiches candidat : une note signale les candidats qui ont une réponse pour 2027 sur moins de la moitié des questions, car tous n'ont pas encore publié de programme complet. Chaque page a son propre titre d'onglet, et un lien « Aller au contenu » permet de passer le menu au clavier. Retraite de Bruno Retailleau : page « Retraites » de son programme ajoutée aux sources ; l'adresse courte de sa mesure n°108 est bien la sienne."},
   {date: "30 novembre 2026", texte: "Veille des nouvelles propositions. Éducation : service national obligatoire d'Édouard Philippe et de Nicolas Dupont-Aignan ajouté, d'après les pages Défense de leurs programmes mises à jour en novembre (même mesure et même note que dans le thème International). Immigration : l'abrogation du droit du sol redevient une position de 2027 pour Marine Le Pen (programme Outre-mer du 27 novembre, périmètre non précisé). International : suppression de l'aide au développement aux Comores annoncée par Jordan Bardella, affichée comme propos d'un représentant, sans note. Budget : Dominique de Villepin veut stabiliser strictement le nombre de fonctionnaires (proposition 63 de son programme)."},
   {date: "30 novembre 2026", texte: "Corrections sur tout le site. La fiche de chaque candidat distingue ses réponses pour 2027, ses positions anciennes (avant 2026, non notées) et les questions sans réponse connue, au lieu de tout compter comme des réponses. Le graphe radar ne trace plus un thème ou une question sans note comme un 0 : ils restent dans la liste, avec la raison. Ses moyennes par thème, celles des fiches candidat et celles de la page Comparer demandent désormais au moins 3 positions notées, comme le récap de chaque thème. Sources de la retraite de Bruno Retailleau précisées (mesures n°108 et n°111 de son programme)."},
@@ -2061,17 +2132,159 @@ function compareView(t, ids){
   ${footer()}`;
 }
 
+
+/* QCM de proximité (30 novembre 2026). Chaque affirmation est codée pour chaque candidat à partir de ses réponses 2027
+   sur le site : 2 d'accord, 1 plutôt d'accord, -1 plutôt pas d'accord, -2 pas d'accord ; absent = pas de position connue
+   (jamais compté comme un « contre »). c: 1 = version courte. k = question du thème qui sert de source. */
+const QCM = [{"id": "eco1", "t": "ecologie", "k": 1, "q": "Il faut construire de nouveaux réacteurs nucléaires.", "c": 1, "p": {"attal": 1, "glucksmann": 2, "le-pen": 2, "lisnard": 2, "melenchon": -2, "philippe": 2, "retailleau": 2, "roussel": 2, "tondelier": -2, "villepin": 1}}, {"id": "eco2", "t": "ecologie", "k": 2, "q": "Il faut continuer à développer l'éolien et le solaire avec un soutien public.", "c": 1, "p": {"attal": 2, "glucksmann": 2, "le-pen": -2, "lisnard": -1, "melenchon": 2, "philippe": 1, "retailleau": -2, "tondelier": 2}}, {"id": "eco3", "t": "ecologie", "k": 7, "q": "Il faut un moratoire sur les méga-bassines.", "c": 0, "p": {"melenchon": 2, "tondelier": 2, "retailleau": -2, "philippe": -1, "le-pen": -1, "zemmour": -1}}, {"id": "ec1", "t": "economie", "k": 5, "q": "L'État doit nationaliser certaines grandes entreprises ou banques.", "c": 0, "p": {"arthaud": 2, "dupont-aignan": 1, "melenchon": 2, "philippe": -2, "retailleau": -1, "roussel": 2, "tondelier": 1}}, {"id": "ec2", "t": "economie", "k": 3, "q": "La France doit être plus protectionniste, quitte à limiter le libre-échange.", "c": 1, "p": {"arthaud": -2, "attal": 1, "dupont-aignan": 2, "glucksmann": 2, "le-pen": 1, "melenchon": 2, "philippe": 1, "retailleau": 1, "roussel": 1, "tondelier": 2, "villepin": 1, "zemmour": 1}}, {"id": "ec3", "t": "economie", "k": 2, "q": "Il faut baisser fortement les impôts des entreprises, notamment les impôts de production.", "c": 1, "p": {"philippe": 2, "lisnard": 2, "retailleau": 2, "zemmour": 2, "attal": 1, "dupont-aignan": 1, "le-pen": 1, "villepin": 1, "melenchon": -2, "arthaud": -2, "tondelier": -1, "roussel": -1, "glucksmann": -1}}, {"id": "tr1", "t": "travail", "k": 2, "q": "Il faut augmenter fortement le SMIC.", "c": 1, "p": {"arthaud": 2, "attal": -1, "dupont-aignan": 1, "glucksmann": 2, "le-pen": -1, "lisnard": -1, "melenchon": 2, "philippe": -1, "retailleau": -1, "roussel": 1, "tondelier": 2, "villepin": -1, "zemmour": -1}}, {"id": "tr2", "t": "travail", "k": 1, "q": "Il faut réduire la durée ou le montant des allocations chômage.", "c": 0, "p": {"attal": 2, "melenchon": -2, "philippe": 2, "retailleau": 2, "tondelier": -2}}, {"id": "tr3", "t": "travail", "k": 3, "q": "Il faut travailler davantage plutôt que réduire le temps de travail.", "c": 1, "p": {"arthaud": -2, "attal": 2, "dupont-aignan": 2, "lisnard": 1, "melenchon": -2, "philippe": 2, "retailleau": 2, "tondelier": -1}}, {"id": "bu1", "t": "budget", "k": 3, "q": "Il faut rétablir un impôt sur la fortune.", "c": 0, "p": {"glucksmann": 1, "le-pen": 1, "melenchon": 2, "roussel": 2, "tondelier": 2, "villepin": 2}}, {"id": "bu2", "t": "budget", "k": 7, "q": "Il faut baisser fortement les dépenses publiques.", "c": 1, "p": {"arthaud": -2, "attal": 1, "dupont-aignan": 1, "glucksmann": -1, "le-pen": 2, "lisnard": 2, "melenchon": -2, "philippe": 2, "retailleau": 2, "roussel": -2, "tondelier": -1, "villepin": 1, "zemmour": 2}}, {"id": "bu3", "t": "budget", "k": 8, "q": "Il faut réduire le nombre de fonctionnaires.", "c": 1, "p": {"arthaud": -2, "attal": 2, "le-pen": 1, "lisnard": 1, "philippe": 2, "retailleau": 2, "villepin": -2, "zemmour": 2}}, {"id": "so1", "t": "social", "k": 0, "q": "Il faut revenir sur la réforme des retraites de 2023 (départ à 62 ans ou moins).", "c": 1, "p": {"attal": -2, "glucksmann": 1, "le-pen": 2, "lisnard": -2, "melenchon": 2, "philippe": -2, "retailleau": -2, "tondelier": 2}}, {"id": "so2", "t": "social", "k": 9, "q": "Certaines prestations sociales ou logements sociaux doivent être réservés en priorité aux Français.", "c": 1, "p": {"arthaud": -2, "dupont-aignan": 1, "glucksmann": -2, "le-pen": 2, "lisnard": 1, "melenchon": -2, "philippe": 1, "retailleau": 1, "roussel": -2, "zemmour": 2}}, {"id": "so3", "t": "social", "k": 3, "q": "Il faut durcir les conditions du RSA (heures d'activité obligatoires, plafond des aides).", "c": 0, "p": {"arthaud": -1, "attal": 1, "melenchon": -2, "philippe": 2, "retailleau": 2, "zemmour": 2}}, {"id": "sa1", "t": "sante", "k": 1, "q": "Il faut réguler l'installation des médecins, par exemple en limitant les installations là où il y en a déjà beaucoup.", "c": 1, "p": {"attal": -2, "lisnard": -2, "melenchon": 2, "philippe": 1, "retailleau": -2, "tondelier": 2}}, {"id": "soc2", "t": "societe", "k": 10, "q": "Il faut privatiser ou réduire fortement l'audiovisuel public.", "c": 1, "p": {"dupont-aignan": 1, "le-pen": 2, "melenchon": -2, "villepin": -2}}, {"id": "te1", "t": "territoires", "k": 5, "q": "Il faut supprimer ou fusionner un échelon de collectivités (départements, régions, intercommunalités).", "c": 0, "p": {"attal": 2, "dupont-aignan": 2, "le-pen": 1, "lisnard": 2, "melenchon": 1}}, {"id": "te2", "t": "territoires", "k": 6, "q": "L'État doit imposer des économies aux collectivités locales.", "c": 1, "p": {"dupont-aignan": -1, "le-pen": 2, "lisnard": -1, "melenchon": -1, "retailleau": 2, "roussel": -2}}, {"id": "in1", "t": "international", "k": 3, "q": "Il faut continuer à aider militairement l'Ukraine.", "c": 1, "p": {"arthaud": -1, "attal": 2, "dupont-aignan": -2, "glucksmann": 2, "le-pen": -1, "philippe": 2, "retailleau": 2, "tondelier": 1, "villepin": 2, "zemmour": -2}}, {"id": "in2", "t": "international", "k": 6, "q": "La France doit quitter le commandement intégré de l'OTAN.", "c": 0, "p": {"dupont-aignan": 2, "le-pen": 1, "melenchon": 2, "philippe": -2, "roussel": -1, "tondelier": -2, "villepin": -1}}, {"id": "in3", "t": "international", "k": 0, "q": "Il faut une Europe plus intégrée, avec plus de décisions prises en commun.", "c": 1, "p": {"attal": 2, "dupont-aignan": -2, "glucksmann": 2, "lisnard": -1, "melenchon": -1, "philippe": 1, "retailleau": -1, "tondelier": 2, "villepin": 1}}, {"id": "de1", "t": "democratie", "k": 0, "q": "Il faut créer un référendum d'initiative citoyenne (RIC).", "c": 0, "p": {"dupont-aignan": 2, "glucksmann": 2, "le-pen": 2, "lisnard": 2, "melenchon": 2, "retailleau": -1, "villepin": 1}}, {"id": "de3", "t": "democratie", "k": 3, "q": "Il faut changer de Constitution (passer à une VIe République).", "c": 1, "p": {"attal": -2, "dupont-aignan": -2, "glucksmann": 1, "le-pen": -1, "lisnard": -2, "melenchon": 2, "retailleau": -2, "tondelier": 2, "villepin": -2}}, {"id": "ed1", "t": "education", "k": 1, "q": "Il faut des groupes de niveau au collège, voire la fin du collège unique.", "c": 1, "p": {"attal": 2, "melenchon": -2, "retailleau": 2, "zemmour": 2}}, {"id": "ed3", "t": "education", "k": 7, "q": "Il faut supprimer ou remplacer Parcoursup.", "c": 0, "p": {"attal": -1, "glucksmann": 2, "melenchon": 2, "philippe": -2, "retailleau": -2}}, {"id": "se1", "t": "securite", "k": 3, "q": "Il faut rétablir les peines planchers.", "c": 1, "p": {"dupont-aignan": 2, "lisnard": 2, "melenchon": -1, "philippe": 2, "retailleau": 2, "tondelier": -1, "zemmour": 2}}, {"id": "se2", "t": "securite", "k": 4, "q": "Il faut abaisser la majorité pénale ou juger plus souvent les mineurs comme des majeurs.", "c": 0, "p": {"attal": 1, "dupont-aignan": 2, "lisnard": 2, "philippe": 1, "retailleau": 2}}, {"id": "im1", "t": "immigration", "k": 5, "q": "Il faut supprimer le droit du sol.", "c": 1, "p": {"dupont-aignan": 2, "le-pen": 2, "lisnard": 1, "melenchon": -2, "philippe": -1, "retailleau": 2}}, {"id": "im2", "t": "immigration", "k": 3, "q": "Il faut régulariser des étrangers sans papiers, par exemple ceux qui travaillent.", "c": 1, "p": {"arthaud": 2, "dupont-aignan": -2, "melenchon": 2, "philippe": -1, "retailleau": -2, "tondelier": 2}}, {"id": "im3", "t": "immigration", "k": 6, "q": "Il faut supprimer l'aide médicale d'État (AME).", "c": 0, "p": {"dupont-aignan": 2, "lisnard": 2, "melenchon": -2, "retailleau": 2}}];
+const QCM_K = 5, QCM_MIN = {court: 5, long: 8};
+const QCM_REP = [[2, "D'accord"], [1, "Plutôt d'accord"], [-1, "Plutôt pas d'accord"], [-2, "Pas d'accord"]];
+const qcmLab = (v) => (QCM_REP.find(r => r[0] === v) || [0, "Sans avis"])[1];
+let qcm = {mode: "court", i: 0, ans: {}};
+try { const s = JSON.parse(localStorage.getItem("qcm") || "null"); if (s && s.ans) qcm = Object.assign(qcm, s); } catch(e) {}
+function qcmSave(){ try { localStorage.setItem("qcm", JSON.stringify(qcm)); } catch(e) {} }
+const qcmList = (mode) => QCM.filter(q => mode === "long" || q.c);
+const qcmDone = (mode) => qcmList(mode).filter(q => q.id in qcm.ans).length;
+
+function qcmScores(mode){
+  const qs = qcmList(mode);
+  return list().map(c => {
+    let s = 0, w = 0, n = 0;
+    for (const q of qs) { const a = qcm.ans[q.id], p = q.p[c.id];
+      if (!a || a.v === 0 || p === undefined) continue;
+      const wt = a.imp ? 2 : 1; s += wt * (1 - Math.abs(a.v - p) / 4); w += wt; n++; }
+    return {c, n, ok: n >= QCM_MIN[mode], pct: Math.round((s + QCM_K * .5) / (w + QCM_K) * 100)};
+  }).sort((a, b) => (b.ok - a.ok) || (a.ok ? b.pct - a.pct : 0));
+}
+
+function qcmMethod(){
+  return `<details class="adv qmeth"><summary><div><h2>Comment le résultat est calculé</h2><p class="muted">Méthode, limites et sources.</p></div></summary>
+    <div class="qmeth-b">
+      <p>Chaque affirmation reprend une question du comparateur. Pour chaque candidat, nous avons codé sa position à partir de ses réponses pour 2027 publiées sur ce site, avec leurs sources : d'accord, plutôt d'accord, plutôt pas d'accord ou pas d'accord. <b>Un candidat qui ne s'est pas prononcé n'est jamais compté comme opposé</b> : la question est simplement retirée de son calcul. Les positions anciennes (avant 2026) ne comptent pas.</p>
+      <p>Sur chaque question, l'accord vaut 100 % si votre réponse est identique à celle du candidat, 0 % si elle est opposée, et entre les deux sinon. Une question marquée « important pour moi » compte double. Le score est la moyenne de ces accords, ramenée vers 50 % quand un candidat a peu de positions connues, pour qu'un score sur 4 questions ne pèse pas autant qu'un score sur 20. En dessous de ${QCM_MIN.court} questions en commun (${QCM_MIN.long} pour la version longue), aucun pourcentage n'est affiché.</p>
+      <p><b>Limites.</b> Un questionnaire simplifie : le choix des affirmations est un parti pris, et un « plutôt d'accord » résume parfois une position plus nuancée. Plusieurs candidats n'ont pas encore publié de programme complet, et leur résultat repose sur moins de questions. Les candidats aux positions modérées sont mécaniquement un peu plus proches d'un répondant qui hésite. Le détail de chaque question, plus bas, permet de vérifier chaque codage dans la fiche du candidat.</p>
+      <p>Vos réponses restent dans votre navigateur : rien n'est envoyé ni enregistré ailleurs.</p>
+    </div></details>`;
+}
+
+function qcmIntro(){
+  const go = (m) => { const n = qcmList(m).length; return `<a class="qpick" href="#qcm-${m}" data-qstart="${m}"><b>${m === "court" ? "Version courte" : "Version longue"}</b><span>${n} affirmations · environ ${Math.round(n * 12 / 60)} minutes</span><span class="muted">${m === "court" ? "Les grands clivages, thème par thème." : `Toutes les affirmations, dont les ${qcmList("court").length} de la version courte.`}</span></a>`; };
+  const prog = qcmDone("long");
+  return `${topbar("qcm")}
+  <div class="shell full"><main class="main qcm" id="contenu" tabindex="-1">
+    <div class="panel qintro">
+      <span class="eyebrow">Questionnaire</span>
+      <h1>De quel candidat êtes-vous le plus proche ?</h1>
+      <p class="lede">Dites si vous êtes d'accord avec des affirmations tirées des programmes, sans voir qui les défend. Le résultat compare vos réponses aux positions connues de chaque candidat pour 2027, et vous montre le détail question par question.</p>
+      <div class="qpicks">${go("court")}${go("long")}</div>
+      ${prog ? `<p class="muted">Vous avez déjà répondu à ${prog} affirmation${prog > 1 ? "s" : ""}. <a href="#qcm-resultat">Voir votre résultat</a> · <button class="linkbtn" data-qreset>Tout effacer</button></p>` : ""}
+    </div>
+    ${qcmMethod()}
+  </main></div>
+  ${footer()}`;
+}
+
+function qcmQuestion(mode){
+  const qs = qcmList(mode); qcm.mode = mode;
+  if (qcm.i >= qs.length || qcm.i < 0) qcm.i = 0;
+  const q = qs[qcm.i], a = qcm.ans[q.id] || {}, t = theme(q.t);
+  return `${topbar("qcm")}
+  <div class="shell full"><main class="main qcm" id="contenu" tabindex="-1">
+    <div class="qrun panel">
+      <div class="qprog"><span class="eyebrow">${esc(t.nom)}</span><span class="muted">Affirmation ${qcm.i + 1} sur ${qs.length}</span></div>
+      <div class="qbar" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax="${qs.length}" aria-valuenow="${qcm.i}"><i style="width:${qcm.i / qs.length * 100}%"></i></div>
+      <h1 class="qstmt" id="qstmt" tabindex="-1">${esc(q.q)}</h1>
+      <div class="qans" role="group" aria-labelledby="qstmt">
+        ${QCM_REP.map(([v, l]) => `<button class="qa" data-qa="${v}" aria-pressed="${a.v === v}">${l}</button>`).join("")}
+        <button class="qa qskip" data-qa="0" aria-pressed="${a.v === 0}">Sans avis</button>
+      </div>
+      <label class="qimp"><input type="checkbox" data-qimp ${a.imp ? "checked" : ""}> Important pour moi <span class="muted">(compte double)</span></label>
+      <div class="qnav">
+        <button class="btn" data-qnav="-1" ${qcm.i ? "" : "disabled"}>← Précédente</button>
+        <a class="btn" href="#qcm-resultat">${qcmDone(mode) ? "Voir le résultat" : "Passer au résultat"}</a>
+      </div>
+    </div>
+  </main></div>
+  ${footer()}`;
+}
+
+function qcmResult(){
+  const mode = qcm.mode, qs = qcmList(mode), done = qcmDone(mode);
+  const sc = qcmScores(mode), ok = sc.filter(x => x.ok);
+  const top = ok[0], close = ok.filter(x => top && top.pct - x.pct < 5);
+  let lead;
+  if (!top) lead = `Vos réponses ne recoupent pas assez de positions connues pour afficher un résultat. Répondez à plus d'affirmations ou passez à la version longue.`;
+  else if (close.length > 1) lead = `Plusieurs candidats sont proches de vos réponses, à moins de 5 points d'écart : <b>${close.map(x => esc(x.c.nom)).join(", ")}</b>.`;
+  else lead = `Le candidat le plus proche de vos réponses est <b>${esc(top.c.nom)}</b>, avec ${top.pct} % d'accord sur ${top.n} affirmations.`;
+  const rows = sc.map(x => `<li class="qrow${x.ok ? "" : " few"}">
+      <a class="qwho" href="#candidat-${x.c.id}"><b>${esc(x.c.nom)}</b><small>${esc(x.c.parti)}</small></a>
+      ${x.ok ? `<span class="qmeter" aria-hidden="true"><i style="width:${x.pct}%"></i></span><span class="qpct"><b>${x.pct} %</b><small>sur ${x.n} affirmation${x.n > 1 ? "s" : ""}</small></span>`
+        : `<span class="qpct qfew"><small>Trop peu de positions connues (${x.n})</small></span>`}
+    </li>`).join("");
+  const det = qs.map((q, i) => { const a = qcm.ans[q.id];
+    const groups = [...QCM_REP, [null, "Pas de position connue"]].map(([v, l]) => {
+      const cs = list().filter(c => v === null ? q.p[c.id] === undefined : q.p[c.id] === v);
+      return cs.length ? `<div class="qg"><dt>${l}</dt><dd>${cs.map(c => `<a href="#theme-${q.t}-${q.k}-${c.id}">${esc(c.nom)}</a>`).join(", ")}</dd></div>` : ""; }).join("");
+    return `<details class="qdet"><summary><span class="eyebrow">${esc(theme(q.t).nom)}</span><b>${esc(q.q)}</b><span class="qyou">Vous : ${a ? qcmLab(a.v) + (a.imp ? " · important" : "") : "pas répondu"} · <u>voir les candidats</u></span></summary>
+      <dl class="qgroups">${groups}</dl>
+      <p class="muted">Chaque nom renvoie à la réponse du candidat, avec ses sources, dans le thème ${esc(theme(q.t).nom)}.</p></details>`; }).join("");
+  return `${topbar("qcm")}
+  <div class="shell full"><main class="main qcm" id="contenu" tabindex="-1">
+    <div class="panel qres">
+      <span class="eyebrow">Votre résultat · version ${mode === "long" ? "longue" : "courte"} · ${done} réponse${done > 1 ? "s" : ""} sur ${qs.length}</span>
+      <h1>Vos réponses comparées aux candidats</h1>
+      <p class="lede">${lead}</p>
+      <ol class="qrank">${rows}</ol>
+      <p class="muted">Pourcentage d'accord sur les affirmations où vous avez répondu et où le candidat a une position connue. Ce n'est pas une consigne de vote : ouvrez le détail pour vérifier chaque position.</p>
+      <div class="share-row">
+        ${mode === "court" ? `<a class="btn" href="#qcm-long" data-qstart="long">Continuer avec la version longue</a>` : ""}
+        <a class="btn" href="#qcm-${mode}" data-qstart="${mode}">Modifier mes réponses</a>
+        <button class="btn" data-qreset>Recommencer</button>
+        <button class="btn" data-share="${BASE}#qcm" data-title="De quel candidat êtes-vous le plus proche ?">Partager le questionnaire</button>
+      </div>
+    </div>
+    <section class="hsec" aria-labelledby="h-qdet">
+      <div class="phead"><div><h2 id="h-qdet">Le détail, affirmation par affirmation</h2><p class="muted">Votre réponse, puis la position de chaque candidat.</p></div></div>
+      <div class="qdets">${det}</div>
+    </section>
+    ${qcmMethod()}
+  </main></div>
+  ${footer()}`;
+}
+
+function qcmClick(e){
+  const st = e.target.closest("[data-qstart]");
+  if (st) { qcm.mode = st.dataset.qstart; qcm.i = 0; qcmSave(); return false; }
+  if (e.target.closest("[data-qreset]")) { qcm = {mode: "court", i: 0, ans: {}}; qcmSave(); if (location.hash === "#qcm") render(); else location.hash = "qcm"; return true; }
+  const qa = e.target.closest("[data-qa]");
+  if (qa) { const qs = qcmList(qcm.mode), q = qs[qcm.i], imp = document.querySelector("[data-qimp]")?.checked;
+    qcm.ans[q.id] = {v: +qa.dataset.qa, imp: !!imp && qa.dataset.qa !== "0"};
+    qcm.i++; qcmSave();
+    if (qcm.i >= qs.length) { qcm.i = qs.length - 1; qcmSave(); location.hash = "qcm-resultat"; } else { render(); document.getElementById("qstmt")?.focus(); }
+    return true; }
+  const nv = e.target.closest("[data-qnav]");
+  if (nv) { qcm.i = Math.max(0, qcm.i + +nv.dataset.qnav); qcmSave(); render(); return true; }
+  return false;
+}
+document.addEventListener("change", (e) => {
+  if (!e.target.matches("[data-qimp]")) return;
+  const q = qcmList(qcm.mode)[qcm.i], a = qcm.ans[q.id];
+  if (a && a.v !== 0) { a.imp = e.target.checked; qcmSave(); }
+});
+
 function render(){
   const h = location.hash.slice(1);
   let html, anchor = null;
   const m = h.match(/^theme-([a-z]+)(?:-(\d+)(?:-([a-z-]+))?)?$/), mc = h.match(/^comparer-([a-z]+)(?:\/(.*))?$/);
-  if (mc && theme(mc[1])) html = compareView(theme(mc[1]), cmpIds(mc[2]));
+  const mq = h.match(/^qcm(?:-(court|long|resultat))?$/);
+  if (mq) html = mq[1] === "resultat" ? (qcmDone(qcm.mode) ? qcmResult() : qcmIntro()) : mq[1] ? qcmQuestion(mq[1]) : qcmIntro();
+  else if (mc && theme(mc[1])) html = compareView(theme(mc[1]), cmpIds(mc[2]));
   else if (m && theme(m[1])) { if (m[2] !== undefined) { openQ.add(m[1] + "-" + m[2]); anchor = "q-" + m[2]; if (m[3] && focusC && focusC !== m[3]) focusC = ""; } html = themeView(theme(m[1])); }
   else if (h.startsWith("candidat-") && cand(h.slice(9))) html = candView(cand(h.slice(9)));
   else { html = home(); if (["themes","candidats","tableau"].includes(h)) anchor = h; }
   $("#app").innerHTML = html;
   const SUF = "Comparateur Présidentielle 2027";
-  document.title = mc && theme(mc[1]) ? `Comparer · ${theme(mc[1]).nom} · ${SUF}`
+  document.title = mq ? `QCM : de quel candidat êtes-vous le plus proche ? · ${SUF}` : mc && theme(mc[1]) ? `Comparer · ${theme(mc[1]).nom} · ${SUF}`
     : m && theme(m[1]) ? `${m[2] !== undefined && theme(m[1]).sa[+m[2]] ? (COURT[m[1]]?.[+m[2]] || saShort(theme(m[1]).sa[+m[2]])) + " · " : ""}${theme(m[1]).nom} · ${SUF}`
     : h.startsWith("candidat-") && cand(h.slice(9)) ? `${cand(h.slice(9)).nom} · ${SUF}` : SUF;
   const tb = document.querySelector(".topbar"); if (tb) document.documentElement.style.setProperty("--tb", tb.offsetHeight + "px");
@@ -2084,6 +2297,7 @@ function render(){
 
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".cards").forEach(g => { if (g.querySelector(".detail")) { const c = g.querySelector(".card.sel .card-btn"); closePanel(g); c?.focus(); } }); });
 document.addEventListener("click", (e) => {
+  if (qcmClick(e)) return;
   if (e.target.closest("[data-skip]")) { e.preventDefault(); const mn = document.getElementById("contenu"); if (mn) { mn.focus(); mn.scrollIntoView(); } return; }
   const fs = e.target.closest("[data-fxsort]");
   if (fs) { const sec = fs.closest(".fxsum"), t = theme(sec.dataset.t), openD = [...sec.querySelectorAll("details")].map(d => d.open);
