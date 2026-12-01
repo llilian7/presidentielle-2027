@@ -354,7 +354,10 @@ details.crow.flash{box-shadow:0 0 0 3px var(--accent)}
   .ovcg{grid-template-columns:1fr}
   .ovrank button{grid-template-columns:118px minmax(0,1fr) 46px;font-size:.82rem}
 }
-@media print{.ovw{display:none!important}}
+.ovw .radar{border:0;box-shadow:none;padding:0;margin:0;background:none}
+.ovw .radar .rhead .eyebrow{display:none}
+.ovw .radar .rhead h2{font-size:1.05rem}
+@media print{.ovw:not(:has(.radar)){display:none!important}.ovw .seg{display:none!important}}
 
 .rbody{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:8px 24px;align-items:start}
 .rfig{margin:0;display:grid;gap:8px;min-width:0}
@@ -2242,15 +2245,16 @@ function ovProx(c){
     <div class="ovpairs" aria-live="polite"><h4>D'accord avec ${esc(sel.o.nom)} sur ${plur(sel.agree.length, "position", "positions")}</h4>${li(sel.agree)}<h4>Opposés sur ${sel.oppose.length}</h4>${li(sel.oppose)}</div></div></div>
     <p class="muted rnote">Plus un candidat est proche du centre, plus il partage de positions avec ${esc(c.nom)}. Ce n'est pas un classement gauche-droite : seules comptent les questions où les deux ont une position connue pour 2027.</p>`;
 }
-function ovHTML(c){
+function ovHTML(c, withPos){
   OVAX ||= ovAxes();
-  if (!OVAX.some(ax => ax.p[c.id])) return "";
+  withPos ||= THEMES.filter(t => answered(t).some(k => POSITIONS[c.id]?.[t.id]?.[k]));
+  if (!OVAX.some(ax => ax.p[c.id])) return radarHTML(c, withPos);
   if (ovCand !== c.id) { ovCand = c.id; ovOpen = null; ovSel = null; ovOther = null; ovThF = ""; }
   const lui = ovFem(c) ? "elle" : "lui";
-  const tabs = `<div class="seg" role="group" aria-label="Vue">${[["marq", "Ses marqueurs"], ["prox", `Qui pense comme ${lui}`]].map(([id, l]) => `<button class="btn" data-ovtab="${id}" aria-pressed="${ovTab === id}">${l}</button>`).join("")}</div>`;
+  const tabs = `<div class="seg" role="group" aria-label="Vue">${[["marq", "Ses marqueurs"], ["prox", `Qui pense comme ${lui}`]].concat(withPos.length ? [["fx", "Faisabilité"]] : []).map(([id, l]) => `<button class="btn" data-ovtab="${id}" aria-pressed="${ovTab === id}">${l}</button>`).join("")}</div>`;
   requestAnimationFrame(ovLinks);
   return `<section class="ovw" aria-labelledby="h-ovw"><div class="rhead"><div><span class="eyebrow">Vue d'ensemble</span><h2 id="h-ovw">Ce qui distingue son projet</h2></div>${tabs}</div>
-    ${ovTab === "marq" ? ovMarq(c) : ovProx(c)}</section>`;
+    ${ovTab === "fx" && withPos.length ? radarHTML(c, withPos) : ovTab === "prox" ? ovProx(c) : ovMarq(c)}</section>`;
 }
 function ovLinks(){
   const el = document.querySelector(".ovtree"), svg = el?.querySelector("svg.ovlinks"); if (!svg) return;
@@ -2314,8 +2318,7 @@ function candView(c){
         <div><span class="eyebrow">${esc(c.statut)}</span><h1>${esc(c.nom)}</h1><p class="muted">${esc(c.parti)} · ${totalAnswered()} question${totalAnswered() > 1 ? "s" : ""} comparée${totalAnswered() > 1 ? "s" : ""} : <b>${plur(cnt.r, "réponse", "réponses")} pour 2027</b>${cnt.o ? ` · ${plur(cnt.o, "position ancienne", "positions anciennes")}` : ""} · ${cnt.u} sans réponse connue</p></div></div>
         ${orderToggle()}</div>
       ${cnt.r * 2 < totalAnswered() ? `<p class="ccov"><b>${esc(c.nom)} a une réponse pour 2027 à ${cnt.r} des ${totalAnswered()} questions comparées.</b> Tous les candidats n'ont pas encore publié de programme complet : une question sans réponse veut dire qu'on n'a pas trouvé de position récente, pas que le candidat s'y oppose. La fiche se complète à chaque nouvelle publication.</p>` : ""}
-      ${ovHTML(c)}
-      ${radarHTML(c, withPos)}
+      ${ovHTML(c, withPos)}
       ${withPos.length ? `<div class="ctools"><h2>Ses réponses, thème par thème</h2><span class="toolbar"><button class="btn" data-allc>${withPos.every(t => openC.has(t.id)) ? "Tout replier" : "Tout déplier"}</button><button class="btn" data-print title="Imprimer ou enregistrer en PDF, toutes les réponses dépliées">Imprimer</button></span></div>` : ""}
       <div class="qlist">${sections}</div>
       ${later.length ? `<section class="hsec" aria-labelledby="h-later"><h2 id="h-later">Thèmes à venir</h2>
