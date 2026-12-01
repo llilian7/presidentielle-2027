@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Les mêmes questions à chaque candidat à la présidentielle 2027 : réponses courtes, chiffres, mesures expliquées, sources et faisabilité.">
+<link rel="canonical" href="https://llilian7.github.io/presidentielle-2027/">
 <meta property="og:title" content="Comparateur Présidentielle 2027">
 <meta property="og:description" content="Les mêmes questions à chaque candidat : réponses, mesures, sources et faisabilité.">
 <meta property="og:type" content="website">
@@ -11,6 +12,7 @@
 <meta property="og:image" content="https://llilian7.github.io/presidentielle-2027/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#264a6e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23264a6e%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-size=%2211%22 font-family=%22sans-serif%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3E2027%3C/text%3E%3C/svg%3E">
@@ -762,6 +764,38 @@ details.fxmore{border-top:1px solid var(--line);padding-top:10px}
 #tableau>details,#tableau .scroll{min-width:0;max-width:100%}
 .avkey i{display:inline-block;width:18px;height:14px;border-radius:4px;box-shadow:inset 0 0 0 1px var(--line)}
 .matrix:has(.av) td{padding:6px 3px}
+
+/* Duel, coûts, QCM par thème, glossaire, impression (1er décembre 2026) */
+.duel-pick{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.duel-vs{color:var(--muted);font-weight:700}
+.dbody{display:grid;gap:14px}
+.dq h3{font-size:1.02rem}
+.dq{box-shadow:none}
+.cost-why{display:grid;gap:8px;max-width:90ch}
+.cost-m{margin:0;padding-left:1.2em;font-size:.92rem}
+.qth{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.qth-t{display:grid;gap:8px;align-content:start}
+.qth-l{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:.86rem}
+.qth-l li{display:grid;grid-template-columns:minmax(0,10em) minmax(40px,1fr) 3em;gap:8px;align-items:center}
+.qth-l li span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qth-l small{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+abbr.gl{text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:help;border-radius:3px}
+abbr.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.gl-pop{position:fixed;z-index:50;background:var(--ink);color:var(--bg);padding:10px 12px;border-radius:10px;font-size:.86rem;line-height:1.45;box-shadow:0 6px 24px rgba(0,0,0,.25);pointer-events:none}
+.gl-pop b{font-family:var(--display);margin-right:4px}
+@media print{
+  :root{--bg:#fff;--surface:#fff;--sunk:#f2f2f2;--ink:#000;--muted:#333;--line:#bbb;--shadow:none}
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  body{background:#fff;padding:0;font-size:11pt}
+  body::before,.topbar,.side,.mnav,.totop,.skip,.toast,.gl-pop,footer,.btn,.seg,.toolbar,.qtools,.pick,.duel-pick,.cmp-pick,.cmp-tnav,.cmp-jump,.cmp-sticky,.cw-x,.pager,.chev,.qfoot,.card-end,.share-row,.nouv,.srch,.rtabs{display:none!important}
+  .shell{display:block;padding:0;max-width:none}
+  .main{gap:14px}
+  .card,.cq,.panel,.ccard,details.crow,details.qsec,.ax,.cc{box-shadow:none;break-inside:avoid}
+  details.qsec,details.tsec{break-inside:auto}
+  a{text-decoration:none}
+  .ab .meta-row a[href^="http"]::after{content:" (" attr(href) ")";font-size:8pt;word-break:break-all}
+  abbr.gl{text-decoration:none}
+}
 </style>
 </head>
 <body>
@@ -1383,7 +1417,7 @@ function home(){
         <h1>Les mêmes questions à chaque candidat</h1>
         <p class="lede">Une réponse courte par candidat, puis ses chiffres, ses mesures expliquées simplement et ses sources. Pas de classement : les seules notes portent sur la faisabilité, selon une grille publique.</p>
         <form class="srch hsrch" role="search" data-srchgo><input type="search" name="q" placeholder="Rechercher : retraites, 49.3, nucléaire…" aria-label="Rechercher dans le comparateur" enterkeyhint="search"><button class="btn">Rechercher</button></form>
-        <div class="share-row"><a class="btn" href="#theme-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Voir les thèmes →</a><a class="btn" href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Comparer des candidats</a><a class="btn" href="#qcm">De qui êtes-vous proche ? QCM</a><button class="btn" data-share="${BASE}" data-title="Comparateur Présidentielle 2027">Partager le site</button></div>
+        <div class="share-row"><a class="btn" href="#theme-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Voir les thèmes →</a><a class="btn" href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}">Comparer des candidats</a><a class="btn" href="#qcm">De qui êtes-vous proche ? QCM</a><a class="btn" href="#duel">Duel entre deux candidats</a><a class="btn" href="#couts">Ce que coûtent les programmes</a><button class="btn" data-share="${BASE}" data-title="Comparateur Présidentielle 2027">Partager le site</button></div>
       </div>
       <dl class="stats">
         <div><dt>Premier tour dans</dt><dd>${daysLeft()} <small>jours</small></dd></div>
@@ -1419,6 +1453,8 @@ function home(){
 
 /* Journal public et daté des corrections */
 const JOURNAL = [
+  {date: "1er décembre 2026", texte: "Chaque thème, chaque candidat et chaque duel a maintenant sa propre adresse (par exemple /themes/sante/ ou /duels/le-pen-et-melenchon/), avec son titre et son image d'aperçu, pour être trouvé par les moteurs de recherche et partagé. Les données du site sont téléchargeables en JSON et en CSV sous Licence Ouverte 2.0."},
+  {date: "1er décembre 2026", texte: "Nouveautés du site : duel entre deux candidats sur tous les thèmes, avec un filtre (ils s'opposent, ils sont d'accord, un seul se prononce) ; page « Ce que coûtent les programmes » (chiffrage annoncé par chaque candidat et propositions de plus de 1 Md€ par an sans financement complet) ; résultat du questionnaire thème par thème ; bouton Imprimer sur les fiches, les thèmes et les duels ; définition des sigles (OQTF, 49.3, AME…) au survol ou au toucher."},
   {date: "1er décembre 2026", texte: "Tableau « Avancement de la collecte » refait : pour chaque candidat et chaque thème, le nombre de réponses pour 2027 et le nombre de réponses notées, au lieu du nombre de questions renseignées (qui comptait aussi les positions anciennes et les questions sans réponse connue). Une colonne Total a été ajoutée."},
   {date: "1er décembre 2026", texte: "Nouveautés du site : une recherche dans toutes les questions et réponses (loupe en haut de page) ; un lien « Signaler une erreur » sous chaque réponse ; le résultat du questionnaire peut être partagé par un lien ; à chaque visite, les réponses ajoutées ou modifiées depuis la précédente sont signalées."},
   {date: "30 novembre 2026", texte: "Nouveau questionnaire « De quel candidat êtes-vous le plus proche ? » : 20 affirmations en version courte, 31 en version longue, tirées des questions du site. La position de chaque candidat est codée à partir de ses réponses pour 2027 ; un candidat sans position connue n'est jamais compté comme opposé. Méthode et détail de chaque codage sur la page du questionnaire."},
@@ -1454,6 +1490,7 @@ const JOURNAL = [
 function footer(){
   return `<footer>
     <p><b>Qui est suivi ?</b> Tout candidat qui remplit l'un de ces critères : au moins 3 % dans deux sondages récents d'instituts différents ; soutien d'un parti ayant un groupe à l'Assemblée nationale ou un élu au Parlement européen ; parti qualifié à la présidentielle de 2022. La liste sera remplacée par la liste officielle du Conseil constitutionnel en mars 2027.</p>
+    <p><b>Données ouvertes.</b> Toutes les réponses, notes, sources et points de comparaison sont téléchargeables, sous Licence Ouverte 2.0 (Etalab) : <a href="${SITE}donnees/comparateur-presidentielle-2027.json">fichier JSON complet</a> · <a href="${SITE}donnees/reponses.csv">tableau CSV des réponses</a>. Les citations restent la propriété de leurs auteurs.</p>
     <p><b>D'où viennent les positions ?</b> Programmes officiels, discours et votes au Parlement, chacun avec son lien et sa date. Mise à jour : ${UPDATED}.</p>
     <details><summary><b>Journal des modifications</b></summary><ul class="journal">${JOURNAL.map(j => `<li>${journalNew(j) ? `<span class="nouv-b">Nouveau</span> ` : ""}<b>${esc(j.date)}</b> : ${esc(j.texte)}</li>`).join("")}</ul></details>
   </footer>`;
@@ -1949,7 +1986,7 @@ function themeView(t){
       <div class="phead"><div><span class="eyebrow">Thème</span><h1>${esc(t.nom)}</h1>
         <p class="muted">${done.length ? `${done.length} question${done.length > 1 ? "s" : ""} comparée${done.length > 1 ? "s" : ""} sur ${t.sa.length}. Ouvrez une question pour voir les réponses, puis une carte pour le détail.` : `Aucune question n'est encore comparée sur ce thème.`}</p></div>
         ${done.length ? orderToggle() : ""}</div>
-      ${done.length ? `<div class="qtools">${pick}<span class="toolbar"><a class="btn" href="#comparer-${t.id}${focusC ? "/" + focusC : ""}">Comparer des candidats →</a><button class="btn" data-allq>${allOpen ? "Tout replier" : "Tout déplier"}</button></span></div>` : ""}
+      ${done.length ? `<div class="qtools">${pick}<span class="toolbar"><a class="btn" href="#comparer-${t.id}${focusC ? "/" + focusC : ""}">Comparer des candidats →</a><button class="btn" data-allq>${allOpen ? "Tout replier" : "Tout déplier"}</button><button class="btn" data-print title="Imprimer ou enregistrer en PDF, toutes les questions dépliées">Imprimer</button></span></div>` : ""}
       ${fxSummaryHTML(t, t.sa.map((s, k) => k))}
       <div class="qlist">${qs}</div>
       ${todo.length ? `<section class="hsec" aria-labelledby="h-later"><h2 id="h-later">${done.length ? "Questions à venir" : "Questions prévues"}</h2>
@@ -2074,11 +2111,11 @@ function candView(c){
         ${orderToggle()}</div>
       ${cnt.r * 2 < totalAnswered() ? `<p class="ccov"><b>${esc(c.nom)} a une réponse pour 2027 à ${cnt.r} des ${totalAnswered()} questions comparées.</b> Tous les candidats n'ont pas encore publié de programme complet : une question sans réponse veut dire qu'on n'a pas trouvé de position récente, pas que le candidat s'y oppose. La fiche se complète à chaque nouvelle publication.</p>` : ""}
       ${radarHTML(c, withPos)}
-      ${withPos.length ? `<div class="ctools"><h2>Ses réponses, thème par thème</h2><button class="btn" data-allc>${withPos.every(t => openC.has(t.id)) ? "Tout replier" : "Tout déplier"}</button></div>` : ""}
+      ${withPos.length ? `<div class="ctools"><h2>Ses réponses, thème par thème</h2><span class="toolbar"><button class="btn" data-allc>${withPos.every(t => openC.has(t.id)) ? "Tout replier" : "Tout déplier"}</button><button class="btn" data-print title="Imprimer ou enregistrer en PDF, toutes les réponses dépliées">Imprimer</button></span></div>` : ""}
       <div class="qlist">${sections}</div>
       ${later.length ? `<section class="hsec" aria-labelledby="h-later"><h2 id="h-later">Thèmes à venir</h2>
         <div class="later">${later.map(t => `<span>${esc(t.nom)}</span>`).join("")}</div></section>` : ""}
-      ${withPos.length ? `<p><a class="btn" href="#comparer-${withPos[0].id}/${c.id}">Comparer avec d'autres candidats →</a></p>` : ""}
+      ${withPos.length ? `<div class="share-row"><a class="btn" href="#comparer-${withPos[0].id}/${c.id}">Comparer avec d'autres candidats →</a><label class="pick"><span class="muted">Duel sur tous les thèmes avec</span><select data-duelwith="${c.id}"><option value="">Choisir…</option>${byName.filter(x => x !== c).map(x => `<option value="${x.id}">${esc(x.nom)}</option>`).join("")}</select></label></div>` : ""}
       <div class="pager"><a class="btn" href="#candidat-${prev.id}">← ${esc(prev.nom)}</a><a class="btn" href="#candidat-${next.id}">${esc(next.nom)} →</a></div>
     </main></div>
   ${footer()}`;
@@ -2196,7 +2233,7 @@ function compareView(t, ids){
         <a class="qlink" href="#candidat-${c.id}">Toutes ses réponses →</a></div>`; }).join("");
     body = `<div class="cmp-who" style="--n:${n}">${who}</div>
       <div class="cmp-tot"><span class="tot"><b>${tot.commun}</b> point${tot.commun > 1 ? "s" : ""} commun${tot.commun > 1 ? "s" : ""}</span><span class="tot diverge"><b>${tot.diverge}</b> différence${tot.diverge > 1 ? "s" : ""}</span><span class="tot"><b>${tot.seul}</b> proposition${tot.seul > 1 ? "s" : ""} d'un seul</span>
-        <button class="btn" data-share="${BASE}${cmpHref(t.id, ids)}" data-title="${esc(sel.map(c => c.nom).join(" et "))} : ${esc(t.nom)}">Partager cette comparaison</button></div>
+        <button class="btn" data-share="${BASE}${cmpHref(t.id, ids)}" data-title="${esc(sel.map(c => c.nom).join(" et "))} : ${esc(t.nom)}">Partager cette comparaison</button>${n === 2 ? `<a class="btn" href="${duelHref(ids[0], ids[1])}">Duel sur tous les thèmes →</a>` : ""}</div>
       <p class="cmp-note">« Pour », « contre » et « nuancé » résument la position de chaque candidat sur des propositions précises, à partir de ses réponses et de leurs sources. Une position ancienne est suivie de son année.</p>
       <nav class="cmp-jump" aria-label="Questions">${jump.join("")}</nav>
       <div class="cmp-sticky" aria-hidden="true"><div class="row${many}" style="--n:${n}">${sel.map(c => `<span>${esc(lastName(c))}</span>`).join("")}</div></div>
@@ -2325,6 +2362,7 @@ function qcmResult(shared){
       </div>
       ${top ? `<p class="muted">« Partager mon résultat » crée un lien qui contient vos réponses : la personne qui l'ouvre voit le même classement et le détail de vos réponses.</p>` : ""}`}
     </div>
+    ${qcmThemesHTML(mode, ans)}
     <section class="hsec" aria-labelledby="h-qdet">
       <div class="phead"><div><h2 id="h-qdet">Le détail, affirmation par affirmation</h2><p class="muted">${shared ? "La réponse partagée" : "Votre réponse"}, puis la position de chaque candidat.</p></div></div>
       <div class="qdets">${det}</div>
@@ -2358,8 +2396,11 @@ function render(){
   const h = location.hash.slice(1);
   let html, anchor = null;
   const m = h.match(/^theme-([a-z]+)(?:-(\d+)(?:-([a-z-]+))?)?$/), mc = h.match(/^comparer-([a-z]+)(?:\/(.*))?$/);
+  const md = h.match(/^duel(?:\/(.*))?$/), mco = h === "couts";
   const mq = h.match(/^qcm(?:-(court|long|resultat))?$/), mp = h.match(/^qcm-partage-(court|long)-([abcdABCD0_]+)$/), ms = h.match(/^recherche(?:\/(.*))?$/);
-  if (ms) { try { srchQ = decodeURIComponent(ms[1] || ""); } catch(e) { srchQ = ms[1] || ""; } html = searchView(); }
+  if (md) { const [a, b] = duelIds(md[1]); html = duelView(a, b); }
+  else if (mco) html = coutsView();
+  else if (ms) { try { srchQ = decodeURIComponent(ms[1] || ""); } catch(e) { srchQ = ms[1] || ""; } html = searchView(); }
   else if (mp) html = qcmResult({mode: mp[1], ans: qcmDecode(mp[1], mp[2])});
   else if (mq) html = mq[1] === "resultat" ? (qcmDone(qcm.mode) ? qcmResult() : qcmIntro()) : mq[1] ? qcmQuestion(mq[1]) : qcmIntro();
   else if (mc && theme(mc[1])) html = compareView(theme(mc[1]), cmpIds(mc[2]));
@@ -2368,7 +2409,7 @@ function render(){
   else { html = home(); if (["themes","candidats","tableau"].includes(h)) anchor = h; }
   $("#app").innerHTML = html;
   const SUF = "Comparateur Présidentielle 2027";
-  document.title = ms ? `Recherche${srchQ.trim() ? ` : ${srchQ.trim()}` : ""} · ${SUF}` : mp ? `Résultat partagé · QCM · ${SUF}` : mq ? `QCM : de quel candidat êtes-vous le plus proche ? · ${SUF}` : mc && theme(mc[1]) ? `Comparer · ${theme(mc[1]).nom} · ${SUF}`
+  document.title = md ? (() => { const [a, b] = duelIds(md[1]); return a && b ? `${cand(a).nom} et ${cand(b).nom} · Duel · ${SUF}` : `Duel · ${SUF}`; })() : mco ? `Ce que coûtent les programmes · ${SUF}` : ms ? `Recherche${srchQ.trim() ? ` : ${srchQ.trim()}` : ""} · ${SUF}` : mp ? `Résultat partagé · QCM · ${SUF}` : mq ? `QCM : de quel candidat êtes-vous le plus proche ? · ${SUF}` : mc && theme(mc[1]) ? `Comparer · ${theme(mc[1]).nom} · ${SUF}`
     : m && theme(m[1]) ? `${m[2] !== undefined && theme(m[1]).sa[+m[2]] ? (COURT[m[1]]?.[+m[2]] || saShort(theme(m[1]).sa[+m[2]])) + " · " : ""}${theme(m[1]).nom} · ${SUF}`
     : h.startsWith("candidat-") && cand(h.slice(9)) ? `${cand(h.slice(9)).nom} · ${SUF}` : SUF;
   const tb = document.querySelector(".topbar"); if (tb) document.documentElement.style.setProperty("--tb", tb.offsetHeight + "px");
@@ -2383,6 +2424,9 @@ function render(){
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".cards").forEach(g => { if (g.querySelector(".detail")) { const c = g.querySelector(".card.sel .card-btn"); closePanel(g); c?.focus(); } }); });
 document.addEventListener("click", (e) => {
   if (qcmClick(e)) return;
+  const df = e.target.closest("[data-duelf]");
+  if (df) { duelF = df.dataset.duelf; const y = window.scrollY; render(); window.scrollTo(0, y); document.querySelector(`[data-duelf="${duelF}"]`)?.focus(); return; }
+  if (e.target.closest("[data-print]")) { window.print(); return; }
   if (e.target.closest("[data-nouvhide]")) { NOUV.hide = true; nouvSave(); const y = window.scrollY; render(); window.scrollTo(0, y); toast("Les nouveautés sont masquées pour cette visite."); return; }
   if (e.target.closest("[data-srchall]")) { srchC = ""; const sel = document.querySelector("[data-srchc]"); if (sel) sel.value = ""; const r = $("#sres"); if (r) r.innerHTML = searchResults(); return; }
   if (e.target.closest("[data-skip]")) { e.preventDefault(); const mn = document.getElementById("contenu"); if (mn) { mn.focus(); mn.scrollIntoView(); } return; }
@@ -2423,7 +2467,7 @@ window.addEventListener("hashchange", render);
 document.addEventListener("toggle", (e) => {
   const d = e.target;
   if (d.matches && d.matches("details.tsec, details.crow")) { const id = d.dataset.ct || d.dataset.ck; if (d.open) openC.add(id); else openC.delete(id);
-    const ac = document.querySelector("[data-allc]"); if (ac && d.matches(".tsec")) ac.textContent = [...document.querySelectorAll("details.tsec")].every(x => x.open) ? "Tout replier" : "Tout déplier"; return; } if (!d.matches || !d.matches("details.qsec")) return;
+    const ac = document.querySelector("[data-allc]"); if (ac && d.matches(".tsec")) ac.textContent = [...document.querySelectorAll("details.tsec")].every(x => x.open) ? "Tout replier" : "Tout déplier"; return; } if (!d.matches || !d.matches("details.qsec[data-q]")) return;
   const q = d.dataset.q, own = "#theme-" + q;
   if (d.open) { openQ.add(q); if (location.hash !== own && !location.hash.startsWith(own + "-")) history.replaceState(null, "", own); }
   else { openQ.delete(q); if (location.hash === own || location.hash.startsWith(own + "-")) history.replaceState(null, "", "#theme-" + q.split("-")[0]); }
@@ -2627,6 +2671,211 @@ document.addEventListener("submit", (e) => {
   if (f.matches("[data-srchgo]")) { e.preventDefault(); const q = f.querySelector("input").value.trim(); location.hash = "recherche" + (q ? "/" + encodeURIComponent(q) : ""); }
 });
 
+/* ===== Duel : deux candidats sur tous les thèmes (1er décembre 2026) ===== */
+let duelF = "tout";
+const duelHref = (a, b) => `#duel/${a}/${b}`;
+function duelIds(s){ const [a, b] = (s || "").split("/"); return [cand(a) ? a : "", cand(b) && b !== a ? b : ""]; }
+function duelView(a, b){
+  const A = cand(a), B = cand(b), ids = [a, b].filter(Boolean), sel = ids.map(cand);
+  const opt = (cur, other) => `<option value="">Choisir…</option>${byName.map(c => `<option value="${c.id}"${c.id === cur ? " selected" : ""}${c.id === other ? " disabled" : ""}>${esc(c.nom)}</option>`).join("")}`;
+  const pick = `<div class="duel-pick"><label class="pick"><span class="muted">Candidat 1</span><select data-duel="0" aria-label="Premier candidat">${opt(a, b)}</select></label>
+    <span class="duel-vs" aria-hidden="true">et</span>
+    <label class="pick"><span class="muted">Candidat 2</span><select data-duel="1" aria-label="Second candidat">${opt(b, a)}</select></label></div>`;
+  const head = `<div class="phead"><div><span class="eyebrow">Duel · tous les thèmes</span><h1>${A && B ? `${esc(A.nom)} et ${esc(B.nom)}` : "Deux candidats, tous les thèmes"}</h1>
+    <p class="muted">Ce qui rapproche et ce qui oppose deux candidats sur l'ensemble des questions, à partir des points de comparaison de chaque thème.</p></div></div>${pick}`;
+  let body = "";
+  if (!A || !B) body = `<div class="panel cmp-empty"><h2>Choisissez deux candidats</h2><p class="muted">Avec les deux menus ci-dessus.</p></div>`;
+  else {
+    const tot = {commun: 0, diverge: 0, seul: 0};
+    const want = (s) => duelF === "tout" || (duelF === "oppose" && s === "diverge") || (duelF === "accord" && s === "commun") || (duelF === "seul" && s === "seul");
+    const sections = THEMES.map(t => {
+      const qs = answered(t).map(k => {
+        const AX = (AXES[t.id] || {})[k] || [], g = {commun: [], diverge: [], seul: []};
+        AX.forEach(ax => { const s = axStatus(ax, ids); if (s === "partiel") g.commun.push(ax); else if (g[s]) g[s].push(ax); });
+        tot.commun += g.commun.length; tot.diverge += g.diverge.length; tot.seul += g.seul.length;
+        const rows = [
+          want("diverge") && g.diverge.length ? `<div class="cg"><h4 class="cg-h">Ce qui les oppose</h4><ul class="axl">${g.diverge.map(ax => `<li class="ax"><p class="ax-t">${esc(ax.t)}</p><div class="axv" style="--n:2">${sel.map(c => `<div><span class="nm">${esc(lastName(c))}</span>${posHTML(ax.p[c.id])}</div>`).join("")}</div></li>`).join("")}</ul></div>` : "",
+          want("commun") && g.commun.length ? `<div class="cg"><h4 class="cg-h same">Ce qui les rapproche</h4><ul class="axl">${g.commun.map(ax => { const v = ax.p[a].v, ns = ids.filter(id => ax.p[id].n || ax.p[id].an).map(id => `${esc(lastName(cand(id)))} : ${ax.p[id].n ? esc(ax.p[id].n) : ""}${ax.p[id].an ? ` (${ax.p[id].an})` : ""}`).join(" · ");
+            return `<li class="ax ax-c"><span class="pos ${POS[String(v)][2]}"><span aria-hidden="true">${POS[String(v)][1]}</span>Les deux : ${POS[String(v)][0].toLowerCase()}</span><span class="ax-t">${esc(ax.t)}</span>${ns ? `<small>${ns}</small>` : ""}</li>`; }).join("")}</ul></div>` : "",
+          want("seul") && g.seul.length ? `<div class="cg"><h4 class="cg-h">Un seul se prononce</h4><ul class="axl">${g.seul.map(ax => { const id = ids.find(i => ax.p[i]);
+            return `<li class="ax ax-c">${posHTML(ax.p[id], false)}<span class="ax-t"><b>${esc(lastName(cand(id)))}</b> : ${esc(ax.t)}${ax.p[id].n ? ` (${esc(ax.p[id].n)})` : ""}</span></li>`; }).join("")}</ul></div>` : ""
+        ].join("");
+        if (duelF !== "tout" && !rows) return null;
+        const cols = sel.map(c => { const p = POSITIONS[c.id]?.[t.id]?.[k];
+          return `<div class="cc"><div class="cc-h">${esc(c.nom)}</div>${p && !noPos(p) ? `<p class="cc-r">${esc(p.reponse || p.texte)}</p>` : `<p class="cc-r unk">Pas de réponse connue</p>`}</div>`; }).join("");
+        return {g, html: `<section class="cq dq"><div class="cq-h"><span class="eyebrow">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}</span><h3>${esc(qText(t, k))}</h3>
+          ${AX.length ? `<p class="cq-n"><span><b>${g.commun.length}</b> en commun</span><span><b>${g.diverge.length}</b> opposé${g.diverge.length > 1 ? "s" : ""}</span><span><b>${g.seul.length}</b> d'un seul</span></p>` : ""}</div>
+          ${duelF === "tout" ? `<div class="cmp-cols" style="--n:2">${cols}</div>` : ""}
+          ${rows || (AX.length ? `<p class="cmp-note">Ni l'un ni l'autre ne se prononce sur les points de comparaison de cette question.</p>` : `<p class="cmp-note">Points de comparaison pas encore établis pour cette question.</p>`)}
+          <p class="cq-foot"><a href="#theme-${t.id}-${k}">Détail, chiffres et sources →</a></p></section>`};
+      }).filter(Boolean);
+      if (!qs.length) return "";
+      const s = qs.reduce((x, q) => ({c: x.c + q.g.commun.length, d: x.d + q.g.diverge.length}), {c: 0, d: 0});
+      return `<details class="qsec dtheme" open><summary><span class="qsum-t"><span class="eyebrow">Thème</span><h2>${esc(t.nom)}</h2><span class="qmeta">${plur(s.c, "point commun", "points communs")} · ${plur(s.d, "opposition", "oppositions")}</span></span><span class="chev" aria-hidden="true"></span></summary>
+        <div class="qbody dbody">${qs.map(q => q.html).join("")}<p class="cq-foot"><a href="#comparer-${t.id}/${a},${b}">Comparer ${esc(t.nom.toLowerCase())} en détail →</a></p></div></details>`;
+    }).join("");
+    const F = [["tout", "Tout"], ["oppose", "Ils s'opposent"], ["accord", "Ils sont d'accord"], ["seul", "Un seul se prononce"]];
+    body = `<div class="cmp-tot"><span class="tot"><b>${tot.commun}</b> point${tot.commun > 1 ? "s" : ""} commun${tot.commun > 1 ? "s" : ""}</span><span class="tot diverge"><b>${tot.diverge}</b> opposition${tot.diverge > 1 ? "s" : ""}</span><span class="tot"><b>${tot.seul}</b> proposition${tot.seul > 1 ? "s" : ""} d'un seul</span>
+        <button class="btn" data-share="${BASE}${duelHref(a, b)}" data-title="${esc(A.nom)} et ${esc(B.nom)} : tous les thèmes">Partager ce duel</button><button class="btn" data-print>Imprimer</button></div>
+      <div class="toolbar" role="group" aria-label="Filtrer"><span class="muted">Afficher</span><div class="seg">${F.map(([v, l]) => `<button class="btn" data-duelf="${v}" aria-pressed="${duelF === v}">${l}</button>`).join("")}</div></div>
+      <p class="cmp-note">« Pour », « contre » et « nuancé » résument la position de chaque candidat sur des propositions précises, à partir de ses réponses et de leurs sources. Un candidat sans position connue n'est jamais compté comme opposé.</p>
+      <div class="qlist">${sections || `<div class="panel cmp-empty"><h2>Rien à afficher avec ce filtre</h2></div>`}</div>`;
+  }
+  return `${topbar("cmp")}
+  <div class="shell full"><main class="main" id="contenu" tabindex="-1">${head}${body}</main></div>
+  ${footer()}`;
+}
+document.addEventListener("change", (e) => {
+  if (!e.target.matches("[data-duel]")) return;
+  const m = location.hash.match(/^#duel\/(.*)$/), ids = duelIds(m ? m[1] : "");
+  ids[+e.target.dataset.duel] = e.target.value;
+  location.hash = `duel/${ids[0]}/${ids[1]}`;
+});
+
+/* ===== Ce que coûtent les programmes (1er décembre 2026) =====
+   Rien n'est additionné : on reprend le chiffrage d'ensemble annoncé (Budget, question « Chiffrage global »)
+   et on compte les positions et les mesures de plus de 1 Md€ par an dont le financement n'est pas complet (indicateur « gc » de la grille). */
+const BUDGET_CHIFFRAGE = 9;
+const gcNonFin = (n) => !!(n && n.gc && (n.financement ?? 0) < 2 && n.statut !== "D");
+function coutData(c){
+  const L = [];
+  THEMES.forEach(t => answered(t).forEach(k => { const p = POSITIONS[c.id]?.[t.id]?.[k]; if (noPos(p) || isOld(p)) return;
+    const n = NOTES[c.id]?.[t.id]?.[k], ms = (p.mesures || []).filter(m => gcNonFin(m.note));
+    if (gcNonFin(n) || ms.length) L.push({t, k, p, pos: gcNonFin(n), ms}); }));
+  return L;
+}
+function coutsView(){
+  const rows = list().map(c => { const p = POSITIONS[c.id]?.budget?.[BUDGET_CHIFFRAGE], L = coutData(c), nq = L.length;
+    return `<details class="qsec"><summary><span class="qsum-t"><span class="eyebrow">${esc(c.parti)}</span><h2>${esc(c.nom)}</h2>
+        <span class="qmeta"><b>Chiffrage : </b>${p && !noPos(p) ? esc(p.reponse) : "pas de réponse connue"} · ${nq ? `<b>${plur(nq, "question", "questions")}</b> avec une dépense de plus de 1 Md€ par an au financement incomplet` : "aucune dépense de plus de 1 Md€ par an non financée relevée"}</span></span><span class="chev" aria-hidden="true"></span></summary>
+      <div class="qbody">
+        ${p && !noPos(p) ? `<div class="cc"><div class="cc-h">Son chiffrage d'ensemble</div><p class="cc-r">${esc(p.reponse)}</p>${p.chiffres ? `<ul class="figs">${p.chiffres.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<a href="#theme-budget-${BUDGET_CHIFFRAGE}-${c.id}">Détail et sources →</a></div>` : ""}
+        ${nq ? `<ul class="axl">${L.map(x => `<li class="ax"><span class="s-sub">${esc(x.t.nom)} · ${esc(COURT[x.t.id]?.[x.k] || saShort(x.t.sa[x.k]))}</span>
+            ${x.pos ? `<span class="ax-t">${esc(x.p.reponse)}</span>` : ""}
+            ${x.ms.length ? `<ul class="cost-m">${x.ms.map(m => `<li>${esc(m.titre)}</li>`).join("")}</ul>` : ""}
+            <a class="qlink" href="#theme-${x.t.id}-${x.k}-${c.id}">Pourquoi : la note et ses sources →</a></li>`).join("")}</ul>` : `<p class="muted">Aucune position ni mesure de ce candidat n'a été relevée comme une dépense de plus de 1 Md€ par an sans financement complet. Cela peut aussi venir de positions peu chiffrées.</p>`}
+      </div></details>`; }).join("");
+  return `${topbar("home")}
+  <div class="shell full"><main class="main" id="contenu" tabindex="-1">
+    <div class="phead"><div><span class="eyebrow">Budget</span><h1>Ce que coûtent les programmes</h1>
+      <p class="muted">Pour chaque candidat : le chiffrage d'ensemble qu'il annonce, puis les propositions qui coûtent plus de 1 milliard d'euros par an sans financement complet, d'après la grille de faisabilité du site.</p></div>${orderToggle()}</div>
+    <div class="panel cost-why"><p><b>Pourquoi pas un total ?</b> Les candidats ne chiffrent pas tous leurs mesures, ni de la même façon (par an ou sur cinq ans, coût brut ou net, économies comprises ou non). Additionner leurs chiffres donnerait des totaux faux et impossibles à comparer. Le site montre donc deux choses vérifiables : ce que chaque candidat annonce lui-même, et les propositions coûteuses dont il ne dit pas, ou pas entièrement, comment il les paierait.</p>
+      <p class="muted">Un candidat qui chiffre peu ses mesures peut avoir peu de propositions relevées : regardez aussi son nombre de réponses dans le tableau d'avancement. Le nombre de questions n'est pas un classement.</p></div>
+    <div class="qlist">${rows}</div>
+  </main></div>
+  ${footer()}`;
+}
+
+/* ===== Résultat du QCM thème par thème ===== */
+function qcmThemes(mode, ans){
+  const qs = qcmList(mode);
+  return THEMES.map(t => {
+    const tq = qs.filter(q => q.t === t.id && ans[q.id] && ans[q.id].v !== 0);
+    if (tq.length < 2) return null;
+    const sc = list().map(c => { let s = 0, w = 0, n = 0;
+      for (const q of tq) { const a = ans[q.id], p = q.p[c.id]; if (p === undefined) continue; const wt = a.imp ? 2 : 1; s += wt * (1 - Math.abs(a.v - p) / 4); w += wt; n++; }
+      return {c, n, pct: w ? Math.round(s / w * 100) : null}; }).filter(x => x.n >= 2).sort((x, y) => y.pct - x.pct);
+    return sc.length ? {t, nq: tq.length, sc} : null;
+  }).filter(Boolean);
+}
+function qcmThemesHTML(mode, ans){
+  const T = qcmThemes(mode, ans);
+  if (!T.length) return "";
+  return `<section class="hsec" aria-labelledby="h-qth"><div class="phead"><div><h2 id="h-qth">Thème par thème</h2><p class="muted">Les candidats les plus proches sur chaque thème où au moins deux affirmations ont reçu une réponse. Sur si peu d'affirmations, un écart de quelques points ne veut rien dire.</p></div></div>
+    <div class="qth">${T.map(({t, nq, sc}) => { const top = sc[0].pct, best = sc.filter(x => top - x.pct < 5);
+      return `<div class="panel qth-t"><span class="eyebrow">${esc(t.nom)} · ${plur(nq, "affirmation", "affirmations")}</span>
+        <p><b>${best.slice(0, 4).map(x => esc(x.c.nom)).join(", ")}${best.length > 4 ? ` et ${best.length - 4} autre${best.length - 4 > 1 ? "s" : ""}` : ""}</b> <span class="muted">· ${top} % d'accord</span></p>
+        <ol class="qth-l">${sc.slice(0, 5).map(x => `<li><span>${esc(x.c.nom)}</span><span class="qmeter" aria-hidden="true"><i style="width:${x.pct}%"></i></span><small>${x.pct} %</small></li>`).join("")}</ol>
+        <a class="qlink" href="#theme-${t.id}">Voir les réponses du thème →</a></div>`; }).join("")}</div></section>`;
+}
+
+/* ===== Impression : tout déplier, imprimer, puis remettre comme avant ===== */
+let printOpened = [];
+addEventListener("beforeprint", () => { printOpened = [...document.querySelectorAll("#app details:not([open])")].filter(d => !d.matches(".mwhy, .fx, .more, .rep, .adv, .cmp-more, .nouv-d, .qdet, .qmeth")); printOpened.forEach(d => d.open = true); });
+addEventListener("afterprint", () => { printOpened.forEach(d => d.open = false); printOpened = []; });
+
+/* ===== Glossaire : définition des sigles et des termes techniques, au survol ou au toucher ===== */
+const GLOSSAIRE = {
+  "OQTF": "Obligation de quitter le territoire français : décision de l'administration qui ordonne à un étranger en situation irrégulière de quitter la France.",
+  "AME": "Aide médicale d'État : prise en charge des soins des étrangers en situation irrégulière qui vivent en France depuis plus de trois mois, sous condition de ressources.",
+  "49.3": "Article 49, alinéa 3, de la Constitution : il permet au gouvernement de faire adopter un texte sans vote, sauf si les députés votent une motion de censure qui le renverse.",
+  "RIC": "Référendum d'initiative citoyenne : référendum déclenché par une pétition de citoyens, sans passer par le président ou le Parlement.",
+  "ZFE": "Zone à faibles émissions : zone d'une agglomération où les véhicules les plus polluants n'ont pas le droit de circuler.",
+  "EPR2": "Nouveau modèle de réacteur nucléaire d'EDF, version simplifiée de l'EPR. L'État a lancé la construction de six exemplaires.",
+  "EPR": "Réacteur nucléaire de nouvelle génération (European Pressurized Reactor), comme celui de Flamanville.",
+  "SMIC": "Salaire minimum interprofessionnel de croissance : le salaire horaire minimum fixé par la loi.",
+  "RSA": "Revenu de solidarité active : allocation versée aux personnes sans ressources ou aux revenus très faibles.",
+  "CSG": "Contribution sociale généralisée : prélèvement sur presque tous les revenus (salaires, retraites, revenus du capital) qui finance la Sécurité sociale.",
+  "ISF": "Impôt de solidarité sur la fortune : impôt sur le patrimoine, remplacé en 2018 par l'IFI, qui ne porte plus que sur l'immobilier.",
+  "IFI": "Impôt sur la fortune immobilière : impôt annuel sur le patrimoine immobilier net de plus de 1,3 million d'euros.",
+  "PIB": "Produit intérieur brut : la valeur de tout ce qui est produit dans le pays en un an. Le déficit et la dette sont souvent exprimés en pourcentage du PIB.",
+  "ARS": "Agence régionale de santé : administration de l'État qui organise l'offre de soins (hôpitaux, Ehpad) dans chaque région.",
+  "Ehpad": "Établissement d'hébergement pour personnes âgées dépendantes : maison de retraite médicalisée.",
+  "EHPAD": "Établissement d'hébergement pour personnes âgées dépendantes : maison de retraite médicalisée.",
+  "OTAN": "Organisation du traité de l'Atlantique Nord : alliance militaire entre les États-Unis, le Canada et la plupart des pays européens.",
+  "TVA": "Taxe sur la valeur ajoutée : impôt inclus dans le prix de la plupart des achats. Le taux normal est de 20 %.",
+  "QPV": "Quartiers prioritaires de la politique de la ville : quartiers pauvres qui reçoivent des aides publiques particulières.",
+  "Parcoursup": "Plateforme nationale qui gère les inscriptions dans l'enseignement supérieur après le bac.",
+  "Schengen": "Espace Schengen : pays européens entre lesquels on circule sans contrôle systématique aux frontières.",
+  "Cigéo": "Projet de stockage en profondeur des déchets nucléaires les plus radioactifs, à Bure, dans la Meuse.",
+  "PFAS": "Famille de substances chimiques très persistantes dans l'environnement, appelées « polluants éternels ».",
+  "APL": "Aides personnalisées au logement : aides de la CAF pour payer un loyer ou rembourser un prêt.",
+  "HLM": "Habitation à loyer modéré : logement social, loué moins cher sous condition de ressources.",
+  "PAC": "Politique agricole commune : politique de l'Union européenne qui verse des aides aux agriculteurs.",
+  "Mercosur": "Marché commun de pays d'Amérique du Sud (Brésil, Argentine, Uruguay, Paraguay, Bolivie). L'Union européenne a négocié un accord de libre-échange avec lui.",
+  "CETA": "Accord de libre-échange entre l'Union européenne et le Canada.",
+  "SNU": "Service national universel : séjour de cohésion et mission d'intérêt général proposés aux jeunes de 15 à 17 ans.",
+  "IVG": "Interruption volontaire de grossesse : avortement. Sa liberté est inscrite dans la Constitution depuis 2024.",
+  "PMA": "Procréation médicalement assistée : techniques médicales pour avoir un enfant, ouvertes depuis 2021 aux couples de femmes et aux femmes seules.",
+  "GPA": "Gestation pour autrui : une femme porte l'enfant d'un autre couple. Elle est interdite en France.",
+  "ARENH": "Accès régulé à l'électricité nucléaire historique : mécanisme, terminé fin 2025, qui obligeait EDF à vendre une partie de son électricité nucléaire à prix fixe à ses concurrents.",
+  "Md€": "Milliard d'euros.",
+  "proportionnelle": "Mode de scrutin où les sièges sont répartis selon le pourcentage de voix obtenu par chaque liste.",
+  "Conseil constitutionnel": "Juridiction qui vérifie que les lois respectent la Constitution et peut les censurer.",
+  "France services": "Guichets de proximité qui regroupent plusieurs services publics (impôts, CAF, retraite, papiers) au même endroit."
+};
+const GL_RE = new RegExp("(^|[^\\p{L}\\p{N}])(" + Object.keys(GLOSSAIRE).sort((a, b) => b.length - a.length).map(k => k.replace(/[.]/g, "\\.")).join("|") + ")(?![\\p{L}\\p{N}])", "u");
+function glossify(root){
+  if (!root) return;
+  root.querySelectorAll(".ab, .ccard .top, .cc, .ax-t, .detail-head small").forEach(box => {
+    if (box.dataset.gl) return; box.dataset.gl = "1";
+    const seen = new Set(), tw = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, {acceptNode: (n) => n.parentElement.closest("a, button, summary, abbr, .gl, script, style") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT});
+    const nodes = []; while (tw.nextNode()) nodes.push(tw.currentNode);
+    for (let node of nodes) { let m;
+      while (node && (m = GL_RE.exec(node.nodeValue))) {
+        const term = m[2], at = m.index + m[1].length;
+        if (seen.has(term)) { const rest = node.splitText(at + term.length); node = rest; continue; }
+        seen.add(term);
+        const mid = node.splitText(at), rest = mid.splitText(term.length);
+        const ab = document.createElement("abbr"); ab.className = "gl"; ab.tabIndex = 0; ab.dataset.gl = term; ab.textContent = term;
+        mid.replaceWith(ab); node = rest;
+      }
+    }
+  });
+}
+let glPop = null;
+function glShow(el){
+  glHide(); const d = GLOSSAIRE[el.dataset.gl]; if (!d) return;
+  glPop = document.createElement("div"); glPop.className = "gl-pop"; glPop.setAttribute("role", "tooltip"); glPop.id = "gl-pop";
+  glPop.innerHTML = `<b>${esc(el.dataset.gl)}</b> ${esc(d)}`; document.body.appendChild(glPop); el.setAttribute("aria-describedby", "gl-pop");
+  const r = el.getBoundingClientRect(), w = Math.min(320, innerWidth - 24);
+  glPop.style.width = w + "px";
+  glPop.style.left = Math.max(12, Math.min(innerWidth - w - 12, r.left + r.width / 2 - w / 2)) + "px";
+  const h = glPop.offsetHeight, top = r.bottom + 8 + h > innerHeight && r.top - 8 - h > 0 ? r.top - 8 - h : r.bottom + 8;
+  glPop.style.top = top + "px";
+}
+function glHide(){ if (glPop) { glPop.remove(); glPop = null; document.querySelectorAll("abbr.gl[aria-describedby]").forEach(x => x.removeAttribute("aria-describedby")); } }
+document.addEventListener("mouseover", (e) => { const g = e.target.closest?.("abbr.gl"); if (g) glShow(g); });
+document.addEventListener("mouseout", (e) => { if (e.target.closest?.("abbr.gl")) glHide(); });
+document.addEventListener("focusin", (e) => { if (e.target.matches?.("abbr.gl")) glShow(e.target); });
+document.addEventListener("focusout", (e) => { if (e.target.matches?.("abbr.gl")) glHide(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") glHide(); });
+document.addEventListener("click", (e) => { const g = e.target.closest?.("abbr.gl"); if (g) { e.stopPropagation(); glShow(g); } else if (glPop) glHide(); }, true);
+addEventListener("scroll", glHide, {passive: true});
+new MutationObserver(() => glossify(document.getElementById("app"))).observe(document.getElementById("app"), {childList: true, subtree: true});
+
+if (!location.hash && window.ROUTE) history.replaceState(null, "", "#" + window.ROUTE);
+document.addEventListener("change", (e) => { if (e.target.matches("[data-duelwith]") && e.target.value) location.hash = `duel/${e.target.dataset.duelwith}/${e.target.value}`; });
 render();
 </script>
 </body>
