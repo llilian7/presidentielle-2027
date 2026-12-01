@@ -68322,6 +68322,42 @@
       "source": "Vie publique",
       "url": "https://www.vie-publique.fr/node/20401"
      }
+    },
+    {
+     "theme": "travail",
+     "presentation": "Trouver un emploi, ce qu'il rapporte, combien de temps on travaille, dans quelles conditions, et qui fixe les règles entre salariés et employeurs.",
+     "chiffres": [
+      {
+       "valeur": "8,3 %",
+       "libelle": "taux de chômage au 2e trimestre 2026",
+       "source": "Insee",
+       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+      },
+      {
+       "valeur": "69,0 %",
+       "libelle": "des 15-64 ans ont un emploi (2e trimestre 2026)",
+       "source": "Insee",
+       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+      },
+      {
+       "valeur": "1 501,94 €",
+       "libelle": "net par mois : le SMIC à temps plein depuis le 1er décembre 2026",
+       "source": "Service-public.fr",
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008"
+      },
+      {
+       "valeur": "1 664 h",
+       "libelle": "travaillées par an en moyenne par un salarié à temps plein en France, contre 1 784 h dans l'Union européenne",
+       "source": "Direction générale du Trésor",
+       "url": "https://www.tresor.economie.gouv.fr/Articles/2026/10/13/etude-comparative-internationale-sur-le-temps-de-travail"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "Le Parlement vote le Code du travail : durée légale, contrats, droits des salariés et des syndicats. Le gouvernement fixe le SMIC par décret. Les règles de l'assurance-chômage sont négociées par les syndicats et le patronat, puis agréées par le gouvernement : c'est ainsi qu'a été réduite en 2026 la durée d'indemnisation après une rupture conventionnelle. Les salaires au-dessus du SMIC se négocient dans chaque branche et chaque entreprise.",
+      "source": "Unédic",
+      "url": "https://www.unedic.org/actualites/assurance-chomage-ce-qui-change-le-1er-septembre-2026"
+     }
     }
    ],
    "questions": [
@@ -68940,6 +68976,560 @@
        }
       ],
       "europe": []
+     }
+    },
+    {
+     "id": "ap-tr-emploi",
+     "theme": "travail",
+     "question": 0,
+     "sujet": "Ramener vers l'emploi",
+     "intitule": "Comment ramener les gens vers l'emploi ?",
+     "reponses": [
+      {
+       "libelle": "En demandant plus aux personnes sans emploi",
+       "explication": "Le travail doit toujours rapporter plus que les aides : aides plafonnées ou conditionnées à une activité, règles du chômage plus strictes."
+      },
+      {
+       "libelle": "En rendant certaines embauches moins chères",
+       "explication": "Moins de cotisations pour l'employeur qui embauche un jeune, un chômeur de longue durée, un allocataire du RSA ou un senior."
+      },
+      {
+       "libelle": "En garantissant un emploi par la collectivité",
+       "explication": "Tout chômeur de longue durée peut être embauché au moins au SMIC dans un secteur utile, sans obligation d'activité pour toucher le RSA."
+      },
+      {
+       "libelle": "En partageant le travail entre tous",
+       "explication": "Réduire le temps de travail de chacun sans baisse de salaire, pour que tout le monde ait un emploi."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "philippe": 0,
+      "attal": 0,
+      "lisnard": 1,
+      "dupont-aignan": 1,
+      "le-pen": 1,
+      "melenchon": 2,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Un peu plus de huit actifs sur cent cherchent un emploi sans en trouver. Pour faire baisser ce chiffre, les candidats proposent des voies différentes : demander plus aux personnes sans emploi, rendre certaines embauches moins chères pour les employeurs, ou garantir un emploi payé par la collectivité.",
+      "notions": [
+       {
+        "notion": "Taux de chômage",
+        "definition": "La part des actifs (personnes qui travaillent ou cherchent un emploi) qui n'ont pas d'emploi, en cherchent un activement et sont disponibles pour travailler."
+       },
+       {
+        "notion": "Taux d'emploi",
+        "definition": "La part des personnes d'une tranche d'âge qui ont un emploi, qu'elles cherchent ou non à travailler."
+       },
+       {
+        "notion": "RSA",
+        "definition": "Le revenu de solidarité active, versé aux personnes sans ressources suffisantes. Depuis la loi « France Travail », il est assorti de 15 heures d'activité par semaine (formation, démarches, stages)."
+       },
+       {
+        "notion": "Garantie d'emploi",
+        "definition": "La collectivité propose à tout chômeur de longue durée qui le souhaite un emploi payé au moins au SMIC, dans un secteur jugé utile."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "8,3 %",
+        "libelle": "taux de chômage au 2e trimestre 2026",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+       },
+       {
+        "valeur": "21,6 %",
+        "libelle": "taux de chômage des 15-24 ans au 2e trimestre 2026",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "69,0 % des 15-64 ans ont un emploi au 2e trimestre 2026.",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-tr-assurance",
+     "theme": "travail",
+     "question": 1,
+     "sujet": "L'assurance-chômage",
+     "intitule": "Que faire de l'assurance-chômage ?",
+     "reponses": [
+      {
+       "libelle": "La durcir nettement",
+       "explication": "Indemnisation plus courte après une rupture conventionnelle, allocation plafonnée et arrêtée après plusieurs refus d'offres."
+      },
+      {
+       "libelle": "Raccourcir la durée d'indemnisation",
+       "explication": "Indemniser moins longtemps (par exemple 12 mois au lieu de 18 avant 50 ans), pour encourager à reprendre un emploi plus tôt."
+      },
+      {
+       "libelle": "Garder les règles actuelles",
+       "explication": "Ne pas changer à nouveau les règles, déjà réformées plusieurs fois depuis 2019."
+      },
+      {
+       "libelle": "Revenir sur les réformes depuis 2017",
+       "explication": "Indemniser dès le premier jour, plus longtemps, sans obligation d'accepter une offre jugée raisonnable."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "philippe": 1,
+      "attal": 1,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "Quand on perd son emploi, on peut toucher une allocation financée par des cotisations sur les salaires. Sa durée, son montant et les conditions pour l'obtenir ont été réduits plusieurs fois depuis 2019. Faut-il aller plus loin, s'arrêter là, ou revenir en arrière ?",
+      "notions": [
+       {
+        "notion": "Allocation chômage",
+        "definition": "Une somme versée chaque mois à un ancien salarié qui a perdu son emploi, calculée sur son ancien salaire."
+       },
+       {
+        "notion": "Affiliation",
+        "definition": "La durée de travail qu'il faut avoir accumulée pour avoir droit à l'allocation."
+       },
+       {
+        "notion": "Rupture conventionnelle",
+        "definition": "Une fin de contrat décidée d'un commun accord entre le salarié et l'employeur, qui ouvre droit au chômage, contrairement à une démission."
+       },
+       {
+        "notion": "Offre raisonnable d'emploi",
+        "definition": "Une offre qui correspond au métier, au salaire et à la zone de recherche d'un chômeur."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "18 mois",
+        "libelle": "la durée maximale d'indemnisation avant 55 ans (22,5 mois de 55 à 56 ans, 27 mois à partir de 57 ans)",
+        "source": "Unédic",
+        "url": "https://www.unedic.org/la-reglementation/fiches-thematiques/duree-dindemnisation"
+       },
+       {
+        "valeur": "37 Md€",
+        "libelle": "d'allocations chômage versées en 2025, soit 1,3 % du PIB",
+        "source": "Conseil d'analyse économique",
+        "url": "https://cae-eco.fr/static/pdf/CAE090_Assurance-chomage_260414.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Pour avoir droit au chômage, il faut avoir travaillé au moins 6 mois au cours des 24 derniers mois (36 mois à partir de 55 ans).",
+        "source": "Unédic",
+        "url": "https://www.unedic.org/la-reglementation/fiches-thematiques/duree-dindemnisation"
+       },
+       {
+        "texte": "Depuis 2023, la durée d'indemnisation est réduite de 25 % par rapport à la durée travaillée : c'est ce qui donne le maximum de 18 mois.",
+        "source": "Unédic",
+        "url": "https://www.unedic.org/la-reglementation/fiches-thematiques/duree-dindemnisation"
+       },
+       {
+        "texte": "Depuis le 1er septembre 2026, après une rupture conventionnelle, l'indemnisation dure au plus 15 mois avant 55 ans et 20,5 mois ensuite.",
+        "source": "Unédic",
+        "url": "https://www.unedic.org/actualites/assurance-chomage-ce-qui-change-le-1er-septembre-2026"
+       },
+       {
+        "texte": "L'allocation moyenne d'un chômeur sans activité était de 1 128 € par mois fin 2025.",
+        "source": "Unédic",
+        "url": "https://www.unedic.org/publications/europ-info-2026-l-assurance-chomage-en-europe"
+       },
+       {
+        "texte": "L'allocation remplace en moyenne 70 % de l'ancien salaire net : 75 % pour les plus bas salaires, 57 % au-dessus de 2 400 € par mois.",
+        "source": "Conseil d'analyse économique",
+        "url": "https://cae-eco.fr/static/pdf/CAE090_Assurance-chomage_260414.pdf"
+       },
+       {
+        "texte": "L'assurance-chômage a une dette de 60 Md€.",
+        "source": "Conseil d'analyse économique",
+        "url": "https://cae-eco.fr/static/pdf/CAE090_Assurance-chomage_260414.pdf"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "Durée de travail minimale pour avoir droit au chômage : 3 mois en Italie, 6 mois en France, au Luxembourg et aux Pays-Bas, 12 mois en Espagne, en Allemagne et en Belgique.",
+        "source": "Unédic",
+        "url": "https://www.unedic.org/publications/europ-info-2026-l-assurance-chomage-en-europe"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-tr-salaires",
+     "theme": "travail",
+     "question": 2,
+     "sujet": "Les salaires et le SMIC",
+     "intitule": "Comment augmenter les salaires ?",
+     "reponses": [
+      {
+       "libelle": "En baissant les prélèvements sur les salaires",
+       "explication": "Moins de cotisations ou de CSG, pour que les salaires augmentent sans coût de plus pour l'employeur."
+      },
+      {
+       "libelle": "En faisant payer la protection sociale autrement",
+       "explication": "Transférer une partie des cotisations vers la CSG, qui touche aussi les retraites et les revenus du capital."
+      },
+      {
+       "libelle": "En augmentant nettement le SMIC",
+       "explication": "L'État relève fortement le salaire minimum."
+      },
+      {
+       "libelle": "En augmentant le SMIC et en indexant tous les salaires",
+       "explication": "Un SMIC nettement plus haut, et tous les salaires augmentent automatiquement avec les prix."
+      }
+     ],
+     "positions": {
+      "attal": 0,
+      "lisnard": 0,
+      "retailleau": 0,
+      "philippe": 0,
+      "dupont-aignan": 0,
+      "zemmour": 0,
+      "le-pen": 0,
+      "villepin": 1,
+      "glucksmann": 2,
+      "tondelier": 2,
+      "melenchon": 3,
+      "roussel": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Entre ce que paie l'employeur et ce que touche le salarié, il y a les cotisations sociales, qui financent la retraite, la santé et le chômage. Pour augmenter les salaires, les candidats proposent soit de réduire ces prélèvements, soit d'augmenter le salaire minimum fixé par l'État.",
+      "notions": [
+       {
+        "notion": "Salaire brut et salaire net",
+        "definition": "Le brut est le salaire avant les cotisations du salarié ; le net est ce qu'il reçoit sur son compte. L'employeur paie en plus ses propres cotisations."
+       },
+       {
+        "notion": "Cotisations sociales",
+        "definition": "Des prélèvements sur les salaires, payés par le salarié et par l'employeur, qui financent la retraite, la santé, le chômage et la famille."
+       },
+       {
+        "notion": "CSG",
+        "definition": "La contribution sociale généralisée : un impôt qui finance la Sécurité sociale et qui touche les salaires, mais aussi les retraites et les revenus du patrimoine."
+       },
+       {
+        "notion": "Indexation",
+        "definition": "Augmenter automatiquement les salaires au même rythme que les prix."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "1 897,35 €",
+        "libelle": "brut par mois : le SMIC à temps plein depuis le 1er décembre 2026",
+        "source": "Service-public.fr",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008"
+       },
+       {
+        "valeur": "1 501,94 €",
+        "libelle": "net par mois : le même SMIC, après les cotisations du salarié",
+        "source": "Service-public.fr",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Le SMIC a été augmenté deux fois en 2026 : de 2,41 % le 1er juin, dans un contexte d'inflation importante, puis de 1,6 % le 1er décembre.",
+        "source": "Service-public.fr",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "Salaire minimum brut mensuel en janvier 2026 : 2 343 € en Allemagne, 2 295 € aux Pays-Bas, 2 112 € en Belgique, 1 823 € en France, 1 381 € en Espagne.",
+        "source": "Euronews, d'après Eurostat",
+        "url": "https://fr.euronews.com/2026/02/03/salaires-minimums-en-2026-quels-pays-paient-le-plus-en-europe"
+       },
+       {
+        "texte": "Cinq pays de l'Union européenne n'ont pas de salaire minimum fixé par la loi : l'Italie, l'Autriche, la Suède, le Danemark et la Finlande.",
+        "source": "Euronews, d'après Eurostat",
+        "url": "https://fr.euronews.com/2026/02/03/salaires-minimums-en-2026-quels-pays-paient-le-plus-en-europe"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-tr-temps",
+     "theme": "travail",
+     "question": 3,
+     "sujet": "Le temps de travail",
+     "intitule": "Faut-il travailler plus ou moins ?",
+     "reponses": [
+      {
+       "libelle": "Ne plus imposer les 35 heures",
+       "explication": "Chaque entreprise fixe son temps de travail par accord, et ceux qui le veulent peuvent travailler plus."
+      },
+      {
+       "libelle": "Garder les 35 heures, mais mieux payer les heures en plus",
+       "explication": "Les heures au-delà de la durée légale ne supportent plus de cotisations : elles rapportent plus au salarié."
+      },
+      {
+       "libelle": "Travailler moins dans certains métiers",
+       "explication": "32 heures sans perte de salaire dans les métiers pénibles et de nuit, et des essais de semaine de quatre jours."
+      },
+      {
+       "libelle": "Travailler moins pour tous, sans perte de salaire",
+       "explication": "Moins d'heures ou plus de congés pour tous les salariés, payés autant."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "lisnard": 0,
+      "retailleau": 1,
+      "dupont-aignan": 1,
+      "attal": 1,
+      "tondelier": 2,
+      "melenchon": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "La durée légale du travail est de 35 heures par semaine depuis 2000. Ce n'est pas un maximum : au-delà, les heures sont payées plus cher. Certains candidats veulent qu'on puisse travailler plus, d'autres qu'on travaille moins.",
+      "notions": [
+       {
+        "notion": "Durée légale",
+        "definition": "35 heures par semaine, soit 1 607 heures par an. Au-delà, les heures sont des heures supplémentaires."
+       },
+       {
+        "notion": "Heures supplémentaires",
+        "definition": "Les heures faites au-delà de la durée légale, payées plus cher : 25 % de plus par défaut, au moins 10 % si un accord le prévoit."
+       },
+       {
+        "notion": "Accord d'entreprise",
+        "definition": "Un texte négocié entre l'employeur et les représentants des salariés, qui fixe des règles propres à l'entreprise."
+       },
+       {
+        "notion": "Semaine de quatre jours",
+        "definition": "Travailler sur quatre jours au lieu de cinq, soit avec le même nombre d'heures, soit avec moins d'heures (32 heures)."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "1 664 h",
+        "libelle": "travaillées par an en moyenne par un salarié à temps plein en France (congés et absences déduits)",
+        "source": "Direction générale du Trésor",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2026/10/13/etude-comparative-internationale-sur-le-temps-de-travail"
+       },
+       {
+        "valeur": "39,9 h",
+        "libelle": "par semaine : la durée habituelle de travail des personnes à temps plein en 2024",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/8612534"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "54 % des salariés à temps plein dont le temps est compté en heures font des heures supplémentaires.",
+        "source": "Direction générale du Trésor",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2026/10/13/etude-comparative-internationale-sur-le-temps-de-travail"
+       },
+       {
+        "texte": "17,4 % des salariés sont à temps partiel : 26,7 % des femmes et 7,9 % des hommes (2024).",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/8612534"
+       },
+       {
+        "texte": "En 2024, 41 % des personnes en emploi ont travaillé au moins un samedi en quatre semaines, 24 % au moins un dimanche.",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/8612534"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "Heures travaillées par an par un salarié à temps plein : 1 857 en Italie, 1 784 en moyenne dans l'Union européenne, 1 664 en France et aux Pays-Bas.",
+        "source": "Direction générale du Trésor",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2026/10/13/etude-comparative-internationale-sur-le-temps-de-travail"
+       },
+       {
+        "texte": "La France a la 3e durée annuelle la plus basse des 27 pays de l'Union européenne pour les salariés à temps plein (2024). L'écart avec l'Allemagne est d'environ trois semaines.",
+        "source": "Rexecode",
+        "url": "https://www.rexecode.fr/media/documents/document-de-travail/2025/la-duree-effective-du-travail-et-sa-quantite-en-france-et-en-europe-en-2024-document-de-travail-n.98-dec.-2025"
+       },
+       {
+        "texte": "Part des salariés à temps plein qui font des heures supplémentaires : 54 % en France, 27 % au Danemark, 11 % en Allemagne.",
+        "source": "Direction générale du Trésor",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2026/10/13/etude-comparative-internationale-sur-le-temps-de-travail"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-tr-sante",
+     "theme": "travail",
+     "question": 4,
+     "sujet": "Les arrêts maladie et la santé au travail",
+     "intitule": "Que faire pour les arrêts maladie et la santé au travail ?",
+     "reponses": [
+      {
+       "libelle": "Limiter les arrêts courts",
+       "explication": "Plus de jours d'arrêt non payés (trois jours de carence pour tous, dans le privé comme dans le public)."
+      },
+      {
+       "libelle": "Garder les règles actuelles",
+       "explication": "Ne pas changer l'indemnisation des arrêts ni les règles de prévention."
+      },
+      {
+       "libelle": "Miser sur la prévention",
+       "explication": "Viser zéro mort au travail, mieux reconnaître la pénibilité et l'épuisement, en négociant avec les syndicats."
+      },
+      {
+       "libelle": "Mieux protéger les salariés malades",
+       "explication": "Arrêts payés dès le premier jour, plus d'inspecteurs du travail, burn-out reconnu comme maladie professionnelle."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "villepin": 2,
+      "tondelier": 2,
+      "melenchon": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Les arrêts maladie coûtent de plus en plus cher à la Sécurité sociale, et des centaines de personnes meurent chaque année d'un accident du travail. Les candidats mettent l'accent soit sur la limitation des arrêts, soit sur la prévention, soit sur une meilleure protection des salariés.",
+      "notions": [
+       {
+        "notion": "Jour de carence",
+        "definition": "Un jour d'arrêt maladie qui n'est pas payé par la Sécurité sociale. Beaucoup d'employeurs le paient à sa place."
+       },
+       {
+        "notion": "Indemnités journalières",
+        "definition": "La somme versée par la Sécurité sociale pour chaque jour d'arrêt, qui remplace une partie du salaire."
+       },
+       {
+        "notion": "Accident du travail",
+        "definition": "Un accident survenu pendant le travail ou à cause du travail. Il est indemnisé par une branche de la Sécurité sociale financée par les employeurs."
+       },
+       {
+        "notion": "Maladie professionnelle",
+        "definition": "Une maladie causée par le travail, reconnue comme telle. Le burn-out n'est pas dans la liste officielle ; il peut être reconnu au cas par cas."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "764",
+        "libelle": "morts dans un accident du travail en 2024, dont plus de la moitié par malaise",
+        "source": "Assurance maladie, via Pourquoi docteur",
+        "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/53252-En-2024-764-deces-reconnus-suite-d-un-accident-travail"
+       },
+       {
+        "valeur": "21,3 Md€",
+        "libelle": "d'indemnités journalières versées par la Sécurité sociale en 2024, en hausse de 6,2 % sur un an",
+        "source": "Drees",
+        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/CNS%20-%20Fiche%2025%20-%20Les%20indemnit%C3%A9s%20journali%C3%A8res.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Sur ces 21,3 Md€ : 12,1 Md€ pour les arrêts maladie, 5,3 Md€ pour les accidents du travail et maladies professionnelles, 3,9 Md€ pour la maternité et la paternité.",
+        "source": "Drees",
+        "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/CNS%20-%20Fiche%2025%20-%20Les%20indemnit%C3%A9s%20journali%C3%A8res.pdf"
+       },
+       {
+        "texte": "En 2025, un arrêt maladie comptait trois jours de carence dans le privé et un jour dans la fonction publique. Pour environ deux tiers des salariés du privé, ces jours sont payés par l'employeur grâce à leur convention collective.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/sante/arrets-maladie-la-pertinence-du-delai-de-carence-battue-en-breche-par-plusieurs-etudes"
+       },
+       {
+        "texte": "Selon une étude de l'Insee (2023), le jour de carence a fait baisser de 23 % le nombre d'arrêts maladie dans l'Éducation nationale, et de 6 % leur durée totale.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/sante/arrets-maladie-la-pertinence-du-delai-de-carence-battue-en-breche-par-plusieurs-etudes"
+       },
+       {
+        "texte": "Selon une étude de la Drees (2015), les salariés dont les jours de carence sont payés ne s'arrêtent pas plus souvent que les autres, et leurs arrêts sont en moyenne plus courts (14,5 jours contre 21,3).",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/sante/arrets-maladie-la-pertinence-du-delai-de-carence-battue-en-breche-par-plusieurs-etudes"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-tr-dialogue",
+     "theme": "travail",
+     "question": 7,
+     "sujet": "Les syndicats et le dialogue social",
+     "intitule": "Quelle place pour les salariés et leurs syndicats ?",
+     "reponses": [
+      {
+       "libelle": "Plus de place aux accords d'entreprise",
+       "explication": "Un Code du travail réduit aux grands principes ; le reste, y compris la durée du travail, se négocie dans chaque entreprise ou branche."
+      },
+      {
+       "libelle": "Des salariés dans les conseils d'administration",
+       "explication": "Une part des sièges des conseils des entreprises est réservée aux salariés, avec droit de vote."
+      },
+      {
+       "libelle": "Un droit de veto pour les salariés",
+       "explication": "Les représentants du personnel peuvent bloquer ou suspendre certaines décisions (licenciements, projets polluants)."
+      }
+     ],
+     "positions": {
+      "attal": 0,
+      "philippe": 0,
+      "villepin": 1,
+      "dupont-aignan": 1,
+      "tondelier": 2,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Une grande partie des règles du travail ne vient pas de la loi mais d'accords négociés entre syndicats et employeurs, dans chaque branche ou chaque entreprise. Faut-il donner plus de place à ces accords, ou plus de pouvoir aux salariés dans les décisions de l'entreprise ?",
+      "notions": [
+       {
+        "notion": "Convention collective",
+        "definition": "Un accord négocié pour toute une branche (métallurgie, commerce, etc.) qui complète le Code du travail : salaires minimaux, primes, congés."
+       },
+       {
+        "notion": "CSE",
+        "definition": "Le comité social et économique : les représentants élus des salariés dans une entreprise d'au moins 11 salariés."
+       },
+       {
+        "notion": "Principe de faveur",
+        "definition": "La règle selon laquelle un accord d'entreprise ne peut pas être moins favorable au salarié que la loi ou l'accord de branche. Il a été assoupli en 2016 et 2017."
+       },
+       {
+        "notion": "Cogestion",
+        "definition": "Des représentants des salariés siègent au conseil d'administration de l'entreprise et votent ses grandes décisions, comme en Allemagne."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "≈ 10 %",
+        "libelle": "des salariés sont syndiqués, selon les enquêtes depuis 2013",
+        "source": "Institut des politiques publiques",
+        "url": "https://www.ipp.eu/wp-content/uploads/2022/01/Note_IPP_Syndicalisation.pdf"
+       },
+       {
+        "valeur": "93 %",
+        "libelle": "des salariés étaient couverts par une convention collective en 2008",
+        "source": "Direction générale du Trésor",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2014/05/13/tresor-eco-n-129-la-syndicalisation-en-france-paradoxes-enjeux-et-perspectives"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Un accord de branche peut être étendu par le ministère du Travail à toutes les entreprises du secteur : il s'applique alors aussi aux salariés non syndiqués. C'est pourquoi presque tous les salariés sont couverts alors que peu sont syndiqués.",
+        "source": "Direction générale du Trésor",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2014/05/13/tresor-eco-n-129-la-syndicalisation-en-france-paradoxes-enjeux-et-perspectives"
+       },
+       {
+        "texte": "Dans les années 1970, près de 40 % des salariés étaient syndiqués selon les enquêtes, un niveau proche de celui des pays voisins.",
+        "source": "Institut des politiques publiques",
+        "url": "https://www.ipp.eu/wp-content/uploads/2022/01/Note_IPP_Syndicalisation.pdf"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "En 2010, la France avait l'un des plus faibles taux de syndicalisation des pays de l'OCDE (8 %), mais l'un des plus forts taux de couverture par une convention collective.",
+        "source": "Direction générale du Trésor",
+        "url": "https://www.tresor.economie.gouv.fr/Articles/2014/05/13/tresor-eco-n-129-la-syndicalisation-en-france-paradoxes-enjeux-et-perspectives"
+       }
+      ]
      }
     }
    ]
