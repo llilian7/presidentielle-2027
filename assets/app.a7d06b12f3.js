@@ -566,8 +566,9 @@ function topbar(tab){
     <nav class="tabs" aria-label="Sections">
       <a class="t-home" href="#" ${tab==="home"?'aria-current="page"':""}>Accueil</a>
       <a href="#theme-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="theme"?'aria-current="page"':""}>Thèmes</a>
+      <a class="t-ctx" href="#comprendre-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="ctx"?'aria-current="page"':""}>Comprendre</a>
       <a href="#candidat-${list()[0].id}" ${tab==="cand"?'aria-current="page"':""}>Candidats</a>
-      <a href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="cmp"?'aria-current="page"':""}>Comparer</a>
+      <a class="t-cmp" href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="cmp"?'aria-current="page"':""}>Comparer</a>
       <a href="#qcm" ${tab==="qcm"?'aria-current="page"':""}>QCM</a>
     </nav>
     <a class="srch-btn" href="#recherche" aria-label="Rechercher" title="Rechercher" ${tab==="search"?'aria-current="page"':""}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></a>
@@ -1174,6 +1175,7 @@ function themeView(t){
       <summary><span class="qsum-t"><span class="eyebrow">${esc(saShort(t.sa[k]))}</span><h2 id="qh-${k}">${esc(qText(t, k))}</h2>
         <span class="qmeta">${nKnown} candidat${nKnown > 1 ? "s" : ""} sur ${CANDIDATS.length} ${nKnown > 1 ? "ont" : "a"} une réponse connue pour 2027${nOld ? ` · ${nOld} position${nOld > 1 ? "s" : ""} ancienne${nOld > 1 ? "s" : ""}` : ""}${nNv ? ` · <b>${plur(nNv, "nouveauté", "nouveautés")} depuis votre dernière visite</b>` : ""}</span></span><span class="chev" aria-hidden="true"></span></summary>
       <div class="qbody">
+        ${ctxShortHTML(t, k)}
         ${reperesHTML(t, k)}
         ${known.length ? `<div class="cards">${known.map(c => cardHTML(c, t, k)).join("")}</div>` : ""}
         ${unk.length ? `<div class="minis"><p class="minis-h">${focusC ? "" : `Pas de réponse connue (${unk.length})`}</p><div class="cards cards-mini">${unk.map(c => cardHTML(c, t, k)).join("")}</div></div>` : ""}
@@ -1187,7 +1189,8 @@ function themeView(t){
     <main class="main" id="contenu" tabindex="-1">
       <nav class="mnav" aria-label="Thèmes">${mnav}</nav>
       <div class="phead"><div><span class="eyebrow">Thème</span><h1>${esc(t.nom)}</h1>
-        <p class="muted">${done.length ? `${done.length} question${done.length > 1 ? "s" : ""} comparée${done.length > 1 ? "s" : ""} sur ${t.sa.length}. Ouvrez une question pour voir les réponses, puis une carte pour le détail.` : `Aucune question n'est encore comparée sur ce thème.`}</p></div>
+        <p class="muted">${done.length ? `${done.length} question${done.length > 1 ? "s" : ""} comparée${done.length > 1 ? "s" : ""} sur ${t.sa.length}. Ouvrez une question pour voir les réponses, puis une carte pour le détail.` : `Aucune question n'est encore comparée sur ce thème.`}</p>
+        ${t.sa.some((s, k) => ctxFor(t.id, k)) ? `<a class="ctx-link" href="#comprendre-${t.id}">Comprendre le thème : chiffres clés et fiches →</a>` : ""}</div>
         ${done.length ? orderToggle() : ""}</div>
       ${done.length ? `<div class="qtools">${pick}<span class="toolbar"><a class="btn" href="#comparer-${t.id}${focusC ? "/" + focusC : ""}">Comparer des candidats →</a><button class="btn" data-allq>${allOpen ? "Tout replier" : "Tout déplier"}</button><button class="btn" data-print title="Imprimer ou enregistrer en PDF, toutes les questions dépliées">Imprimer</button></span></div>` : ""}
       ${fxSummaryHTML(t, t.sa.map((s, k) => k))}
@@ -1936,13 +1939,80 @@ document.addEventListener("change", (e) => {
   if (a && a.v !== null) { a.imp = e.target.checked; qcmSave(); }
 });
 
+/* ===== Comprendre : le contexte de chaque thème et de chaque question (maquette) ===== */
+const CONTEXTE_PLUS = {"ecologie": {"0": {"chiffres_plus": [["≈ 1/3", "des émissions viennent du transport routier : 117 Mt en 2024", "Citepa (rapport Secten 2026)", "https://www.citepa.org/wp-content/uploads/2026/06/Synthese-et-messages-cles-Secten-2026.pdf"], ["8,2 t", "de CO2 par personne : l'empreinte carbone de la France en 2024, importations comprises", "ministère de la Transition écologique (SDES)", "https://www.statistiques.developpement-durable.gouv.fr/emissions-de-gaz-effet-de-serre-et-empreinte-carbone-de-la-france-en-2024-une-baisse-plus-faible"]], "cours": [["D'où viennent nos émissions", "Les transports sont le premier secteur émetteur : 125 Mt en 2024, dont 117 Mt pour la route, soit près d'un tiers du total. Viennent ensuite l'agriculture (77,5 Mt, plus de 20 %), les bâtiments (56,1 Mt) et la production d'énergie (31,2 Mt).", "Citepa (rapport Secten 2026)", "https://www.citepa.org/wp-content/uploads/2026/06/Synthese-et-messages-cles-Secten-2026.pdf"], ["Deux façons de compter", "Les émissions « sur le territoire » comptent ce qui est émis en France. L'empreinte carbone ajoute ce qui est émis à l'étranger pour fabriquer ce que nous importons. En 2024, les résidents ont émis 5,9 tonnes par personne, mais l'empreinte atteint 8,2 tonnes. Depuis 1990, les émissions ont baissé de 31 %, l'empreinte de 20 % seulement.", "ministère de la Transition écologique (SDES)", "https://www.statistiques.developpement-durable.gouv.fr/emissions-de-gaz-effet-de-serre-et-empreinte-carbone-de-la-france-en-2024-une-baisse-plus-faible"], ["Ce que la nature absorbe", "Les forêts et les sols absorbent une partie du CO2 : environ 52 Mt en 2024, soit près de 14 % des émissions des autres secteurs. La neutralité carbone consiste à ne pas émettre plus que ce qui est absorbé.", "Citepa (rapport Secten 2026)", "https://www.citepa.org/wp-content/uploads/2026/06/Synthese-et-messages-cles-Secten-2026.pdf"], ["Les outils de l'État", "Pour faire baisser les émissions, l'État peut imposer des règles (normes, interdictions), aider à changer d'équipement (primes, prêts, leasing), ou donner un prix au carbone (taxe carbone, marché européen des quotas). Les débats portent sur le dosage entre ces outils et sur qui en paie le coût.", "", ""]], "debat": [["Le rythme de la baisse", "Pour le Haut Conseil pour le climat, la baisse est « tout à fait insuffisante » : elle doit au moins doubler, avec plus de 4 % par an en 2026, 2027 et 2028.", "Haut Conseil pour le climat, via Connaissance des énergies", "https://www.connaissancedesenergies.org/afp/climat-la-france-nest-pas-prete-il-faut-changer-dechelle-juge-le-haut-conseil-pour-le-climat-260709", "Selon le Citepa, la baisse « se confirme » malgré un ralentissement : −3 % en 2024, environ −2,1 % en 2025 et −5,2 % au premier trimestre 2026 par rapport à celui de 2025.", "Citepa", "https://www.citepa.org/wp-content/uploads/2026/06/Synthese-et-messages-cles-Secten-2026.pdf"], ["Se préparer au réchauffement", "Le Haut Conseil pour le climat juge que la France « n'est pas prête » : ses plans d'adaptation manquent de financements, avec un risque de « maladaptation », c'est-à-dire des choix qui aggravent la vulnérabilité.", "Haut Conseil pour le climat, via Connaissance des énergies", "https://www.connaissancedesenergies.org/afp/climat-la-france-nest-pas-prete-il-faut-changer-dechelle-juge-le-haut-conseil-pour-le-climat-260709", "Le plan national d'adaptation, publié en mars 2025, compte 52 mesures. En juin 2026, le ministère indiquait que 85 % de ses actions étaient engagées.", "Connaissance des énergies (AFP)", "https://www.connaissancedesenergies.org/afp/climat-la-france-nest-pas-prete-il-faut-changer-dechelle-juge-le-haut-conseil-pour-le-climat-260709"]]}, "1": {"chiffres_plus": [["23,7 Md€", "le coût final de l'EPR de Flamanville selon la Cour des comptes, contre 3,3 Md€ prévus au départ", "Cour des comptes, via Connaissance des énergies", "https://www.connaissancedesenergies.org/afp/programme-depr-la-cour-des-comptes-publie-un-rapport-critique-et-recalcule-le-cout-de-flamanville-3-250114"], ["≈ 4 g", "de CO2 par kWh sur tout le cycle de vie du parc français (étude d'EDF, relue par des experts indépendants)", "EDF", "https://www.edf.fr/groupe-edf/produire-une-energie-respectueuse-du-climat/lenergie-nucleaire/notre-vision/analyse-cycle-de-vie-du-kwh-nucleaire-dedf"]], "cours": [["Comment ça produit de l'électricité", "Dans un réacteur, des atomes d'uranium se cassent (la fission) et dégagent de la chaleur. Cette chaleur fait bouillir de l'eau, et la vapeur fait tourner une turbine, comme dans une centrale au gaz, mais sans combustion : la centrale ne rejette pas de CO2 en fonctionnant.", "", ""], ["Le parc français", "La France compte 57 réacteurs, exploités par EDF. Ils consomment de 6 000 à 8 000 tonnes d'uranium naturel par an, entièrement importé, surtout du Kazakhstan, de Namibie, du Niger et d'Australie (98 % des importations en valeur en 2023).", "Connaissance des énergies (AIEA, Bilan énergétique)", "https://www.connaissancedesenergies.org/questions-et-reponses-energies/dou-vient-luranium-naturel-importe-en-france"], ["Ce qui fait le prix", "L'essentiel du coût d'un réacteur se paie au départ, pendant sa construction, puis il produit pendant des décennies. L'uranium ne représente qu'environ 5 % du coût de production d'un kWh nucléaire : le prix dépend donc surtout du coût et de la durée des chantiers.", "Connaissance des énergies", "https://www.connaissancedesenergies.org/questions-et-reponses-energies/dou-vient-luranium-naturel-importe-en-france"], ["Les déchets", "Fin 2024, la France stockait environ 1,89 million de m³ de déchets radioactifs. Les plus dangereux (haute activité et moyenne activité à vie longue) font 3 % du volume mais 99 % de la radioactivité. Ils doivent être enfouis à 500 m sous terre dans le projet Cigéo, à la limite de la Meuse et de la Haute-Marne, dont le coût total a été arrêté à 37 Md€ en 2026.", "Office parlementaire d'évaluation des choix scientifiques (Sénat)", "https://www.senat.fr/rap/r25-773/r25-773-syn.pdf"]], "debat": [["Le coût et les délais", "L'EPR de Flamanville a été raccordé au réseau en décembre 2024, 12 ans après la date prévue, pour un coût final de 23,7 Md€. La Cour des comptes juge sa rentabilité « médiocre » et estime que la rentabilité du programme EPR2 « reste à ce stade inconnue ».", "Cour des comptes, via Connaissance des énergies", "https://www.connaissancedesenergies.org/afp/programme-depr-la-cour-des-comptes-publie-un-rapport-critique-et-recalcule-le-cout-de-flamanville-3-250114", "Pour les six EPR2, un plafond de coût a été fixé : 72,8 Md€ (valeur 2020), soit environ 12 Md€ par réacteur.", "SFEN", "https://www.sfen.org/rgn/programme-epr2-un-plafond-a-728-milliards-deuros-pour-les-six-premiers-reacteurs/"], ["Le climat", "Le nucléaire est l'une des électricités les moins émettrices : environ 4 g de CO2 par kWh sur tout son cycle de vie, selon une étude d'EDF relue par des experts indépendants.", "EDF", "https://www.edf.fr/groupe-edf/produire-une-energie-respectueuse-du-climat/lenergie-nucleaire/notre-vision/analyse-cycle-de-vie-du-kwh-nucleaire-dedf", "Les nouveaux réacteurs arriveront tard : le premier EPR2 n'est pas attendu avant 2038, après l'objectif climatique de 2030.", "SFEN", "https://www.sfen.org/rgn/programme-epr2-un-plafond-a-728-milliards-deuros-pour-les-six-premiers-reacteurs/"], ["L'indépendance énergétique", "L'uranium ne représente qu'environ 5 % du coût de production d'un kWh nucléaire : une hausse de son prix ou un changement de fournisseur pèse peu sur le prix de l'électricité.", "Connaissance des énergies", "https://www.connaissancedesenergies.org/questions-et-reponses-energies/dou-vient-luranium-naturel-importe-en-france", "L'uranium est importé à 100 %. Au Niger, l'un des quatre grands fournisseurs, la junte militaire a écarté le groupe français Orano en 2024, puis annoncé la nationalisation de sa mine en 2025.", "Connaissance des énergies", "https://www.connaissancedesenergies.org/questions-et-reponses-energies/dou-vient-luranium-naturel-importe-en-france"]]}}};
+// Une seule source : la fiche du QCM approfondi, complétée par CONTEXTE_PLUS
+function ctxFor(tid, k){
+  const q = QCM_AP.find(x => x.t === tid && x.k === k); if (!q) return null;
+  const P = CONTEXTE_PLUS[tid]?.[k] || {};
+  return {q, f: q.f, chiffres: [...q.f.chiffres, ...(P.chiffres_plus || [])], cours: P.cours || [], debat: P.debat || []};
+}
+const ctxSrc = (n, u) => n ? ` <a class="ctx-src" href="${esc(u)}" target="_blank" rel="noopener">Source : ${esc(n)}</a>` : "";
+// Version courte, dans la question dépliée de la page Thèmes
+function ctxShortHTML(t, k){
+  const C = ctxFor(t.id, k); if (!C) return "";
+  return `<aside class="ctx-short" aria-label="Le contexte en bref">
+    <span class="eyebrow">Le contexte en bref</span>
+    <p>${esc(C.f.bref)}</p>
+    <ul class="ctx-mini">${C.chiffres.slice(0, 2).map(c => `<li><b>${esc(c[0])}</b> <span>${esc(c[1])}</span> <a href="${esc(c[3])}" target="_blank" rel="noopener" title="Source : ${esc(c[2])}">source</a></li>`).join("")}</ul>
+    <a class="ctx-more" href="#comprendre-${t.id}-${k}">Lire la fiche complète : notions, chiffres, débats →</a>
+  </aside>`;
+}
+function ctxSide(t){
+  return `<nav class="side" aria-label="Comprendre"><p class="side-h">Comprendre</p><ul>${THEMES.map(x => { const n = x.sa.filter((s, k) => ctxFor(x.id, k)).length;
+    return `<li><a href="#comprendre-${x.id}"${x===t?' aria-current="page"':""}><span>${esc(x.nom)}</span><span class="n${n?" has":""}">${n}/${x.sa.length}</span></a>
+      ${x===t ? `<ul class="sub">${x.sa.map((s, k) => ctxFor(x.id, k) ? `<li><a href="#comprendre-${x.id}-${k}">${esc(COURT[x.id]?.[k] || saShort(s))}</a></li>` : "").join("")}</ul>` : ""}</li>`; }).join("")}</ul></nav>`;
+}
+function ctxFicheHTML(t, k, open){
+  const C = ctxFor(t.id, k), F = C.f;
+  const fig = (c) => `<div class="qti-fig"><b>${esc(c[0])}</b><span>${esc(c[1])}</span><a href="${esc(c[3])}" target="_blank" rel="noopener">Source : ${esc(c[2])}</a></div>`;
+  const nCand = CANDIDATS.filter(c => { const p = POSITIONS[c.id]?.[t.id]?.[k]; return p && !isUnk(p) && !isOld(p); }).length;
+  const srcs = [...C.chiffres.map(c => [c[2], c[3]]), ...F.faits.map(f => [f[1], f[2]]), ...F.europe.map(f => [f[1], f[2]]), ...C.cours.filter(c => c[2]).map(c => [c[2], c[3]]), ...C.debat.flatMap(d => [[d[2], d[3]], [d[5], d[6]]])]
+    .filter((x, i, A) => A.findIndex(y => y[1] === x[1]) === i);
+  return `<details class="ctx-q" id="c-${k}"${open ? " open" : ""}>
+    <summary><span class="qsum-t"><span class="eyebrow">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}${CONTEXTE_PLUS[t.id]?.[k] ? ` <span class="ctx-tag">fiche complète</span>` : ""}</span>
+    <h2 id="ch-${k}">${esc(C.q.s)}</h2>
+    <p class="ctx-bref">${esc(F.bref)}</p></span><span class="chev" aria-hidden="true"></span></summary><div class="ctx-body">
+    <div class="ctx-blk"><h3>Les notions</h3><dl class="qti-not">${F.notions.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl></div>
+    <div class="ctx-blk"><h3>Les chiffres</h3><div class="qti-figs">${C.chiffres.map(fig).join("")}</div></div>
+    ${C.cours.length ? `<div class="ctx-blk"><h3>Comment ça marche</h3><div class="ctx-cours">${C.cours.map(([h, x, n, u]) => `<div><h4>${esc(h)}</h4><p>${esc(x)}${ctxSrc(n, u)}</p></div>`).join("")}</div></div>` : ""}
+    ${F.faits.length ? `<div class="ctx-blk"><h3>Où en est-on aujourd'hui ?</h3><ul class="qfi-f">${F.faits.map(f => `<li>${esc(f[0])}${ctxSrc(f[1], f[2])}</li>`).join("")}</ul></div>` : ""}
+    ${C.debat.length ? `<div class="ctx-blk"><h3>Ce qui fait débat</h3><p class="muted ctx-note">Pour chaque sujet, les faits mis en avant de part et d'autre, avec leur source. Le site ne tranche pas.</p>
+      <div class="ctx-deb">${C.debat.map(d => `<div class="ctx-d"><h4>${esc(d[0])}</h4><div class="ctx-d2"><div><span class="ctx-side">D'un côté</span><p>${esc(d[1])}${ctxSrc(d[2], d[3])}</p></div><div><span class="ctx-side">De l'autre</span><p>${esc(d[4])}${ctxSrc(d[5], d[6])}</p></div></div></div>`).join("")}</div></div>` : ""}
+    ${F.europe.length ? `<div class="ctx-blk"><h3>Et chez nos voisins ?</h3><ul class="qfi-f">${F.europe.map(f => `<li>${esc(f[0])}${ctxSrc(f[1], f[2])}</li>`).join("")}</ul></div>` : ""}
+    <div class="ctx-blk"><h3>Les options sur la table</h3><p class="muted ctx-note">Les grandes réponses possibles, de l'une à l'autre. Les positions des candidats sont sur la page de la question.</p>
+      <ol class="ctx-opt">${C.q.o.map(([l, d]) => `<li><b>${esc(l)}</b><span>${esc(d)}</span></li>`).join("")}</ol></div>
+    <div class="ctx-end"><a class="btn primary" href="#theme-${t.id}-${k}">Voir ce que répondent les candidats (${nCand}) →</a>
+      <details class="ctx-srcs"><summary>Toutes les sources (${srcs.length})</summary><ul>${srcs.map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul></details></div>
+  </div></details>`;
+}
+function comprendreView(t, ko){
+  const P = PARCOURS[t.id], ks = t.sa.map((s, k) => k), withF = ks.filter(k => ctxFor(t.id, k)), sans = ks.filter(k => !ctxFor(t.id, k));
+  const mnav = THEMES.map(x => `<a class="chip${x===t?" on":""}" href="#comprendre-${x.id}">${esc(x.nom)}</a>`).join("");
+  return `${topbar("ctx")}
+  <div class="shell">${ctxSide(t)}
+    <main class="main ctx" id="contenu" tabindex="-1">
+      <nav class="mnav" aria-label="Thèmes">${mnav}</nav>
+      <div class="ctx-hero"><span class="eyebrow">Comprendre · avant de comparer</span><h1>${esc(t.nom)}</h1>
+        ${P ? `<p class="qti-chapo">${esc(P.chapo)}</p>` : ""}
+        <p class="muted">Les notions, les chiffres et la situation actuelle, question par question, à partir de sources publiques. Rien ici ne dépend d'un candidat.</p></div>
+      ${P ? `<section class="ctx-blk"><h3>Les chiffres clés du thème</h3><div class="qti-figs">${P.chiffres.map(c => `<div class="qti-fig"><b>${esc(c[0])}</b><span>${esc(c[1])}</span><a href="${esc(c[3])}" target="_blank" rel="noopener">Source : ${esc(c[2])}</a></div>`).join("")}</div></section>
+      <section class="ctx-blk qti-tech"><h3>${esc(P.tech[0])}</h3><p>${esc(P.tech[1])} <a href="${esc(P.tech[3])}" target="_blank" rel="noopener">Source : ${esc(P.tech[2])}</a></p></section>` : ""}
+      <h2 class="ctx-h2">Les fiches, question par question</h2>
+      <div class="ctx-list">${withF.map(k => ctxFicheHTML(t, k, k === ko)).join("")}</div>
+      ${sans.length ? `<section class="hsec"><h2>Fiches en préparation</h2><div class="later">${sans.map(k => `<a href="#theme-${t.id}-${k}">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}</a>`).join("")}</div></section>` : ""}
+    </main></div>
+  ${footer()}`;
+}
+
 function render(){
   const h = location.hash.slice(1);
   let html, anchor = null;
   const m = h.match(/^theme-([a-z]+)(?:-(\d+)(?:-([a-z-]+))?)?$/), mc = h.match(/^comparer-([a-z]+)(?:\/(.*))?$/);
-  const md = h.match(/^duel(?:\/(.*))?$/), mco = h === "couts";
+  const md = h.match(/^duel(?:\/(.*))?$/), mco = h === "couts", mx = h.match(/^comprendre-([a-z]+)(?:-(\d+))?$/);
   const mq = h.match(/^qcm(?:-(rapide|complet|approfondi|court|long|resultat)(?:-(rapide|complet|approfondi))?)?$/), mp = qcmShared(h), mpOld = false, ma = h.match(/^qcm-approfondi-([a-z]+)$/), ms = h.match(/^recherche(?:\/(.*))?$/);
-  if (md) { const [a, b] = duelIds(md[1]); html = duelView(a, b); }
+  if (mx && theme(mx[1])) { html = comprendreView(theme(mx[1]), mx[2] === undefined ? -1 : +mx[2]); if (mx[2] !== undefined) anchor = "c-" + mx[2]; }
+  else if (md) { const [a, b] = duelIds(md[1]); html = duelView(a, b); }
   else if (mco) html = coutsView();
   else if (ms) { try { srchQ = decodeURIComponent(ms[1] || ""); } catch(e) { srchQ = ms[1] || ""; } html = searchView(); }
   else if (mp) html = mp.old ? qcmIntro("Ce lien vient de l'ancienne version du questionnaire approfondi, qui a été remplacée : il ne peut plus être affiché.") : qcmResult(mp);
@@ -1955,7 +2025,7 @@ function render(){
   else { html = home(); if (["themes","candidats","tableau"].includes(h)) anchor = h; }
   $("#app").innerHTML = html;
   const SUF = "Comparateur Présidentielle 2027";
-  document.title = md ? (() => { const [a, b] = duelIds(md[1]); return a && b ? `${cand(a).nom} et ${cand(b).nom} · Duel · ${SUF}` : `Duel · ${SUF}`; })() : mco ? `Ce que coûtent les programmes · ${SUF}` : ms ? `Recherche${srchQ.trim() ? ` : ${srchQ.trim()}` : ""} · ${SUF}` : ma && theme(ma[1]) ? `QCM approfondi · ${theme(ma[1]).nom} · ${SUF}` : mp ? `Résultat partagé · QCM · ${SUF}` : mq || mpOld ? `QCM : de quel candidat êtes-vous le plus proche ? · ${SUF}` : mc && theme(mc[1]) ? `Comparer · ${theme(mc[1]).nom} · ${SUF}`
+  document.title = mx && theme(mx[1]) ? `Comprendre · ${theme(mx[1]).nom} · ${SUF}` : md ? (() => { const [a, b] = duelIds(md[1]); return a && b ? `${cand(a).nom} et ${cand(b).nom} · Duel · ${SUF}` : `Duel · ${SUF}`; })() : mco ? `Ce que coûtent les programmes · ${SUF}` : ms ? `Recherche${srchQ.trim() ? ` : ${srchQ.trim()}` : ""} · ${SUF}` : ma && theme(ma[1]) ? `QCM approfondi · ${theme(ma[1]).nom} · ${SUF}` : mp ? `Résultat partagé · QCM · ${SUF}` : mq || mpOld ? `QCM : de quel candidat êtes-vous le plus proche ? · ${SUF}` : mc && theme(mc[1]) ? `Comparer · ${theme(mc[1]).nom} · ${SUF}`
     : m && theme(m[1]) ? `${m[2] !== undefined && theme(m[1]).sa[+m[2]] ? (COURT[m[1]]?.[+m[2]] || saShort(theme(m[1]).sa[+m[2]])) + " · " : ""}${theme(m[1]).nom} · ${SUF}`
     : h.startsWith("candidat-") && cand(h.slice(9)) ? `${cand(h.slice(9)).nom} · ${SUF}` : SUF;
   const tb = document.querySelector(".topbar"); if (tb) document.documentElement.style.setProperty("--tb", tb.offsetHeight + "px");
