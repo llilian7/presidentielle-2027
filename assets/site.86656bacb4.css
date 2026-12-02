@@ -470,7 +470,7 @@ details.adv[open]>summary{margin-bottom:12px}
 }
 .main{grid-template-columns:minmax(0,1fr)}
 @media (max-width:640px){.chead .mono{width:48px;height:48px;font-size:.95rem}.chead h1{font-size:1.45rem}}
-@media (max-width:370px){.countdown{display:none}.tabs a{padding:7px 8px}}
+@media (max-width:400px){.countdown{display:none}.tabs a{padding:7px 8px}}
 
 /* ===== Comparer des candidats (22 novembre 2026) ===== */
 .cmp-pick{display:grid;gap:10px}
@@ -774,6 +774,13 @@ a.qhub-t:hover{border-color:var(--accent)}
 .qgrp small{color:var(--muted);font-size:.8rem}
 .qgrp-0{border-bottom-color:var(--accent)}
 .qprio{grid-column:1/-1;font-size:.8rem;color:var(--muted);margin-top:-4px}
+.qfewc{margin:-6px 0 0;font-size:.86rem}
+.qdet-t{border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.qdet-t>summary{cursor:pointer;padding:14px 16px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.qdet-t>summary b{font-size:1.05rem}
+.qdet-t>summary small{color:var(--muted);font-size:.85rem}
+.qdet-t[open]>summary{border-bottom:1px solid var(--line)}
+.qdet-tb{display:grid;gap:10px;padding:10px}
 .qap-how{padding:10px 16px 0;margin:0;font-size:.86rem}
 .qap-l{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 16px}
 .qap-c{display:grid;grid-template-columns:minmax(0,1fr) 60px 3.2em;gap:8px;align-items:center;font-size:.88rem}
@@ -783,12 +790,12 @@ a.qhub-t:hover{border-color:var(--accent)}
 .qap-m i{display:block;height:100%;background:var(--meter)}
 .qg.qap{padding-bottom:6px}
 @media (prefers-reduced-motion:no-preference){
-  .qti-a{animation:qtiIn .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * .45s)}
-  .qti-num{animation:qtiNum .9s cubic-bezier(.2,.7,.2,1) both}
-  .qti-hero h1{animation:qtiIn .7s .15s cubic-bezier(.2,.7,.2,1) both}
-  .qti-not>div{animation:qtiIn .5s both;animation-delay:calc(.6s + var(--k, 0) * .1s)}
-  .qfi-f li{animation:qtiIn .5s both;animation-delay:calc(1.1s + var(--k, 0) * .12s)}
-  .qti-fig{animation:qtiPop .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.95s + var(--j) * .15s)}
+  .qti-a{animation:qtiIn .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * .1s)}
+  .qti-num{animation:qtiNum .6s cubic-bezier(.2,.7,.2,1) both}
+  .qti-hero h1{animation:qtiIn .5s .05s cubic-bezier(.2,.7,.2,1) both}
+  .qti-not>div{animation:qtiIn .4s both;animation-delay:calc(.15s + var(--k, 0) * .05s)}
+  .qfi-f li{animation:qtiIn .4s both;animation-delay:calc(.25s + var(--k, 0) * .05s)}
+  .qti-fig{animation:qtiPop .45s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.2s + var(--j) * .08s)}
   @keyframes qtiIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
   @keyframes qtiNum{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
   @keyframes qtiPop{from{opacity:0;transform:translateY(10px) scale(.95)}to{opacity:1;transform:none}}
@@ -804,7 +811,8 @@ a.qhub-t:hover{border-color:var(--accent)}
 .qwho{display:grid;line-height:1.25;text-decoration:none;min-width:0}
 .qwho small{color:var(--muted);font-size:.8rem}
 .qwho:hover b{text-decoration:underline}
-.qmeter{height:12px;background:var(--sunk);border-radius:999px;overflow:hidden}
+.qmeter{height:12px;background:var(--sunk);border-radius:999px;overflow:hidden;position:relative}
+.qmeter s{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--ink);opacity:.6}
 .qmeter i{display:block;height:100%;background:var(--meter);border-radius:999px}
 .qpct{display:grid;line-height:1.2;text-align:right;font-variant-numeric:tabular-nums}
 .qpct b{font-family:var(--display);font-size:1.05rem}
