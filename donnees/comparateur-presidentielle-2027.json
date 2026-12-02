@@ -66639,7 +66639,7 @@
     "theme": "travail",
     "question": 2,
     "intitule": "Comment augmenter les salaires ?",
-    "repere": "Le SMIC est d'environ 1 440 € net par mois pour un temps plein.",
+    "repere": "Le SMIC est de 1 501,94 € net par mois pour un temps plein depuis le 1er décembre 2026.",
     "reponses": [
      {
       "libelle": "En travaillant plus",
@@ -66705,7 +66705,6 @@
     "positions": {
      "philippe": 0,
      "lisnard": 0,
-     "villepin": 0,
      "attal": 1,
      "dupont-aignan": 1,
      "retailleau": 1,
@@ -66742,7 +66741,6 @@
      "philippe": 0,
      "retailleau": 0,
      "attal": 1,
-     "tondelier": 3,
      "melenchon": 3
     }
    },
@@ -68304,10 +68302,10 @@
        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8997691/ip2106.pdf"
       },
       {
-       "valeur": "8,3 %",
-       "libelle": "taux de chômage au 2e trimestre 2026",
+       "valeur": "8,2 %",
+       "libelle": "taux de chômage au 3e trimestre 2026",
        "source": "Insee",
-       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+       "url": "https://www.insee.fr/fr/statistiques/9118603"
       },
       {
        "valeur": "5,1 %",
@@ -68328,16 +68326,16 @@
      "presentation": "Trouver un emploi, ce qu'il rapporte, combien de temps on travaille, dans quelles conditions, et qui fixe les règles entre salariés et employeurs.",
      "chiffres": [
       {
-       "valeur": "8,3 %",
-       "libelle": "taux de chômage au 2e trimestre 2026",
+       "valeur": "8,2 %",
+       "libelle": "taux de chômage au 3e trimestre 2026",
        "source": "Insee",
-       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+       "url": "https://www.insee.fr/fr/statistiques/9118603"
       },
       {
-       "valeur": "69,0 %",
-       "libelle": "des 15-64 ans ont un emploi (2e trimestre 2026)",
+       "valeur": "69,1 %",
+       "libelle": "des 15-64 ans ont un emploi (3e trimestre 2026)",
        "source": "Insee",
-       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+       "url": "https://www.insee.fr/fr/statistiques/9118603"
       },
       {
        "valeur": "1 501,94 €",
@@ -68357,6 +68355,378 @@
       "texte": "Le Parlement vote le Code du travail : durée légale, contrats, droits des salariés et des syndicats. Le gouvernement fixe le SMIC par décret. Les règles de l'assurance-chômage sont négociées par les syndicats et le patronat, puis agréées par le gouvernement : c'est ainsi qu'a été réduite en 2026 la durée d'indemnisation après une rupture conventionnelle. Les salaires au-dessus du SMIC se négocient dans chaque branche et chaque entreprise.",
       "source": "Unédic",
       "url": "https://www.unedic.org/actualites/assurance-chomage-ce-qui-change-le-1er-septembre-2026"
+     }
+    },
+    {
+     "theme": "budget",
+     "presentation": "Ce que l'État, la Sécurité sociale et les collectivités dépensent, ce qu'ils prélèvent en impôts et cotisations, et comment ils empruntent pour combler la différence.",
+     "chiffres": [
+      {
+       "valeur": "118,5 %",
+       "libelle": "du PIB : la dette publique en 2026, plus de 3 620 Md€",
+       "source": "Cour des comptes, via la Banque des territoires",
+       "url": "https://www.banquedesterritoires.fr/finances-publiques-tous-les-signaux-sont-au-rouge-en-2026-alerte-la-cour-des-comptes"
+      },
+      {
+       "valeur": "5,4 %",
+       "libelle": "du PIB : le déficit public attendu en 2026",
+       "source": "Public Sénat",
+       "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+      },
+      {
+       "valeur": "57,1 %",
+       "libelle": "du PIB : les dépenses publiques en 2026",
+       "source": "Public Sénat",
+       "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+      },
+      {
+       "valeur": "44,2 %",
+       "libelle": "du PIB : les impôts et cotisations prévus en 2027",
+       "source": "Public Sénat",
+       "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "Chaque automne, le gouvernement présente le projet de budget de l'année suivante, que le Parlement discute et vote. Les règles européennes limitent le déficit public à 3 % du PIB. Pour 2027, le gouvernement prévoit un effort de 43 Md€ et vise un déficit de 5 % du PIB.",
+      "source": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+     }
+    },
+    {
+     "theme": "social",
+     "presentation": "Retraites, minima sociaux, logement : ce que la solidarité nationale garantit, à qui, et comment elle est financée.",
+     "chiffres": [
+      {
+       "valeur": "422 Md€",
+       "libelle": "dépensés pour les retraites en 2025, soit 14,1 % du PIB",
+       "source": "Conseil d'orientation des retraites",
+       "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se%20RA.pdf"
+      },
+      {
+       "valeur": "9,8 millions",
+       "libelle": "de personnes vivent sous le seuil de pauvreté (15,4 % de la population en 2024)",
+       "source": "Insee, via L'Essentiel de l'Éco",
+       "url": "https://lessentieldeleco.fr/9453-debat-tf1-lci-ce-que-proposent-les-cinq-candidats-pour-le-pouvoir-dachat/"
+      },
+      {
+       "valeur": "651,69 €",
+       "libelle": "par mois : le RSA pour une personne seule depuis le 1er avril 2026",
+       "source": "La finance pour tous",
+       "url": "https://www.lafinancepourtous.com/2026/03/31/rsa-prime-dactivite-allocations-familiales-cheque-energie-frais-de-sante-ce-qui-change-au-1er-avril-2026/"
+      },
+      {
+       "valeur": "2,9 millions",
+       "libelle": "de ménages attendent un logement social en 2026",
+       "source": "Fondation pour le logement des défavorisés",
+       "url": "https://www.fondationpourlelogement.fr/wp-content/uploads/2026/01/reml-2026-dossier-synthese.pdf"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Où en est-on ?",
+      "texte": "L'âge de la retraite est fixé par la loi. La réforme de 2023, qui le portait à 64 ans, est suspendue depuis l'automne 2025 : l'âge légal reste à 62 ans et 9 mois, avec 170 trimestres de cotisation. Le prochain président pourra la relancer, la garder suspendue ou l'annuler, s'il a une majorité au Parlement.",
+      "source": "LCP",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-qui-propose-quoi-sur-les-retraites-437864"
+     }
+    },
+    {
+     "theme": "sante",
+     "presentation": "L'hôpital, l'accès à un médecin près de chez soi, le nombre de soignants, et ce que l'assurance maladie rembourse.",
+     "chiffres": [
+      {
+       "valeur": "278,7 Md€",
+       "libelle": "de dépenses d'assurance maladie prévues pour 2027 (+2,0 %)",
+       "source": "Sénat",
+       "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+      },
+      {
+       "valeur": "6,4 millions",
+       "libelle": "d'assurés sans médecin traitant en 2025",
+       "source": "Sénat",
+       "url": "https://www.senat.fr/rap/l25-668/l25-668_mono.html"
+      },
+      {
+       "valeur": "75,7 %",
+       "libelle": "des Français vivent là où l'accès aux soins est jugé insuffisant",
+       "source": "Sénat",
+       "url": "https://www.senat.fr/rap/l25-668/l25-668_mono.html"
+      },
+      {
+       "valeur": "4,5 Md€",
+       "libelle": "de dépassements d'honoraires en 2024",
+       "source": "HCAAM, via Le Quotidien du médecin",
+       "url": "https://www.lequotidiendumedecin.fr/liberal-soins-de-ville/honoraires/45-milliards-deuros-de-depassements-dhonoraires-en-2024-un-dispositif-hors-de-controle-juge-le-hcaam"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "Chaque automne, le Parlement vote le budget de la Sécurité sociale, qui fixe l'objectif de dépenses d'assurance maladie (Ondam). Pour 2027, l'Assemblée nationale a rejeté le texte le 23 octobre 2026 ; le Sénat l'examine dans sa version initiale.",
+      "source": "Sénat",
+      "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+     }
+    },
+    {
+     "theme": "education",
+     "presentation": "De l'école primaire à l'université : ce qu'on apprend, comment on est orienté, l'autorité, l'école privée et le service national.",
+     "chiffres": [
+      {
+       "valeur": "6 154 900",
+       "libelle": "écoliers en 2025-2026, public et privé sous contrat",
+       "source": "DEPP",
+       "url": "https://www.education.gouv.fr/sites/default/files/document/enc-2026pdf-519886.pdf"
+      },
+      {
+       "valeur": "3 359 900",
+       "libelle": "collégiens et 2 261 100 lycéens en 2025-2026",
+       "source": "DEPP",
+       "url": "https://www.education.gouv.fr/sites/default/files/document/enc-2026pdf-519886.pdf"
+      },
+      {
+       "valeur": "851 500",
+       "libelle": "enseignants en 2025-2026, dont 139 900 dans le privé sous contrat",
+       "source": "DEPP",
+       "url": "https://www.education.gouv.fr/sites/default/files/document/enc-2026pdf-519886.pdf"
+      },
+      {
+       "valeur": "484",
+       "libelle": "points en mathématiques pour les élèves de CM1 (TIMSS 2023), contre 524 en moyenne dans l'Union européenne",
+       "source": "DEPP",
+       "url": "https://www.education.gouv.fr/sites/default/files/document/Timss%202023%20en%20CM1%20-%20Analyse%20de%20questions%20de%20math%C3%A9matiques-480848.pdf"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "L'État fixe les programmes et les examens, et paie les enseignants du public comme ceux du privé sous contrat : en 2022, il a versé 8 Md€ à l'enseignement privé sous contrat, surtout pour payer ses enseignants.",
+      "source": "Cour des comptes, via la Banque des territoires",
+      "url": "https://www.banquedesterritoires.fr/enseignement-prive-la-cour-des-comptes-veut-moduler-les-moyens-selon-la-composition-sociale-des"
+     }
+    },
+    {
+     "theme": "ecologie",
+     "presentation": "Le climat, l'énergie, la voiture, l'eau et la nature : jusqu'où et à quel rythme changer nos façons de produire et de vivre.",
+     "chiffres": [
+      {
+       "valeur": "359,4 Mt",
+       "libelle": "de gaz à effet de serre émis en 2025 (équivalent CO2), −2,1 % sur un an",
+       "source": "Citepa, via Connaissance des énergies",
+       "url": "https://www.connaissancedesenergies.org/gaz-a-effet-de-serre-des-emissions-en-forte-baisse-mais-loin-detre-dans-les-clous"
+      },
+      {
+       "valeur": "68,1 %",
+       "libelle": "de l'électricité produite en 2025 vient du nucléaire",
+       "source": "RTE, via Connaissance des énergies",
+       "url": "https://www.connaissancedesenergies.org/la-production-electrique-bas-carbone-de-la-france-atteint-un-maximum-historique-en-2025"
+      },
+      {
+       "valeur": "41 %",
+       "libelle": "des voitures neuves vendues en octobre 2026 sont électriques",
+       "source": "Yopcar",
+       "url": "https://yopcar.fr/auto-9360-marche-automobile-doctobre-2026-lelectrique-depasse-41-des-voitures-neuves-dacia-decroche"
+      },
+      {
+       "valeur": "44 %",
+       "libelle": "des rivières et lacs en bon état écologique (2022)",
+       "source": "ministère de la Transition écologique",
+       "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "La France fixe sa politique de l'énergie dans une programmation pluriannuelle, adoptée par décret le 13 février 2026 : elle prévoit combien de solaire et d'éolien installer d'ici 2035.",
+      "source": "Techniques de l'ingénieur",
+      "url": "https://www.techniques-ingenieur.fr/actualite/articles/energies-la-programmation-arrive-enfin-par-decret-155776/"
+     }
+    },
+    {
+     "theme": "securite",
+     "presentation": "Police, justice, prisons, drogue : comment protéger les personnes et punir les délits.",
+     "chiffres": [
+      {
+       "valeur": "90 937",
+       "libelle": "personnes détenues au 1er octobre 2026, pour 63 452 places",
+       "source": "ministère de la Justice",
+       "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01102026.pdf"
+      },
+      {
+       "valeur": "11,3",
+       "libelle": "juges professionnels pour 100 000 habitants (2022), contre une médiane européenne de 17,6",
+       "source": "Sénat",
+       "url": "https://www.senat.fr/fileadmin/cru-1762483659/Commissions/Finances/2025-2026/PLF_2026/Essentiel/Justice_Essentiel_PLF2026_post-commission.pdf"
+      },
+      {
+       "valeur": "5 millions",
+       "libelle": "de personnes ont consommé du cannabis dans l'année (2023)",
+       "source": "OFDT",
+       "url": "https://en.ofdt.fr/en/publication/2025/drugs-and-addictions-2025-key-data-2474"
+      },
+      {
+       "valeur": "136",
+       "libelle": "personnes tuées par leur conjoint ou ex-conjoint en 2025, dont 111 femmes",
+       "source": "Vie publique",
+       "url": "https://www.vie-publique.fr/files/rapport/pdf/305074.pdf"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "Le Parlement fixe les peines et les règles de procédure dans la loi. Le Conseil constitutionnel vérifie qu'elles respectent la Constitution : le 19 juin 2025, il a censuré plusieurs mesures d'une loi sur la justice des mineurs.",
+      "source": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/justice-des-mineurs-le-conseil-constitutionnel-censure-largement-le-texte-attal-notamment-la-derogation-de-lexcuse-de-minorite"
+     }
+    },
+    {
+     "theme": "immigration",
+     "presentation": "Qui peut venir en France, y rester, y travailler, devenir français, et comment contrôler les frontières.",
+     "chiffres": [
+      {
+       "valeur": "384 230",
+       "libelle": "premiers titres de séjour délivrés en 2025 (+11,2 %)",
+       "source": "ministère de l'Intérieur",
+       "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf"
+      },
+      {
+       "valeur": "4 470 970",
+       "libelle": "étrangers non européens avec un titre de séjour valide fin 2025",
+       "source": "ministère de l'Intérieur",
+       "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf"
+      },
+      {
+       "valeur": "> 145 000",
+       "libelle": "demandes d'asile reçues par l'Ofpra en 2025 (près de 154 000 en 2024)",
+       "source": "Sénat",
+       "url": "https://www.senat.fr/fileadmin/cru-1783325159/Commissions/Finances/2025-2026/Controles/Essentiel_post-commission_couts_de_l_asile.pdf"
+      },
+      {
+       "valeur": "15 253",
+       "libelle": "éloignements forcés exécutés en 2025 (+20,7 %)",
+       "source": "ministère de l'Intérieur",
+       "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "Les titres de séjour, la nationalité et l'aide médicale d'État relèvent de la loi française. L'asile et les frontières extérieures sont largement encadrés par l'Union européenne : le pacte européen sur la migration et l'asile s'applique pleinement depuis le 12 juin 2026 (filtrage aux frontières extérieures, procédures à la frontière, solidarité entre États).",
+      "source": "Euronews",
+      "url": "https://fr.euronews.com/2026/06/09/le-pacte-migratoire-de-lue-entre-pleinement-en-vigueur-les-pays-sont-ils-prets"
+     }
+    },
+    {
+     "theme": "societe",
+     "presentation": "Laïcité, fin de vie, médias : des choix de société qui touchent aux libertés de chacun.",
+     "chiffres": [
+      {
+       "valeur": "3,817 Md€",
+       "libelle": "prévus pour l'audiovisuel public en 2027 (−1,21 %)",
+       "source": "Sénat",
+       "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/Essentiels/Essentiel_mission_MLIC_post_commission.pdf"
+      },
+      {
+       "valeur": "259 400",
+       "libelle": "IVG pratiquées en 2025 (+2,9 %)",
+       "source": "Drees, via Vidal",
+       "url": "https://www.vidal.fr/actualites/38345-le-nombre-d-ivg-en-hausse-de-2-9-en-2025-avec-un-quart-realisees-en-ville-par-des-sages-femmes-drees.html"
+      },
+      {
+       "valeur": "15,0 %",
+       "libelle": "l'écart de salaire entre femmes et hommes dans le privé, à temps de travail égal (2022)",
+       "source": "Insee",
+       "url": "https://insee.fr/fr/statistiques/7457170"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "Certaines questions ne peuvent pas être tranchées par n'importe quelle voie. Le 17 juin 2026, le Conseil constitutionnel a jugé que les questions éthiques sur la fin de vie n'entrent pas dans le champ du référendum de l'article 11 de la Constitution.",
+      "source": "LCP",
+      "url": "https://lcp.fr/actualites/fin-de-vie-le-conseil-constitutionnel-rejette-la-demande-de-referendum-d-initiative"
+     }
+    },
+    {
+     "theme": "territoires",
+     "presentation": "Communes, départements, régions : qui fait quoi près de chez soi, avec quel argent, et quels services publics.",
+     "chiffres": [
+      {
+       "valeur": "5,4 Md€",
+       "libelle": "l'effort demandé aux collectivités par le projet de budget 2027",
+       "source": "Banque des territoires",
+       "url": "https://www.banquedesterritoires.fr/budget-2027-les-collectivites-appelees-un-effort-de-54-milliards-deuros"
+      },
+      {
+       "valeur": "95,3 %",
+       "libelle": "des locaux pouvaient être raccordés à la fibre fin juin 2026",
+       "source": "Arcep",
+       "url": "https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/marche-du-haut-et-du-tres-haut-debit-fixe-100926.html"
+      },
+      {
+       "valeur": "271 contre 202",
+       "libelle": "le vote de l'Assemblée nationale sur l'autonomie de la Corse, le 23 juin 2026",
+       "source": "LCP",
+       "url": "https://lcp.fr/actualites/l-assemblee-nationale-vote-en-faveur-de-l-autonomie-de-la-corse-437977"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "Changer le statut d'une collectivité dans la Constitution, comme pour la Corse, demande que l'Assemblée et le Sénat votent le même texte, puis qu'il soit approuvé par les trois cinquièmes du Congrès ou par référendum.",
+      "source": "AFP, via DH",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/10/27/statut-de-la-corse-le-senat-rejette-la-reforme-le-camp-autonomiste-claque-la-porte-Q3UWD74WANA5XKCEF5ZOHNS7IU/"
+     }
+    },
+    {
+     "theme": "international",
+     "presentation": "L'Union européenne, la défense, l'Ukraine, le Proche-Orient : la place de la France dans le monde.",
+     "chiffres": [
+      {
+       "valeur": "436 Md€",
+       "libelle": "pour les armées sur 2024-2030, après une rallonge de 36 Md€ en juin 2026",
+       "source": "Public Sénat",
+       "url": "https://www.publicsenat.fr/actualites/politique/loi-de-programmation-militaire-accord-entre-deputes-et-senateurs-sur-une-rallonge-budgetaire-supplementaire-de-36-milliards-deuros-accordee-aux-armees"
+      },
+      {
+       "valeur": "3,5 %",
+       "libelle": "du PIB pour la défense en 2035 : l'engagement pris par les membres de l'OTAN",
+       "source": "Public Sénat",
+       "url": "https://www.publicsenat.fr/actualites/politique/loi-de-programmation-militaire-accord-entre-deputes-et-senateurs-sur-une-rallonge-budgetaire-supplementaire-de-36-milliards-deuros-accordee-aux-armees"
+      },
+      {
+       "valeur": "7,91 Md€",
+       "libelle": "d'aide bilatérale de la France à l'Ukraine entre 2022 et août 2026",
+       "source": "Institut de Kiel, via Public Sénat",
+       "url": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+      },
+      {
+       "valeur": "0,42 %",
+       "libelle": "du revenu national : l'aide publique au développement de la France en 2025, contre un objectif de 0,7 % fixé par l'ONU",
+       "source": "ONE",
+       "url": "https://www.one.org/fr/press/ocde-2025-apd/"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "Le président de la République est chef des armées et conduit la diplomatie. Mais la politique commerciale, y compris les accords commerciaux entre l'Union européenne et d'autres pays, est une compétence exclusive de l'Union : la France ne peut pas suspendre seule un tel accord.",
+      "source": "Vie publique",
+      "url": "https://www.vie-publique.fr/node/20401"
+     }
+    },
+    {
+     "theme": "democratie",
+     "presentation": "Comment les citoyens choisissent leurs représentants, comment les lois sont votées, et comment on change les règles du jeu.",
+     "chiffres": [
+      {
+       "valeur": "25",
+       "libelle": "révisions de la Constitution depuis 1958 (bilan de mars 2025)",
+       "source": "Vie publique",
+       "url": "https://www.vie-publique.fr/files/medias/L_essentiel_Numero_11_Les_revisions_de_la_Constitution.pdf"
+      },
+      {
+       "valeur": "3/5",
+       "libelle": "des voix du Parlement réuni en Congrès : la majorité nécessaire pour réviser la Constitution sans référendum",
+       "source": "Vie publique",
+       "url": "https://www.vie-publique.fr/files/medias/L_essentiel_Numero_11_Les_revisions_de_la_Constitution.pdf"
+      }
+     ],
+     "qui_decide": {
+      "titre": "Qui décide quoi ?",
+      "texte": "Pour réviser la Constitution, le texte doit être voté dans les mêmes termes par l'Assemblée et le Sénat, puis approuvé par référendum. Pour un projet du président, le référendum peut être remplacé par un vote des trois cinquièmes du Parlement réuni en Congrès.",
+      "source": "Vie publique",
+      "url": "https://www.vie-publique.fr/files/medias/L_essentiel_Numero_11_Les_revisions_de_la_Constitution.pdf"
      }
     }
    ],
@@ -69034,23 +69404,23 @@
       ],
       "chiffres": [
        {
-        "valeur": "8,3 %",
-        "libelle": "taux de chômage au 2e trimestre 2026",
+        "valeur": "8,2 %",
+        "libelle": "taux de chômage au 3e trimestre 2026, soit 2,6 millions de personnes",
         "source": "Insee",
-        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+        "url": "https://www.insee.fr/fr/statistiques/9118603"
        },
        {
-        "valeur": "21,6 %",
-        "libelle": "taux de chômage des 15-24 ans au 2e trimestre 2026",
+        "valeur": "21,0 %",
+        "libelle": "taux de chômage des 15-24 ans au 3e trimestre 2026",
         "source": "Insee",
-        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+        "url": "https://www.insee.fr/fr/statistiques/9118603"
        }
       ],
       "faits": [
        {
-        "texte": "69,0 % des 15-64 ans ont un emploi au 2e trimestre 2026.",
+        "texte": "69,1 % des 15-64 ans ont un emploi au 3e trimestre 2026.",
         "source": "Insee",
-        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/9032359/IR192_Chomage_2T2026.pdf"
+        "url": "https://www.insee.fr/fr/statistiques/9118603"
        }
       ],
       "europe": []
@@ -69065,11 +69435,11 @@
      "reponses": [
       {
        "libelle": "La durcir nettement",
-       "explication": "Indemnisation plus courte après une rupture conventionnelle, allocation plafonnée et arrêtée après plusieurs refus d'offres."
+       "explication": "Indemnisation plus courte (par exemple 12 mois au lieu de 18), allocations plafonnées, arrêt après des offres refusées."
       },
       {
-       "libelle": "Raccourcir la durée d'indemnisation",
-       "explication": "Indemniser moins longtemps (par exemple 12 mois au lieu de 18 avant 50 ans), pour encourager à reprendre un emploi plus tôt."
+       "libelle": "La durcir un peu",
+       "explication": "Ajuster les règles pour inciter à reprendre un emploi et économiser quelques milliards."
       },
       {
        "libelle": "Garder les règles actuelles",
@@ -69082,7 +69452,7 @@
      ],
      "positions": {
       "retailleau": 0,
-      "philippe": 1,
+      "philippe": 0,
       "attal": 1,
       "melenchon": 3
      },
@@ -69169,30 +69539,30 @@
      "intitule": "Comment augmenter les salaires ?",
      "reponses": [
       {
+       "libelle": "En travaillant plus",
+       "explication": "Le salaire net augmente grâce aux heures supplémentaires exonérées et à moins de dépense sociale."
+      },
+      {
        "libelle": "En baissant les prélèvements sur les salaires",
-       "explication": "Moins de cotisations ou de CSG, pour que les salaires augmentent sans coût de plus pour l'employeur."
+       "explication": "Moins de cotisations ou de CSG : le salaire net augmente sans coût de plus pour l'employeur. Il faut compenser la perte de recettes de la Sécurité sociale."
       },
       {
-       "libelle": "En faisant payer la protection sociale autrement",
-       "explication": "Transférer une partie des cotisations vers la CSG, qui touche aussi les retraites et les revenus du capital."
+       "libelle": "En augmentant le SMIC",
+       "explication": "L'État relève le salaire minimum, payé par les employeurs, sans toucher aux autres salaires."
       },
       {
-       "libelle": "En augmentant nettement le SMIC",
-       "explication": "L'État relève fortement le salaire minimum."
-      },
-      {
-       "libelle": "En augmentant le SMIC et en indexant tous les salaires",
-       "explication": "Un SMIC nettement plus haut, et tous les salaires augmentent automatiquement avec les prix."
+       "libelle": "En augmentant les salaires et en les indexant sur les prix",
+       "explication": "Hausse des bas salaires, et tous les salaires suivent automatiquement l'inflation."
       }
      ],
      "positions": {
-      "attal": 0,
-      "lisnard": 0,
-      "retailleau": 0,
       "philippe": 0,
-      "dupont-aignan": 0,
-      "zemmour": 0,
-      "le-pen": 0,
+      "attal": 1,
+      "lisnard": 1,
+      "retailleau": 1,
+      "dupont-aignan": 1,
+      "zemmour": 1,
+      "le-pen": 1,
       "villepin": 1,
       "glucksmann": 2,
       "tondelier": 2,
@@ -69236,7 +69606,12 @@
       ],
       "faits": [
        {
-        "texte": "Le SMIC a été augmenté deux fois en 2026 : de 2,41 % le 1er juin, dans un contexte d'inflation importante, puis de 1,6 % le 1er décembre.",
+        "texte": "Le SMIC a été augmenté trois fois en 2026. Le 1er janvier, de 1,18 % : il passait à 1 823,03 € brut par mois.",
+        "source": "La finance pour tous",
+        "url": "https://www.lafinancepourtous.com/2025/12/17/revalorisation-du-smic-au-1er-janvier-2026-118/"
+       },
+       {
+        "texte": "Puis le 1er juin, de 2,41 %, dans un contexte d'inflation importante, et le 1er décembre, de 1,6 %.",
         "source": "Service-public.fr",
         "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008"
        }
@@ -69431,7 +69806,12 @@
         "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/CNS%20-%20Fiche%2025%20-%20Les%20indemnit%C3%A9s%20journali%C3%A8res.pdf"
        },
        {
-        "texte": "En 2025, un arrêt maladie comptait trois jours de carence dans le privé et un jour dans la fonction publique. Pour environ deux tiers des salariés du privé, ces jours sont payés par l'employeur grâce à leur convention collective.",
+        "texte": "En 2026, un arrêt maladie compte trois jours de carence pour les indemnités de la Sécurité sociale, et un jour dans la fonction publique.",
+        "source": "Culture RH",
+        "url": "https://culture-rh.com/jours-carence-fonction-publique-2026-regles-et-exceptions/"
+       },
+       {
+        "texte": "Pour environ deux tiers des salariés du privé, les jours de carence sont payés par l'employeur grâce à leur convention collective (selon une annexe au budget 2018).",
         "source": "Public Sénat",
         "url": "https://www.publicsenat.fr/actualites/sante/arrets-maladie-la-pertinence-du-delai-de-carence-battue-en-breche-par-plusieurs-etudes"
        },
@@ -69499,10 +69879,10 @@
       ],
       "chiffres": [
        {
-        "valeur": "≈ 10 %",
-        "libelle": "des salariés sont syndiqués, selon les enquêtes depuis 2013",
-        "source": "Institut des politiques publiques",
-        "url": "https://www.ipp.eu/wp-content/uploads/2022/01/Note_IPP_Syndicalisation.pdf"
+        "valeur": "10,3 %",
+        "libelle": "des salariés étaient syndiqués en 2019 (18,4 % dans la fonction publique, 7,8 % dans le privé). C'est le chiffre le plus récent.",
+        "source": "Dares, via Acteurs publics",
+        "url": "https://acteurspublics.fr/articles/elections-professionnelles-en-france-le-prive-vote-plus-mais-la-fonction-publique-se-syndique-davantage"
        },
        {
         "valeur": "93 %",
@@ -69530,6 +69910,3131 @@
         "url": "https://www.tresor.economie.gouv.fr/Articles/2014/05/13/tresor-eco-n-129-la-syndicalisation-en-france-paradoxes-enjeux-et-perspectives"
        }
       ]
+     }
+    },
+    {
+     "id": "ap-bu-dette",
+     "theme": "budget",
+     "question": 0,
+     "sujet": "Le déficit et la dette",
+     "intitule": "Faut-il réduire vite le déficit et la dette ?",
+     "reponses": [
+      {
+       "libelle": "Oui, c'est la priorité",
+       "explication": "Revenir sous 3 % de déficit vers 2030-2031 par de grosses économies, avec une règle d'or dans la Constitution."
+      },
+      {
+       "libelle": "Oui, mais progressivement",
+       "explication": "Revenir sous 3 % avant la fin du quinquennat, en étalant l'effort."
+      },
+      {
+       "libelle": "La stabiliser sans en faire la priorité",
+       "explication": "Contenir la dette pour garder des marges, mais continuer à investir."
+      },
+      {
+       "libelle": "Non, accepter plus de dette",
+       "explication": "Emprunter pour investir, faire annuler une partie de la dette par la banque centrale ou la faire payer aux plus riches."
+      }
+     ],
+     "positions": {
+      "le-pen": 0,
+      "philippe": 0,
+      "retailleau": 0,
+      "lisnard": 0,
+      "zemmour": 0,
+      "attal": 1,
+      "villepin": 1,
+      "glucksmann": 2,
+      "tondelier": 2,
+      "dupont-aignan": 2,
+      "melenchon": 3,
+      "roussel": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Les administrations publiques dépensent plus qu'elles ne prélèvent. La différence, le déficit, est empruntée et s'ajoute chaque année à la dette, sur laquelle il faut payer des intérêts. Faut-il réduire vite ce déficit, plus lentement, ou accepter plus de dette pour investir ?",
+      "notions": [
+       {
+        "notion": "Déficit public",
+        "definition": "Ce qui manque chaque année pour payer les dépenses de l'État, de la Sécurité sociale et des collectivités avec leurs recettes."
+       },
+       {
+        "notion": "Dette publique",
+        "definition": "L'ensemble des sommes empruntées et pas encore remboursées. On la compare au PIB, la richesse produite en un an."
+       },
+       {
+        "notion": "Charge de la dette",
+        "definition": "Les intérêts payés chaque année sur la dette."
+       },
+       {
+        "notion": "Règle d'or",
+        "definition": "Une règle, parfois inscrite dans la Constitution, qui interdit ou limite le déficit."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "118,5 %",
+        "libelle": "du PIB : la dette publique en 2026, plus de 3 620 Md€",
+        "source": "Cour des comptes, via la Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/finances-publiques-tous-les-signaux-sont-au-rouge-en-2026-alerte-la-cour-des-comptes"
+       },
+       {
+        "valeur": "77,4 Md€",
+        "libelle": "d'intérêts de la dette en 2026 ; 100 Md€ attendus en 2029",
+        "source": "Cour des comptes, via la Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/finances-publiques-tous-les-signaux-sont-au-rouge-en-2026-alerte-la-cour-des-comptes"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Le déficit était de 5,1 % du PIB en 2025. Il est attendu à 5,4 % en 2026, au lieu des 5 % prévus. Le gouvernement vise 5 % en 2027.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+       },
+       {
+        "texte": "La baisse la plus rapide des dernières décennies : le déficit est passé de 6,8 % du PIB en 2010 à 4,2 % en 2013.",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/1281334"
+       },
+       {
+        "texte": "Les règles européennes limitent le déficit public à 3 % du PIB.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-bu-depenses",
+     "theme": "budget",
+     "question": 7,
+     "sujet": "Les dépenses publiques",
+     "intitule": "Que faire des dépenses publiques ?",
+     "reponses": [
+      {
+       "libelle": "Les baisser fortement",
+       "explication": "Plus de 140 Md€ d'économies par an d'ici 2032 : dépenses sociales, agences de l'État, fonctionnaires, collectivités."
+      },
+      {
+       "libelle": "Les baisser de façon ciblée",
+       "explication": "Un effort plus limité ou plus étalé, d'abord sur certaines dépenses (sociales, agences, Union européenne)."
+      },
+      {
+       "libelle": "Augmenter certaines dépenses prioritaires",
+       "explication": "Plus d'argent pour quelques priorités (écoles, adaptation au climat), sans objectif de hausse générale."
+      },
+      {
+       "libelle": "Les augmenter nettement",
+       "explication": "Des dizaines ou des centaines de milliards de plus pour l'investissement et les services publics."
+      }
+     ],
+     "positions": {
+      "le-pen": 0,
+      "lisnard": 0,
+      "philippe": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "attal": 1,
+      "villepin": 1,
+      "dupont-aignan": 1,
+      "tondelier": 2,
+      "glucksmann": 3,
+      "melenchon": 3,
+      "roussel": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Plus de la moitié de la richesse produite chaque année passe par les dépenses publiques : retraites, santé, école, sécurité, collectivités, intérêts de la dette. Les candidats veulent les baisser fortement, les baisser de façon ciblée, ou en augmenter certaines.",
+      "notions": [
+       {
+        "notion": "Dépenses publiques",
+        "definition": "Les dépenses de l'État, de la Sécurité sociale (retraites, santé, famille, chômage) et des collectivités locales."
+       },
+       {
+        "notion": "Protection sociale",
+        "definition": "Les retraites, l'assurance maladie, les allocations familiales, le chômage et les minima sociaux : la plus grosse part des dépenses publiques."
+       },
+       {
+        "notion": "Économies",
+        "definition": "Une baisse des dépenses par rapport à ce qu'elles auraient été sans décision nouvelle. Elles peuvent continuer à augmenter en euros."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "57,1 %",
+        "libelle": "du PIB : les dépenses publiques en 2026 (56,9 % prévus en 2027)",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+       },
+       {
+        "valeur": "43 Md€",
+        "libelle": "l'effort prévu par le projet de budget 2027",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Les intérêts de la dette ont coûté 77,4 Md€ en 2026 ; la Cour des comptes en attend 100 Md€ en 2029.",
+        "source": "Cour des comptes, via la Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/finances-publiques-tous-les-signaux-sont-au-rouge-en-2026-alerte-la-cour-des-comptes"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "En 2024, la France fait partie des pays de la zone euro qui dépensent le plus (57,2 % du PIB), juste derrière la Finlande.",
+        "source": "Banque de France",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ou-la-france-depense-t-elle-davantage-que-ses-voisins-de-la-zone-euro"
+       },
+       {
+        "texte": "En 2023, la France dépensait 7,5 points de PIB de plus que la moyenne de la zone euro. Les deux tiers de cet écart viennent de la protection sociale.",
+        "source": "Banque de France",
+        "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ou-la-france-depense-t-elle-davantage-que-ses-voisins-de-la-zone-euro"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-bu-patrimoine",
+     "theme": "budget",
+     "question": 3,
+     "sujet": "Les impôts sur le patrimoine",
+     "intitule": "Faut-il taxer davantage le patrimoine (fortune, héritage) ?",
+     "reponses": [
+      {
+       "libelle": "Non, supprimer les droits de succession",
+       "explication": "Plus d'impôt sur l'héritage, ou plus du tout sur la maison familiale et les terres agricoles."
+      },
+      {
+       "libelle": "Alléger la transmission",
+       "explication": "Donner plus sans impôt à ses enfants, faciliter la transmission des entreprises, sans toucher au reste."
+      },
+      {
+       "libelle": "Taxer davantage les très grandes fortunes, de façon ciblée",
+       "explication": "Un impôt sur la fortune financière ou une contribution exceptionnelle sur les patrimoines de plus de 100 M€."
+      },
+      {
+       "libelle": "Rétablir un impôt sur la fortune et taxer plus les gros héritages",
+       "explication": "Un ISF proche de celui d'avant 2018 et des droits de succession plus lourds au-delà de quelques millions."
+      },
+      {
+       "libelle": "Taxer fortement le patrimoine",
+       "explication": "ISF, impôt minimum de 2 % sur les plus de 100 M€ (taxe Zucman) et héritage plafonné."
+      }
+     ],
+     "positions": {
+      "zemmour": 0,
+      "dupont-aignan": 0,
+      "philippe": 1,
+      "lisnard": 1,
+      "le-pen": 2,
+      "glucksmann": 2.5,
+      "roussel": 3,
+      "tondelier": 3,
+      "villepin": 3,
+      "melenchon": 4
+     },
+     "fiche": {
+      "resume": "Le patrimoine, c'est ce que l'on possède : logement, épargne, actions, entreprise. Il est taxé quand on le détient (pour l'immobilier des plus aisés) et quand on le transmet (héritage, donation). Faut-il alléger ces impôts ou les alourdir pour les plus grandes fortunes ?",
+      "notions": [
+       {
+        "notion": "ISF",
+        "definition": "L'impôt de solidarité sur la fortune, payé chaque année sur l'ensemble du patrimoine au-delà d'un seuil. Il a été supprimé en 2018."
+       },
+       {
+        "notion": "IFI",
+        "definition": "L'impôt sur la fortune immobilière, qui a remplacé l'ISF : il ne porte que sur les biens immobiliers."
+       },
+       {
+        "notion": "Droits de succession",
+        "definition": "L'impôt payé par les héritiers sur ce qu'ils reçoivent. Son taux dépend du lien de parenté et du montant."
+       },
+       {
+        "notion": "Taxe Zucman",
+        "definition": "Une proposition d'impôt minimum de 2 % par an sur les patrimoines de plus de 100 M€."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "2,8 Md€",
+        "libelle": "rapportés par l'impôt sur la fortune immobilière en 2025",
+        "source": "DGFiP, via MoneyVox",
+        "url": "https://www.moneyvox.fr/impot/actualites/110296/tva-taxe-fonciere-le-palmares-des-impots-et-taxes-qui-rapportent-le-plus-a-la-dgfip"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Pour comparer : l'impôt sur le revenu a rapporté 94,9 Md€ à l'État en 2025, et la TVA, premier impôt de l'État, 211,7 Md€.",
+        "source": "DGFiP, via MoneyVox",
+        "url": "https://www.moneyvox.fr/impot/actualites/110296/tva-taxe-fonciere-le-palmares-des-impots-et-taxes-qui-rapportent-le-plus-a-la-dgfip"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-bu-entreprises",
+     "theme": "budget",
+     "question": 4,
+     "sujet": "Les impôts des entreprises",
+     "intitule": "Faut-il baisser ou augmenter les impôts des entreprises ?",
+     "reponses": [
+      {
+       "libelle": "Les baisser fortement",
+       "explication": "Supprimer ou diviser par deux les impôts de production, rendre des dizaines de milliards aux entreprises."
+      },
+      {
+       "libelle": "Les baisser modérément",
+       "explication": "Baisser certains impôts de production et les stabiliser, parfois en taxant davantage d'autres pratiques (rachats d'actions, multinationales)."
+      },
+      {
+       "libelle": "Ne pas les baisser, mais cibler",
+       "explication": "Taxer les superprofits, conditionner les aides publiques à des critères sociaux et écologiques."
+      },
+      {
+       "libelle": "Les augmenter pour les grandes entreprises",
+       "explication": "Un impôt sur les sociétés progressif, une imposition sur l'activité réalisée en France ou la confiscation des profits."
+      }
+     ],
+     "positions": {
+      "zemmour": 0,
+      "lisnard": 0,
+      "retailleau": 0,
+      "philippe": 0,
+      "attal": 1,
+      "le-pen": 1,
+      "dupont-aignan": 1,
+      "villepin": 1,
+      "glucksmann": 2,
+      "tondelier": 2,
+      "roussel": 2,
+      "melenchon": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Les entreprises paient un impôt sur leurs bénéfices et des impôts « de production », dus même sans bénéfice. Elles reçoivent aussi des aides publiques. Faut-il baisser leurs impôts pour les rendre plus compétitives, ou les augmenter pour les plus grandes ?",
+      "notions": [
+       {
+        "notion": "Impôt sur les sociétés",
+        "definition": "L'impôt payé par une entreprise sur ses bénéfices."
+       },
+       {
+        "notion": "Impôts de production",
+        "definition": "Des impôts payés quel que soit le bénéfice, par exemple sur le chiffre d'affaires ou les locaux."
+       },
+       {
+        "notion": "Superprofits",
+        "definition": "Des bénéfices jugés exceptionnels, liés par exemple à une crise ou à une flambée des prix."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "61,8 Md€",
+        "libelle": "rapportés par l'impôt sur les sociétés à l'État en 2025",
+        "source": "DGFiP, via MoneyVox",
+        "url": "https://www.moneyvox.fr/impot/actualites/110296/tva-taxe-fonciere-le-palmares-des-impots-et-taxes-qui-rapportent-le-plus-a-la-dgfip"
+       },
+       {
+        "valeur": "166 Md€",
+        "libelle": "d'aides publiques aux entreprises en 2024 selon le gouvernement, toutes formes comprises",
+        "source": "Vie publique",
+        "url": "https://www.vie-publique.fr/eclairage/289629-aides-publiques-aux-entreprises-etat-des-lieux"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Le montant des aides dépend de ce qu'on compte : de 82 à 187 Md€ par an selon le Haut-Commissariat au plan (2026). L'écart vient surtout des baisses générales de cotisations sociales.",
+        "source": "Haut-Commissariat au plan, via la Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/aides-publiques-aux-entreprises-priorite-levaluation-selon-le-haut-commissariat-la-strategie-et-au"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-bu-fonctionnaires",
+     "theme": "budget",
+     "question": 8,
+     "sujet": "Le nombre de fonctionnaires",
+     "intitule": "Faut-il réduire le nombre de fonctionnaires ?",
+     "reponses": [
+      {
+       "libelle": "Oui, fortement",
+       "explication": "Supprimer plus de 300 000 postes en cinq ans, en ne remplaçant pas les départs à la retraite."
+      },
+      {
+       "libelle": "Oui, modérément",
+       "explication": "100 000 à 250 000 postes en moins, en épargnant l'école, la police, la justice ou l'armée."
+      },
+      {
+       "libelle": "Non, stabiliser et redéployer",
+       "explication": "Garder le même nombre, mais déplacer des postes de bureau vers le terrain."
+      },
+      {
+       "libelle": "Non, en embaucher davantage",
+       "explication": "Recruter dans les hôpitaux, les écoles, les Ehpad et les transports."
+      }
+     ],
+     "positions": {
+      "zemmour": 0,
+      "retailleau": 0,
+      "attal": 1,
+      "philippe": 1,
+      "le-pen": 1,
+      "lisnard": 1,
+      "villepin": 2,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Près de six millions de personnes travaillent pour l'État, les collectivités et les hôpitaux publics. Leurs salaires sont une grosse part des dépenses publiques. Faut-il réduire leur nombre, le garder en déplaçant des postes, ou embaucher davantage ?",
+      "notions": [
+       {
+        "notion": "Agent public",
+        "definition": "Une personne qui travaille pour une administration : fonctionnaire titulaire ou contractuel."
+       },
+       {
+        "notion": "Les trois fonctions publiques",
+        "definition": "Celle de l'État (enseignants, policiers, juges…), la territoriale (communes, départements, régions) et l'hospitalière."
+       },
+       {
+        "notion": "Non-remplacement",
+        "definition": "Ne pas remplacer une partie des agents qui partent à la retraite, pour réduire les effectifs sans licencier."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "5,9 millions",
+        "libelle": "de personnes travaillent dans la fonction publique fin 2024",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/8732435"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Fin 2024 : 2,59 millions pour l'État, 2,04 millions pour les collectivités et 1,25 million pour les hôpitaux publics.",
+        "source": "Insee",
+        "url": "https://www.insee.fr/fr/statistiques/8732435"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-so-retraites",
+     "theme": "social",
+     "question": 0,
+     "sujet": "L'âge de la retraite",
+     "intitule": "À quel âge partir à la retraite ?",
+     "reponses": [
+      {
+       "libelle": "Plus tard : 65 ans ou plus",
+       "explication": "Reculer l'âge de départ et la durée de cotisation, et ajouter une part de capitalisation."
+      },
+      {
+       "libelle": "Plus d'âge légal : partir selon ses années de cotisation",
+       "explication": "Chacun choisit, avec une pension réduite s'il part tôt et augmentée s'il part tard (système à points)."
+      },
+      {
+       "libelle": "Garder la réforme de 2023",
+       "explication": "L'âge légal monte progressivement à 64 ans."
+      },
+      {
+       "libelle": "Revenir à 62 ans",
+       "explication": "Avec des départs plus tôt pour les carrières longues ou les métiers pénibles."
+      },
+      {
+       "libelle": "Revenir à 60 ans",
+       "explication": "Retraite à 60 ans avec 40 années de cotisation."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "lisnard": 0,
+      "retailleau": 0,
+      "attal": 1,
+      "villepin": 1,
+      "le-pen": 3,
+      "tondelier": 3,
+      "glucksmann": 3,
+      "melenchon": 4
+     },
+     "fiche": {
+      "resume": "Les retraites d'aujourd'hui sont payées par les cotisations de ceux qui travaillent aujourd'hui. Comme les retraités sont de plus en plus nombreux par rapport aux actifs, les candidats proposent de partir plus tard, de changer de système, ou au contraire de partir plus tôt en finançant autrement.",
+      "notions": [
+       {
+        "notion": "Âge légal",
+        "definition": "L'âge à partir duquel on peut demander sa retraite."
+       },
+       {
+        "notion": "Durée de cotisation",
+        "definition": "Le nombre de trimestres travaillés qu'il faut pour toucher une retraite complète."
+       },
+       {
+        "notion": "Répartition",
+        "definition": "Les cotisations des actifs paient les pensions des retraités de la même année."
+       },
+       {
+        "notion": "Capitalisation",
+        "definition": "Chacun épargne pour sa propre retraite ; l'argent est placé, par exemple en Bourse."
+       },
+       {
+        "notion": "Retraite à points",
+        "definition": "Chaque année travaillée donne des points ; la pension dépend du nombre de points, et non d'un âge fixe."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "422 Md€",
+        "libelle": "dépensés pour les retraites en 2025, soit 14,1 % du PIB",
+        "source": "Conseil d'orientation des retraites",
+        "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se%20RA.pdf"
+       },
+       {
+        "valeur": "63,1 ans",
+        "libelle": "l'âge moyen de départ à la retraite en 2025",
+        "source": "Conseil d'orientation des retraites",
+        "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se%20RA.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Les retraites sont en déficit de 5,1 Md€ en 2025 (0,2 point de PIB). Ce déficit atteindrait 2,4 points de PIB en 2070.",
+        "source": "Conseil d'orientation des retraites",
+        "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se%20RA.pdf"
+       },
+       {
+        "texte": "La réforme de 2023 (64 ans) est suspendue depuis l'automne 2025 : l'âge légal reste à 62 ans et 9 mois, avec 170 trimestres de cotisation.",
+        "source": "LCP",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-qui-propose-quoi-sur-les-retraites-437864"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-so-etrangers",
+     "theme": "social",
+     "question": 9,
+     "sujet": "Les aides sociales des étrangers",
+     "intitule": "Les étrangers en situation régulière doivent-ils avoir les mêmes aides sociales que les Français ?",
+     "reponses": [
+      {
+       "libelle": "Non, priorité aux Français",
+       "explication": "Réserver en priorité aux Français certaines prestations et le logement social (« priorité nationale »)."
+      },
+      {
+       "libelle": "Seulement après plusieurs années",
+       "explication": "Exiger par exemple cinq ans de résidence régulière, voire de travail, avant les aides non contributives."
+      },
+      {
+       "libelle": "Aligner sur nos voisins européens",
+       "explication": "Rapprocher les aides versées aux étrangers de la moyenne européenne, sans durée fixée."
+      },
+      {
+       "libelle": "Oui, mêmes droits pour tous les résidents",
+       "explication": "Pas de restriction selon la nationalité ; l'aide médicale des sans-papiers serait même élargie."
+      }
+     ],
+     "positions": {
+      "le-pen": 0,
+      "zemmour": 0,
+      "dupont-aignan": 1,
+      "lisnard": 1,
+      "retailleau": 1,
+      "philippe": 2,
+      "glucksmann": 3,
+      "roussel": 3,
+      "melenchon": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Certaines aides sont versées sans avoir cotisé : RSA, allocations familiales, aides au logement. Les étrangers en situation régulière y ont droit, avec parfois une durée de séjour minimale. Faut-il la changer ?",
+      "notions": [
+       {
+        "notion": "Aide non contributive",
+        "definition": "Une aide que l'on touche sans avoir cotisé, en raison de ses ressources ou de sa situation : RSA, allocations familiales, aides au logement."
+       },
+       {
+        "notion": "Situation régulière",
+        "definition": "Un étranger qui a un titre de séjour valide."
+       },
+       {
+        "notion": "Priorité nationale",
+        "definition": "Réserver en priorité aux Français certaines aides, emplois ou logements sociaux."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "Aujourd'hui, les étrangers non européens en situation régulière touchent les prestations familiales et les aides au logement sans durée minimale de séjour. Le RSA demande cinq ans de titre de séjour, et le minimum vieillesse dix ans.",
+        "source": "LCP",
+        "url": "https://lcp.fr/actualites/budget-2027-le-gouvernement-prevoit-d-instaurer-un-delai-avant-l-acces-aux-prestations"
+       },
+       {
+        "texte": "En 2024, le Conseil constitutionnel a jugé qu'une condition de cinq ans de résidence pour certaines prestations portait une atteinte disproportionnée aux droits.",
+        "source": "Conseil constitutionnel",
+        "url": "https://www.conseil-constitutionnel.fr/decision/2024/20246RIP.htm"
+       },
+       {
+        "texte": "Le projet de budget de la Sécurité sociale 2027 prévoyait un délai d'un an pour certaines aides ; les députés l'ont supprimé en commission le 16 octobre 2026.",
+        "source": "MoneyVox",
+        "url": "https://www.moneyvox.fr/votre-argent/actualites/110868/budget-de-la-secu-en-commission-les-deputes-rejettent-la-carence-un-an-pour-les-allocations-aux-etrangers"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-so-rsa",
+     "theme": "social",
+     "question": 3,
+     "sujet": "Le RSA",
+     "intitule": "Que faire du RSA ?",
+     "reponses": [
+      {
+       "libelle": "Le limiter",
+       "explication": "Plafonner l'ensemble des aides sociales ou limiter la durée pendant laquelle on touche le RSA."
+      },
+      {
+       "libelle": "Demander plus de contreparties",
+       "explication": "Inciter davantage à l'activité et réduire le nombre d'allocataires."
+      },
+      {
+       "libelle": "Le garder tel quel",
+       "explication": "Garder le RSA actuel, avec les 15 heures d'activité demandées depuis 2025."
+      },
+      {
+       "libelle": "Le remplacer par un revenu plus élevé, sans contrepartie",
+       "explication": "Un revenu minimum au niveau du seuil de pauvreté, versé automatiquement."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "zemmour": 0,
+      "philippe": 1,
+      "attal": 1,
+      "melenchon": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Le revenu de solidarité active est versé aux personnes qui n'ont pas ou peu de ressources. Depuis 2025, il demande 15 heures d'activité par semaine. Faut-il le limiter, exiger plus, le garder, ou le remplacer par un revenu plus élevé ?",
+      "notions": [
+       {
+        "notion": "RSA",
+        "definition": "Le revenu de solidarité active, versé par les départements aux personnes de plus de 25 ans sans ressources suffisantes."
+       },
+       {
+        "notion": "Seuil de pauvreté",
+        "definition": "Le revenu en dessous duquel une personne est considérée comme pauvre : 60 % du revenu médian."
+       },
+       {
+        "notion": "Contreparties",
+        "definition": "Ce qui est demandé en échange de l'aide : formation, recherche d'emploi, activités."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "651,69 €",
+        "libelle": "par mois : le RSA pour une personne seule depuis le 1er avril 2026",
+        "source": "La finance pour tous",
+        "url": "https://www.lafinancepourtous.com/2026/03/31/rsa-prime-dactivite-allocations-familiales-cheque-energie-frais-de-sante-ce-qui-change-au-1er-avril-2026/"
+       },
+       {
+        "valeur": "1 337 €",
+        "libelle": "par mois : le seuil de pauvreté pour une personne seule",
+        "source": "Insee, via L'Essentiel de l'Éco",
+        "url": "https://lessentieldeleco.fr/9453-debat-tf1-lci-ce-que-proposent-les-cinq-candidats-pour-le-pouvoir-dachat/"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "9,8 millions de personnes vivent sous le seuil de pauvreté, soit 15,4 % de la population de France métropolitaine en 2024.",
+        "source": "Insee, via L'Essentiel de l'Éco",
+        "url": "https://lessentieldeleco.fr/9453-debat-tf1-lci-ce-que-proposent-les-cinq-candidats-pour-le-pouvoir-dachat/"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-so-logement",
+     "theme": "social",
+     "question": 5,
+     "sujet": "Le logement",
+     "intitule": "Pour se loger moins cher, que faut-il d'abord ?",
+     "reponses": [
+      {
+       "libelle": "Libérer la construction",
+       "explication": "Supprimer l'encadrement des loyers, l'obligation de logements sociaux par commune ou des normes de location."
+      },
+      {
+       "libelle": "Construire massivement avec l'État",
+       "explication": "Des centaines de milliers de logements par an, dont du logement social, avec une banque publique du logement."
+      },
+      {
+       "libelle": "Encadrer fortement les loyers",
+       "explication": "Loyers plafonnés et baissés, logements vides réquisitionnés, location touristique limitée."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "lisnard": 0,
+      "philippe": 0,
+      "dupont-aignan": 0,
+      "villepin": 1,
+      "melenchon": 1.5,
+      "tondelier": 2
+     },
+     "fiche": {
+      "resume": "Les loyers et les prix ont beaucoup augmenté, et l'attente pour un logement social s'allonge. Les candidats proposent de libérer la construction, de faire construire massivement par l'État, ou d'encadrer fortement les loyers.",
+      "notions": [
+       {
+        "notion": "Logement social (HLM)",
+        "definition": "Un logement à loyer modéré, réservé aux ménages sous un plafond de revenus."
+       },
+       {
+        "notion": "Encadrement des loyers",
+        "definition": "Un plafond fixé par l'État au loyer d'un logement, selon le quartier et la taille, appliqué dans certaines villes."
+       },
+       {
+        "notion": "Obligation de logements sociaux",
+        "definition": "La loi impose à beaucoup de communes d'avoir 20 ou 25 % de logements sociaux, sous peine d'amende."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "2,9 millions",
+        "libelle": "de ménages attendent un logement social en 2026, contre 2,1 millions en 2017",
+        "source": "Fondation pour le logement des défavorisés",
+        "url": "https://www.fondationpourlelogement.fr/wp-content/uploads/2026/01/reml-2026-dossier-synthese.pdf"
+       },
+       {
+        "valeur": "350 000",
+        "libelle": "personnes sans domicile, contre 143 000 en 2012",
+        "source": "Fondation pour le logement des défavorisés",
+        "url": "https://www.fondationpourlelogement.fr/wp-content/uploads/2026/01/reml-2026-dossier-synthese.pdf"
+       }
+      ],
+      "faits": [],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-sa-hopital",
+     "theme": "sante",
+     "question": 0,
+     "sujet": "L'hôpital",
+     "intitule": "Que faut-il d'abord pour l'hôpital ?",
+     "reponses": [
+      {
+       "libelle": "Moins de bureaucratie",
+       "explication": "Ce n'est pas d'abord une question d'argent : supprimer les agences régionales de santé, confier l'hôpital aux soignants ou aux maires."
+      },
+      {
+       "libelle": "Réorganiser et donner de la visibilité",
+       "explication": "Plus d'autonomie, un budget sur plusieurs années, une partie du financement liée à la qualité des soins."
+      },
+      {
+       "libelle": "Plus de moyens",
+       "explication": "Des dizaines de milliers de postes en plus, arrêter les fermetures de lits et sortir de la tarification à l'activité."
+      }
+     ],
+     "positions": {
+      "lisnard": 0,
+      "zemmour": 0,
+      "retailleau": 0,
+      "dupont-aignan": 0,
+      "philippe": 1,
+      "villepin": 1,
+      "tondelier": 2,
+      "melenchon": 2,
+      "arthaud": 2
+     },
+     "fiche": {
+      "resume": "Urgences saturées, lits fermés, soignants épuisés : tous les candidats veulent agir sur l'hôpital. Ils divergent sur la cause principale : trop de bureaucratie, une mauvaise organisation, ou un manque de moyens.",
+      "notions": [
+       {
+        "notion": "Ondam",
+        "definition": "L'objectif national de dépenses d'assurance maladie, voté chaque année par le Parlement : le plafond des dépenses de santé remboursées."
+       },
+       {
+        "notion": "Tarification à l'activité (T2A)",
+        "definition": "Le mode de financement des hôpitaux : ils sont payés selon le nombre et le type de soins réalisés."
+       },
+       {
+        "notion": "ARS",
+        "definition": "Les agences régionales de santé, qui organisent l'offre de soins et contrôlent les hôpitaux dans chaque région."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "278,7 Md€",
+        "libelle": "de dépenses d'assurance maladie prévues pour 2027 : +2,0 %, la plus faible hausse depuis 2017",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Cet objectif suppose 5,1 Md€ d'économies nouvelles.",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+       },
+       {
+        "texte": "Le budget 2027 de la Sécurité sociale n'est pas encore voté : l'Assemblée nationale l'a rejeté le 23 octobre 2026.",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/lessentiel/plfss2027.pdf"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-sa-deserts",
+     "theme": "sante",
+     "question": 1,
+     "sujet": "Les déserts médicaux",
+     "intitule": "Contre les déserts médicaux, faut-il obliger les médecins ?",
+     "reponses": [
+      {
+       "libelle": "Non, inciter seulement",
+       "explication": "Liberté d'installation, avec des aides, des actes mieux payés dans les déserts ou le retour de médecins retraités."
+      },
+      {
+       "libelle": "Une obligation légère",
+       "explication": "Chaque médecin consacre quelques jours par an aux zones qui manquent de soignants ; régulation seulement en dernier recours."
+      },
+      {
+       "libelle": "Oui, réguler l'installation",
+       "explication": "Limiter les installations là où il y a déjà beaucoup de médecins, et développer des centres de santé avec des médecins salariés."
+      }
+     ],
+     "positions": {
+      "attal": 0,
+      "lisnard": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "philippe": 1,
+      "tondelier": 2,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Dans une grande partie du pays, il est difficile de trouver un médecin. Aujourd'hui, un médecin libéral s'installe où il veut. Faut-il seulement l'inciter à aller là où il manque des soignants, ou encadrer son installation ?",
+      "notions": [
+       {
+        "notion": "Désert médical",
+        "definition": "Un territoire où l'on manque de médecins par rapport aux besoins de la population."
+       },
+       {
+        "notion": "Liberté d'installation",
+        "definition": "Le droit pour un médecin libéral de s'installer où il le souhaite."
+       },
+       {
+        "notion": "Médecin traitant",
+        "definition": "Le médecin que l'on déclare à l'assurance maladie pour son suivi ; sans lui, on est moins bien remboursé."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "6,4 millions",
+        "libelle": "d'assurés n'avaient pas de médecin traitant en 2025",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/rap/l25-668/l25-668_mono.html"
+       },
+       {
+        "valeur": "75,7 %",
+        "libelle": "des Français vivent dans un territoire où l'accès aux soins est jugé insuffisant",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/rap/l25-668/l25-668_mono.html"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Une proposition de loi transpartisane, adoptée par l'Assemblée nationale, soumet l'installation de tout médecin à une autorisation de l'agence régionale de santé. Elle n'est pas définitivement adoptée.",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/rap/l25-668/l25-668_mono.html"
+       },
+       {
+        "texte": "Le Sénat l'a réécrite : l'installation en zone bien dotée serait conditionnée à un exercice partiel en zone sous-dotée.",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/rap/l25-668/l25-668_mono.html"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-sa-soignants",
+     "theme": "sante",
+     "question": 2,
+     "sujet": "Former des médecins et des soignants",
+     "intitule": "Combien de médecins et de soignants former ?",
+     "reponses": [
+      {
+       "libelle": "Libérer d'abord du temps médical",
+       "explication": "Moins de tâches administratives, l'aide de l'intelligence artificielle, plutôt que former beaucoup plus."
+      },
+      {
+       "libelle": "Former un peu plus",
+       "explication": "Environ 14 000 médecins formés par an, et des assistants médicaux et infirmiers en plus."
+      },
+      {
+       "libelle": "Former beaucoup plus",
+       "explication": "20 000 médecins par an ou deux fois plus d'étudiants, en ouvrant l'accès aux études de médecine."
+      },
+      {
+       "libelle": "Embaucher massivement",
+       "explication": "100 000 soignants et médecins de plus à l'hôpital, avec un nombre minimum de soignants par patient."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "philippe": 1,
+      "attal": 2,
+      "lisnard": 2,
+      "zemmour": 2,
+      "tondelier": 2,
+      "melenchon": 3,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Former un médecin prend dix ans environ. Le nombre de places en deuxième année de médecine a augmenté depuis 2019. Faut-il aller beaucoup plus loin, ou d'abord libérer du temps médical ?",
+      "notions": [
+       {
+        "notion": "Numerus apertus",
+        "definition": "Depuis 2021, chaque université fixe le nombre d'étudiants admis en deuxième année de médecine, selon ses capacités et les besoins du territoire. Il a remplacé le numerus clausus, fixé par l'État."
+       },
+       {
+        "notion": "Assistant médical",
+        "definition": "Un professionnel qui prend en charge des tâches administratives ou simples (prise de tension, dossier) pour libérer du temps au médecin."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "12 000",
+        "libelle": "étudiants en deuxième année de médecine pour 2026, contre 8 000 en 2017",
+        "source": "Conférence des doyens, via L'Étudiant",
+        "url": "https://www.letudiant.fr/etudes/medecine-sante/suppression-du-numerus-apertus-en-medecine-le-projet-de-loi-sera-examine-le-17-juin-au-senat.html"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "L'objectif fixé en avril 2024 est de 16 000 places à la rentrée 2027.",
+        "source": "L'Étudiant",
+        "url": "https://www.letudiant.fr/etudes/medecine-sante/numerus-apertus-le-nombre-de-places-en-medecine-passera-de-11-500-a-16-000-dici-2027.html"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-ed-college",
+     "theme": "education",
+     "question": 1,
+     "sujet": "Le collège",
+     "intitule": "Faut-il changer le collège ?",
+     "reponses": [
+      {
+       "libelle": "Sélectionner plus tôt",
+       "explication": "Examen d'entrée en sixième, groupes de niveau, fin du collège unique et orientation possible dès la quatrième."
+      },
+      {
+       "libelle": "Des groupes de niveau dans un collège commun",
+       "explication": "Groupes de niveau en français et en maths, brevet obligatoire pour aller au lycée."
+      },
+      {
+       "libelle": "Garder le collège actuel et renforcer le soutien",
+       "explication": "Même organisation, avec du soutien scolaire gratuit pour tous."
+      },
+      {
+       "libelle": "Revenir sur les réformes récentes",
+       "explication": "Supprimer les groupes de niveau, rétablir un bac national, école obligatoire jusqu'à 18 ans."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "zemmour": 0,
+      "attal": 1,
+      "philippe": 2,
+      "melenchon": 3,
+      "roussel": 3
+     },
+     "fiche": {
+      "resume": "Depuis 1975, tous les élèves suivent le même collège. Les résultats des élèves français en français et en mathématiques sont jugés faibles. Faut-il trier plus tôt les élèves, faire des groupes de niveau, renforcer le soutien, ou revenir sur les réformes récentes ?",
+      "notions": [
+       {
+        "notion": "Collège unique",
+        "definition": "Tous les élèves suivent le même enseignement de la sixième à la troisième."
+       },
+       {
+        "notion": "Groupes de niveau",
+        "definition": "Les élèves sont répartis selon leur niveau dans certaines matières, en français et en mathématiques."
+       },
+       {
+        "notion": "Brevet",
+        "definition": "Le diplôme de fin de troisième."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "42,6 %",
+        "libelle": "des élèves avaient une maîtrise satisfaisante en compréhension de l'écrit à l'entrée en sixième (septembre 2025)",
+        "source": "DEPP",
+        "url": "https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-21evals-2dpdf-517319.pdf"
+       },
+       {
+        "valeur": "44,6 %",
+        "libelle": "en résolution de problèmes",
+        "source": "DEPP",
+        "url": "https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-21evals-2dpdf-517319.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "3 359 900 collégiens et 2 261 100 lycéens en 2025-2026.",
+        "source": "DEPP",
+        "url": "https://www.education.gouv.fr/sites/default/files/document/enc-2026pdf-519886.pdf"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "En mathématiques, les élèves de 4e ont obtenu 479 points à l'enquête TIMSS 2023, sous la moyenne des 22 pays de l'Union européenne et de l'OCDE participants (507 points).",
+        "source": "L'Étudiant, d'après la DEPP",
+        "url": "https://www.letudiant.fr/college/etude-timss-en-maths-et-en-sciences-les-collegiens-francais-toujours-a-la-traine.html"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-ed-universite",
+     "theme": "education",
+     "question": 7,
+     "sujet": "L'entrée à l'université",
+     "intitule": "Faut-il sélectionner à l'entrée de l'université ?",
+     "reponses": [
+      {
+       "libelle": "Oui, chaque université choisit ses étudiants",
+       "explication": "Sélection assumée, et fermeture des formations où peu d'étudiants réussissent ou trouvent un emploi."
+      },
+      {
+       "libelle": "Réformer Parcoursup et moins d'études longues",
+       "explication": "Garder une orientation encadrée, avec plus de suivi ; frais d'inscription parfois plus élevés et remboursés plus tard."
+      },
+      {
+       "libelle": "Remplacer Parcoursup par un système plus égalitaire",
+       "explication": "Changer de plateforme pour moins de stress et plus d'égalité, sans sélection supplémentaire."
+      },
+      {
+       "libelle": "Non, accès libre et gratuit",
+       "explication": "Chaque bachelier va dans la formation de son choix ; université gratuite."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "retailleau": 0,
+      "attal": 1,
+      "villepin": 1,
+      "glucksmann": 2,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "Après le bac, les vœux passent par Parcoursup. Les formations sélectives choisissent leurs élèves ; les licences doivent accepter les bacheliers dans la limite des places. Faut-il plus de sélection, réformer Parcoursup, ou un accès libre et gratuit ?",
+      "notions": [
+       {
+        "notion": "Parcoursup",
+        "definition": "La plateforme nationale où les lycéens font leurs vœux d'études supérieures et reçoivent des propositions."
+       },
+       {
+        "notion": "Sélection",
+        "definition": "Une formation choisit ses étudiants selon leurs dossiers, au lieu de prendre tous les candidats."
+       },
+       {
+        "notion": "Droits d'inscription",
+        "definition": "La somme payée chaque année pour s'inscrire à l'université publique."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "178 €",
+        "libelle": "par an : les droits d'inscription en licence en 2026-2027 (255 € en master, 398 € en doctorat)",
+        "source": "etudiant.gouv.fr",
+        "url": "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Les étudiants extra-européens paient des droits plus élevés ; à partir de 2026-2027, les exonérations sont plafonnées à 30 % d'entre eux.",
+        "source": "etudiant.gouv.fr",
+        "url": "https://www.etudiant.gouv.fr/fr/droits-d-inscription-1489"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-ed-autorite",
+     "theme": "education",
+     "question": 3,
+     "sujet": "L'autorité à l'école",
+     "intitule": "Faut-il plus d'autorité à l'école ?",
+     "reponses": [
+      {
+       "libelle": "Oui, beaucoup plus de fermeté",
+       "explication": "Barème national des sanctions, internats disciplinaires, amendes pour les parents, uniforme encouragé."
+      },
+      {
+       "libelle": "Oui, en restaurant l'autorité du professeur",
+       "explication": "Défendre le professeur et la transmission des savoirs, sans nouvelles sanctions précises."
+      },
+      {
+       "libelle": "Non, plutôt plus d'adultes à l'école",
+       "explication": "Pas d'uniforme ; plus de surveillants et de conseillers d'éducation, notamment contre le harcèlement."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "philippe": 0,
+      "attal": 0,
+      "lisnard": 1,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Violences, harcèlement, contestation des enseignants : les candidats veulent restaurer l'autorité à l'école. Les uns misent sur des sanctions plus fermes et la responsabilité des parents, les autres sur plus d'adultes dans les établissements.",
+      "notions": [
+       {
+        "notion": "Conseil de discipline",
+        "definition": "L'instance qui peut prononcer les sanctions les plus lourdes contre un élève, jusqu'à l'exclusion définitive."
+       },
+       {
+        "notion": "Internat",
+        "definition": "Un établissement où les élèves sont hébergés la semaine."
+       },
+       {
+        "notion": "Conseiller principal d'éducation (CPE)",
+        "definition": "Le responsable de la vie scolaire dans un collège ou un lycée : absences, discipline, suivi des élèves."
+       }
+      ],
+      "chiffres": [],
+      "faits": [],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-ed-prive",
+     "theme": "education",
+     "question": 5,
+     "sujet": "L'école privée",
+     "intitule": "Quelle place pour l'école privée ?",
+     "reponses": [
+      {
+       "libelle": "Liberté de choix",
+       "explication": "Supprimer la carte scolaire : l'argent public suit l'élève dans l'école de son choix, publique ou privée."
+      },
+      {
+       "libelle": "Garder l'équilibre actuel",
+       "explication": "Pas de « guerre scolaire » : le privé sous contrat reste financé comme aujourd'hui."
+      },
+      {
+       "libelle": "Conditionner l'argent public à la mixité sociale",
+       "explication": "Les écoles privées qui accueillent peu d'élèves défavorisés reçoivent moins."
+      },
+      {
+       "libelle": "Réduire l'argent public du privé",
+       "explication": "Malus pour les écoles privées qui ne jouent pas la mixité et fin de certaines aides des communes."
+      }
+     ],
+     "positions": {
+      "lisnard": 0,
+      "retailleau": 0,
+      "philippe": 1,
+      "glucksmann": 2,
+      "villepin": 2,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "La plupart des écoles privées sont « sous contrat » : elles suivent les programmes nationaux et l'État paie leurs enseignants. Elles accueillent en moyenne des élèves plus favorisés que le public. Faut-il garder l'équilibre, conditionner l'argent public à la mixité, ou laisser l'argent suivre l'élève ?",
+      "notions": [
+       {
+        "notion": "Privé sous contrat",
+        "definition": "Une école privée, le plus souvent catholique, qui suit les programmes nationaux ; l'État paie ses enseignants."
+       },
+       {
+        "notion": "Carte scolaire",
+        "definition": "La règle qui affecte chaque élève à l'école publique de son secteur."
+       },
+       {
+        "notion": "Mixité sociale",
+        "definition": "Le mélange, dans un même établissement, d'élèves de milieux sociaux différents."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "13,6 %",
+        "libelle": "des écoliers dans le privé sous contrat en 2025-2026",
+        "source": "DEPP (calcul)",
+        "url": "https://www.education.gouv.fr/sites/default/files/document/enc-2026pdf-519886.pdf"
+       },
+       {
+        "valeur": "21,2 %",
+        "libelle": "des collégiens et lycéens dans le privé sous contrat",
+        "source": "DEPP (calcul)",
+        "url": "https://www.education.gouv.fr/sites/default/files/document/enc-2026pdf-519886.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "En 2022, l'État a versé 8 Md€ à l'enseignement privé sous contrat, surtout pour payer ses enseignants. En 2023, la Cour des comptes recommandait de moduler ces moyens selon la composition sociale des établissements.",
+        "source": "Cour des comptes, via la Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/enseignement-prive-la-cour-des-comptes-veut-moduler-les-moyens-selon-la-composition-sociale-des"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-ed-service",
+     "theme": "education",
+     "question": 9,
+     "sujet": "Le service national",
+     "intitule": "Faut-il un service national obligatoire pour les jeunes ?",
+     "reponses": [
+      {
+       "libelle": "Non, volontaire",
+       "explication": "Un droit à faire un service, sans obligation."
+      },
+      {
+       "libelle": "Oui, un service court",
+       "explication": "Un à trois mois d'engagement civique obligatoire, avec une option militaire."
+      },
+      {
+       "libelle": "Oui, un service long",
+       "explication": "Neuf à dix mois obligatoires pour tous, civils ou militaires, éventuellement payés."
+      }
+     ],
+     "positions": {
+      "villepin": 0,
+      "attal": 1,
+      "dupont-aignan": 1,
+      "philippe": 2,
+      "glucksmann": 2,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Le service militaire obligatoire a été suspendu en 1997. Faut-il demander aux jeunes un engagement obligatoire, court ou long, civil ou militaire, ou le laisser volontaire ?",
+      "notions": [
+       {
+        "notion": "Service civique",
+        "definition": "Un engagement volontaire et indemnisé de 6 à 12 mois dans une association ou un service public."
+       },
+       {
+        "notion": "Service national universel (SNU)",
+        "definition": "Un séjour de cohésion pour les jeunes, créé en 2019."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "3 000",
+        "libelle": "jeunes dans la première promotion du nouveau service militaire volontaire (31 août 2026)",
+        "source": "Euronews",
+        "url": "https://fr.euronews.com/my-europe/2026/08/31/apres-lechec-du-snu-le-service-national-militaire-demarre"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Le SNU a été supprimé en 2026. Il est remplacé par un service national militaire volontaire de dix mois, payé 800 € brut par mois. Le gouvernement vise 10 000 jeunes par an, pour un coût estimé à 1 Md€ d'ici 2030.",
+        "source": "Euronews",
+        "url": "https://fr.euronews.com/my-europe/2026/08/31/apres-lechec-du-snu-le-service-national-militaire-demarre"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-eco-climat",
+     "theme": "ecologie",
+     "question": 0,
+     "sujet": "Réduire les émissions",
+     "intitule": "Comment réduire les émissions de gaz à effet de serre ?",
+     "reponses": [
+      {
+       "libelle": "Priorité à l'adaptation",
+       "explication": "Se préparer aux effets du réchauffement plutôt que fixer des objectifs ; moins de normes."
+      },
+      {
+       "libelle": "Par l'innovation, sans contraintes nouvelles",
+       "explication": "Nucléaire, électrification et progrès technique plutôt qu'interdictions."
+      },
+      {
+       "libelle": "Accélérer avec des objectifs chiffrés",
+       "explication": "Tripler le rythme de baisse des émissions, rénovation des logements et électrification massives."
+      },
+      {
+       "libelle": "Planifier et contraindre",
+       "explication": "Sortir des énergies fossiles par des obligations, une planification et une « règle verte » dans la Constitution."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "philippe": 1,
+      "lisnard": 1,
+      "le-pen": 1,
+      "villepin": 1,
+      "attal": 2,
+      "glucksmann": 2,
+      "tondelier": 3,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "Les émissions de gaz à effet de serre baissent, mais moins vite que prévu par les objectifs officiels. Faut-il d'abord s'adapter, compter sur l'innovation, accélérer avec des objectifs chiffrés, ou planifier et contraindre ?",
+      "notions": [
+       {
+        "notion": "Gaz à effet de serre",
+        "definition": "Des gaz (CO2, méthane…) qui retiennent la chaleur dans l'atmosphère et réchauffent le climat."
+       },
+       {
+        "notion": "Neutralité carbone",
+        "definition": "Ne pas émettre plus de gaz à effet de serre que ce que les forêts, les sols et les techniques peuvent absorber."
+       },
+       {
+        "notion": "SNBC",
+        "definition": "La stratégie nationale bas-carbone : la feuille de route officielle de baisse des émissions."
+       },
+       {
+        "notion": "Adaptation",
+        "definition": "Se préparer aux effets du réchauffement : canicules, sécheresses, inondations."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "359,4 Mt",
+        "libelle": "de gaz à effet de serre en 2025, −2,1 % sur un an",
+        "source": "Citepa, via Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/gaz-a-effet-de-serre-des-emissions-en-forte-baisse-mais-loin-detre-dans-les-clous"
+       },
+       {
+        "valeur": "≈ 274 Mt",
+        "libelle": "l'objectif officiel pour 2030 : diviser par deux les émissions de 1990",
+        "source": "ministère de la Transition écologique",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/SNBC3-ResumeSNBC-Juillet2026.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Pour atteindre l'objectif de 2030, il faudrait baisser les émissions d'environ 5 % par an. La neutralité carbone est visée en 2050.",
+        "source": "ministère de la Transition écologique",
+        "url": "https://www.ecologie.gouv.fr/sites/default/files/documents/SNBC3-ResumeSNBC-Juillet2026.pdf"
+       },
+       {
+        "texte": "Le Citepa prévoit −2,8 % pour 2026, contre −3,1 % prévu par la stratégie officielle.",
+        "source": "Citepa",
+        "url": "https://www.citepa.org/emissions-de-gaz-a-effet-de-serre-en-2026-une-baisse-de-28-attendue-selon-le-barometre-du-citepa/"
+       },
+       {
+        "texte": "La Cour des comptes estime à 82 Md€ par an en 2030 les investissements bas-carbone supplémentaires nécessaires (publics et privés).",
+        "source": "Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/afp/transition-ecologique-la-cour-des-comptes-appelle-a-mieux-depenser-261007"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "Objectif européen : −90 % d'émissions en 2040 par rapport à 1990 (vote du Parlement européen, février 2026).",
+        "source": "Enerdata",
+        "url": "https://www.enerdata.net/publications/daily-energy-news/eu-parliament-approves-90-emissions-cut-2040-flexibilities.html"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-eco-nucleaire",
+     "theme": "ecologie",
+     "question": 1,
+     "sujet": "Le nucléaire",
+     "intitule": "Que faire du nucléaire ?",
+     "reponses": [
+      {
+       "libelle": "Le relancer fortement",
+       "explication": "Construire 14 nouveaux réacteurs ou plus, en plus de prolonger les centrales existantes."
+      },
+      {
+       "libelle": "Poursuivre la relance prévue",
+       "explication": "Construire les 6 nouveaux réacteurs EPR2 déjà lancés, prolonger les centrales et préparer la génération suivante."
+      },
+      {
+       "libelle": "Le maintenir à côté des renouvelables",
+       "explication": "Garder le parc actuel, sans en faire la priorité."
+      },
+      {
+       "libelle": "En sortir progressivement",
+       "explication": "Fermer les centrales en 20 à 40 ans et arrêter les nouveaux projets."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "le-pen": 0,
+      "retailleau": 1,
+      "villepin": 1,
+      "lisnard": 1,
+      "roussel": 1,
+      "glucksmann": 1,
+      "attal": 2,
+      "melenchon": 3,
+      "tondelier": 3
+     },
+     "fiche": {
+      "resume": "Le nucléaire produit l'essentiel de l'électricité française. Six nouveaux réacteurs sont lancés, et la question est de savoir s'il faut en construire beaucoup plus, s'en tenir là, ou en sortir progressivement.",
+      "notions": [
+       {
+        "notion": "EPR2",
+        "definition": "Le nouveau modèle de réacteur nucléaire que la France prévoit de construire."
+       },
+       {
+        "notion": "Prolongation",
+        "definition": "Faire fonctionner les centrales existantes au-delà de 40, 50 ou 60 ans, après contrôle de sûreté tous les dix ans."
+       },
+       {
+        "notion": "4e génération",
+        "definition": "Des réacteurs futurs, encore à l'étude, capables de réutiliser une partie des déchets."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "68,1 %",
+        "libelle": "de l'électricité produite en 2025 (373 TWh sur environ 548 TWh)",
+        "source": "RTE, via Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/la-production-electrique-bas-carbone-de-la-france-atteint-un-maximum-historique-en-2025"
+       },
+       {
+        "valeur": "72,8 Md€",
+        "libelle": "le coût prévu des 6 réacteurs EPR2 (valeur 2020)",
+        "source": "SFEN",
+        "url": "https://www.sfen.org/rgn/programme-epr2-un-plafond-a-728-milliards-deuros-pour-les-six-premiers-reacteurs/"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Le premier EPR2 doit entrer en service à Penly en 2038, puis un tous les 12 à 18 mois.",
+        "source": "SFEN",
+        "url": "https://www.sfen.org/rgn/programme-epr2-un-plafond-a-728-milliards-deuros-pour-les-six-premiers-reacteurs/"
+       },
+       {
+        "texte": "La programmation de février 2026 confirme 6 EPR2 et envisage 8 réacteurs de plus, sans décision à ce stade.",
+        "source": "Le Quotidien de l'énergie",
+        "url": "https://www.quotidiendelenergie.fr/entreprises-innovation/epr2-cout-72-milliards-decision-finale-fin-2026/"
+       },
+       {
+        "texte": "L'État prêterait 60 % du coût, avec un prix garanti sur 40 ans. La Commission européenne doit autoriser cette aide : son enquête est en cours.",
+        "source": "JeChange",
+        "url": "https://www.jechange.fr/energie/electricite/news/epr2-bruxelles-exige-concurrents-edf-acheter-electricite-6-reacteurs"
+       },
+       {
+        "texte": "Le 22 octobre 2026, l'autorité de sûreté n'a « pas identifié » d'obstacle a priori à l'exploitation des réacteurs au-delà de 60 ans. Ce n'est pas une autorisation.",
+        "source": "Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/afp/nucleaire-pas-dobstacle-au-prolongement-des-reacteurs-dedf-au-dela-de-60-ans-regulateur-261022"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-eco-renouvelables",
+     "theme": "ecologie",
+     "question": 2,
+     "sujet": "L'éolien et le solaire",
+     "intitule": "Faut-il développer l'éolien et le solaire ?",
+     "reponses": [
+      {
+       "libelle": "Non, arrêter",
+       "explication": "Arrêter de construire de nouveaux parcs ou de les subventionner."
+      },
+      {
+       "libelle": "Seulement là où c'est efficace",
+       "explication": "Pas d'opposition de principe, mais pas de grands parcs jugés trop coûteux."
+      },
+      {
+       "libelle": "Oui, fortement, à côté du nucléaire",
+       "explication": "Doubler par exemple la production renouvelable d'ici 2035."
+      },
+      {
+       "libelle": "Oui, au maximum",
+       "explication": "Aller le plus vite possible, jusqu'à 100 % d'électricité renouvelable à terme."
+      }
+     ],
+     "positions": {
+      "le-pen": 0,
+      "retailleau": 0,
+      "lisnard": 1,
+      "philippe": 1,
+      "attal": 2,
+      "glucksmann": 2,
+      "tondelier": 3,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "Les éoliennes et les panneaux solaires produisent une part croissante de l'électricité, mais leur développement divise : coût, paysages, production variable selon le vent et le soleil.",
+      "notions": [
+       {
+        "notion": "Énergies renouvelables",
+        "definition": "Des énergies qui ne s'épuisent pas : soleil, vent, eau, biomasse."
+       },
+       {
+        "notion": "Facteur de charge",
+        "definition": "La part du temps où une installation produit à pleine puissance, en moyenne sur l'année."
+       },
+       {
+        "notion": "Programmation pluriannuelle de l'énergie",
+        "definition": "Le plan officiel qui fixe, pour dix ans, combien de chaque énergie développer."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "9,1 %",
+        "libelle": "de l'électricité vient de l'éolien en 2025 (49,6 TWh), et 6 % du solaire (32,9 TWh)",
+        "source": "RTE, via Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/la-production-electrique-bas-carbone-de-la-france-atteint-un-maximum-historique-en-2025"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Objectifs officiels (décret du 13 février 2026) : solaire 48 GW en 2030 et 55 à 80 GW en 2035 ; éolien terrestre 31 GW en 2030 et 35 à 40 GW en 2035. Ils sont en baisse par rapport au projet.",
+        "source": "Techniques de l'ingénieur",
+        "url": "https://www.techniques-ingenieur.fr/actualite/articles/energies-la-programmation-arrive-enfin-par-decret-155776/"
+       },
+       {
+        "texte": "En 2025, l'éolien terrestre a eu sa plus faible production par éolienne depuis dix ans (facteur de charge de 21,4 %).",
+        "source": "Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/la-production-electrique-bas-carbone-de-la-france-atteint-un-maximum-historique-en-2025"
+       },
+       {
+        "texte": "Selon RTE, « atteindre la neutralité carbone en 2050 est impossible sans un développement significatif des énergies renouvelables ».",
+        "source": "RTE, via Vie publique",
+        "url": "https://vie-publique.fr/files/rapports/fichiers_joints/282232-resume-executif.pdf"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-eco-voiture",
+     "theme": "ecologie",
+     "question": 3,
+     "sujet": "La voiture thermique",
+     "intitule": "Faut-il pousser à sortir de la voiture à essence ou diesel ?",
+     "reponses": [
+      {
+       "libelle": "Non, retirer les contraintes",
+       "explication": "Supprimer les zones à faibles émissions (ZFE), revenir sur la fin des voitures thermiques neuves en 2035."
+      },
+      {
+       "libelle": "Pas de contrainte nouvelle, des aides ciblées",
+       "explication": "Aider ceux qui dépendent de leur voiture, sans baisse générale des taxes."
+      },
+      {
+       "libelle": "Oui, en aidant massivement à passer à l'électrique",
+       "explication": "Leasing social d'un million de voitures électriques et maintien de la fin du thermique neuf en 2035."
+      }
+     ],
+     "positions": {
+      "le-pen": 0,
+      "retailleau": 0,
+      "attal": 1,
+      "philippe": 1,
+      "glucksmann": 2,
+      "tondelier": 2,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Les transports sont la première source d'émissions. L'Europe prévoit la fin de la vente des voitures neuves à essence ou diesel en 2035, et certaines villes limitent déjà les vieux véhicules. Faut-il retirer ces contraintes, aider sans contraindre, ou accélérer le passage à l'électrique ?",
+      "notions": [
+       {
+        "notion": "Zone à faibles émissions (ZFE)",
+        "definition": "Une zone de grande ville où les véhicules les plus polluants (selon leur vignette Crit'Air) sont interdits."
+       },
+       {
+        "notion": "Fin du thermique en 2035",
+        "definition": "La règle européenne qui impose aux voitures neuves vendues à partir de 2035 de ne plus émettre de CO2."
+       },
+       {
+        "notion": "Leasing social",
+        "definition": "La location longue durée d'une voiture électrique à prix réduit pour les ménages modestes, financée par l'État."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "41 %",
+        "libelle": "des voitures neuves vendues en octobre 2026 sont électriques (32 % depuis janvier)",
+        "source": "Yopcar",
+        "url": "https://yopcar.fr/auto-9360-marche-automobile-doctobre-2026-lelectrique-depasse-41-des-voitures-neuves-dacia-decroche"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "La suppression des ZFE, votée en avril 2026, a été censurée le 21 mai 2026 par le Conseil constitutionnel, pour une raison de procédure.",
+        "source": "LCP",
+        "url": "https://lcp.fr/actualites/zfe-le-conseil-constitutionnel-censure-la-suppression-des-zones-a-faibles-emissions"
+       },
+       {
+        "texte": "Leasing social 2026 : 50 000 voitures électriques à moins de 200 € par mois.",
+        "source": "Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/afp/leasing-social-de-vehicules-electriques-pres-de-20000-commandes-en-deux-semaines-lescure-260730"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "La règle européenne de 2023 (100 % de baisse du CO2 des voitures neuves en 2035) s'applique toujours. La commission Environnement du Parlement européen a voté le 4 novembre 2026 un assouplissement à 95 % ; le vote final est prévu en décembre 2026.",
+        "source": "Electrive",
+        "url": "https://www.electrive.com/2026/11/05/eu-parliament-environment-committee-votes-to-relax-co2-rules/"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-eco-eau",
+     "theme": "ecologie",
+     "question": 7,
+     "sujet": "L'eau et la nature",
+     "intitule": "Faut-il assouplir les règles pour irriguer et construire ?",
+     "reponses": [
+      {
+       "libelle": "Oui",
+       "explication": "Stocker plus d'eau pour l'agriculture (retenues, bassines), alléger la règle « zéro artificialisation » et le principe de précaution."
+      },
+      {
+       "libelle": "Au cas par cas",
+       "explication": "Rendre la règle « zéro artificialisation » plus souple, sans changement général."
+      },
+      {
+       "libelle": "Non, protéger davantage",
+       "explication": "Moratoire sur les méga-bassines, gestion publique de l'eau, interdiction des polluants éternels (PFAS)."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "le-pen": 0,
+      "lisnard": 0,
+      "philippe": 0,
+      "attal": 1,
+      "melenchon": 2,
+      "tondelier": 2
+     },
+     "fiche": {
+      "resume": "Sécheresses, pollutions, terres agricoles et naturelles bétonnées : faut-il assouplir les règles pour stocker de l'eau et construire, ou au contraire protéger davantage ?",
+      "notions": [
+       {
+        "notion": "Méga-bassine",
+        "definition": "Une grande réserve d'eau remplie l'hiver en pompant dans les nappes, pour irriguer l'été."
+       },
+       {
+        "notion": "Zéro artificialisation nette (ZAN)",
+        "definition": "L'objectif de ne plus bétonner de terres naturelles ou agricoles en 2050, sauf à en rendre autant à la nature."
+       },
+       {
+        "notion": "PFAS",
+        "definition": "Des substances chimiques très persistantes, dites « polluants éternels »."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "44 %",
+        "libelle": "des rivières et lacs en bon ou très bon état écologique en 2022 (41 % en 2010)",
+        "source": "ministère de la Transition écologique",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025"
+       },
+       {
+        "valeur": "≈ 14 600",
+        "libelle": "captages d'eau potable fermés depuis 1980, près d'un tiers à cause d'une eau dégradée",
+        "source": "ministère de la Transition écologique",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Près de la moitié des nappes souterraines dépassent le seuil de 0,5 µg/l de pesticides.",
+        "source": "ministère de la Transition écologique",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025"
+       },
+       {
+        "texte": "Les prélèvements d'eau ont baissé de 6,9 % en 2023 par rapport à 2018-2020, pour un objectif de −10 % en 2030.",
+        "source": "Pleinchamp",
+        "url": "https://www.pleinchamp.com/actualite/plan-eau-l-objectif-de-sobriete-a-portee-de-vanne-mais-la-qualite-laisse-encore-a-desirer"
+       },
+       {
+        "texte": "Depuis le 1er janvier 2026, la loi interdit les PFAS dans les cosmétiques, les farts de ski et les vêtements.",
+        "source": "Vie publique",
+        "url": "https://www.vie-publique.fr/loi/293656-pfas-polluants-eternels-loi-ecologiste-du-27-fevrier-2025"
+       }
+      ],
+      "europe": [
+       {
+        "texte": "La directive européenne sur l'eau fixe le bon état des rivières et lacs pour 2027 au plus tard.",
+        "source": "ministère de la Transition écologique",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/eaux-superficielles-et-souterraines-en-france-etat-des-connaissances-en-2025"
+       }
+      ]
+     }
+    },
+    {
+     "id": "ap-se-peines",
+     "theme": "securite",
+     "question": 3,
+     "sujet": "Les peines et les prisons",
+     "intitule": "Faut-il plus de prison ?",
+     "reponses": [
+      {
+       "libelle": "Oui, nettement",
+       "explication": "Peines planchers, fin des réductions de peine automatiques, des dizaines de milliers de places de prison en plus."
+      },
+      {
+       "libelle": "Exécuter toutes les peines, autrement",
+       "explication": "Les courtes peines sont effectuées, mais dans des centres à sécurité réduite, en semi-liberté ou avec un bracelet."
+      },
+      {
+       "libelle": "Non, sortir du tout carcéral",
+       "explication": "Prévention, réinsertion, et pas plus de détenus que de places."
+      }
+     ],
+     "positions": {
+      "dupont-aignan": 0,
+      "lisnard": 0,
+      "philippe": 0,
+      "retailleau": 0,
+      "zemmour": 0,
+      "attal": 0,
+      "villepin": 1,
+      "melenchon": 2,
+      "tondelier": 2
+     },
+     "fiche": {
+      "resume": "Les prisons françaises comptent beaucoup plus de détenus que de places. Faut-il construire et punir plus sévèrement, exécuter toutes les peines autrement, ou sortir du « tout carcéral » ?",
+      "notions": [
+       {
+        "notion": "Densité carcérale",
+        "definition": "Le nombre de détenus pour 100 places de prison."
+       },
+       {
+        "notion": "Peine plancher",
+        "definition": "Une peine minimale que le juge doit prononcer, sauf exception motivée."
+       },
+       {
+        "notion": "Aménagement de peine",
+        "definition": "Exécuter une peine hors de prison ou en partie : bracelet électronique, semi-liberté, travail d'intérêt général."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "143,3 %",
+        "libelle": "la densité carcérale au 1er octobre 2026 (178,0 % dans les maisons d'arrêt)",
+        "source": "ministère de la Justice",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01102026.pdf"
+       },
+       {
+        "valeur": "8 959",
+        "libelle": "matelas posés au sol faute de lits",
+        "source": "ministère de la Justice",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01102026.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Au 1er octobre 2026, 90 937 personnes étaient détenues pour 63 452 places opérationnelles.",
+        "source": "ministère de la Justice",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01102026.pdf"
+       },
+       {
+        "texte": "Le plan de 15 000 places de prison lancé en 2018 n'était atteint qu'à 36,1 % fin 2025.",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/fileadmin/cru-1762483659/Commissions/Finances/2025-2026/PLF_2026/Essentiel/Justice_Essentiel_PLF2026_post-commission.pdf"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-se-mineurs",
+     "theme": "securite",
+     "question": 4,
+     "sujet": "La justice des mineurs",
+     "intitule": "Faut-il durcir la justice des mineurs ?",
+     "reponses": [
+      {
+       "libelle": "Oui, juger les mineurs comme des majeurs plus tôt",
+       "explication": "Abaisser la majorité pénale à 15 ou 16 ans."
+      },
+      {
+       "libelle": "Oui, pour les récidivistes et les faits graves",
+       "explication": "Comparution immédiate et « excuse de minorité » atténuée dans certains cas, sans toucher à la majorité pénale."
+      },
+      {
+       "libelle": "Non, garder une justice d'abord éducative",
+       "explication": "Garder les règles actuelles, centrées sur l'éducation et la réinsertion."
+      }
+     ],
+     "positions": {
+      "dupont-aignan": 0,
+      "lisnard": 0,
+      "retailleau": 0,
+      "attal": 1,
+      "philippe": 1
+     },
+     "fiche": {
+      "resume": "Les mineurs sont jugés par des juridictions spéciales, avec des peines réduites et une priorité donnée à l'éducation. Faut-il les juger comme des majeurs plus tôt, durcir les règles pour les faits graves, ou garder une justice d'abord éducative ?",
+      "notions": [
+       {
+        "notion": "Majorité pénale",
+        "definition": "L'âge à partir duquel on est jugé comme un adulte : 18 ans en France."
+       },
+       {
+        "notion": "Excuse de minorité",
+        "definition": "La règle qui divise en principe par deux la peine encourue par un mineur. Elle peut être écartée pour les plus de 16 ans."
+       },
+       {
+        "notion": "Comparution immédiate",
+        "definition": "Un jugement rapide, juste après la garde à vue."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "814",
+        "libelle": "mineurs détenus au 1er octobre 2026",
+        "source": "ministère de la Justice",
+        "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01102026.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Le 19 juin 2025, le Conseil constitutionnel a censuré l'extension de la comparution immédiate aux mineurs de 16 ans et la dérogation à l'excuse de minorité, au nom du principe d'atténuation de la responsabilité pénale des mineurs.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/justice-des-mineurs-le-conseil-constitutionnel-censure-largement-le-texte-attal-notamment-la-derogation-de-lexcuse-de-minorite"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-se-drogue",
+     "theme": "securite",
+     "question": 5,
+     "sujet": "La drogue",
+     "intitule": "Que faire contre la drogue ?",
+     "reponses": [
+      {
+       "libelle": "Réprimer plus durement le trafic et la consommation",
+       "explication": "Moyens exceptionnels contre les trafiquants et amendes plus fortes pour les consommateurs."
+      },
+      {
+       "libelle": "Frapper les trafiquants, sans changer les règles pour les consommateurs",
+       "explication": "Brigades spécialisées, saisies, peines lourdes pour les trafiquants armés."
+      },
+      {
+       "libelle": "Légaliser le cannabis",
+       "explication": "Production et vente encadrées par un monopole d'État, les taxes allant à la prévention."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "dupont-aignan": 1,
+      "lisnard": 1,
+      "villepin": 1,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Le trafic de drogue alimente des violences dans de nombreuses villes. Faut-il réprimer plus durement le trafic et la consommation, viser d'abord les trafiquants, ou légaliser le cannabis pour assécher le marché ?",
+      "notions": [
+       {
+        "notion": "Légalisation",
+        "definition": "Autoriser la production et la vente, sous des règles fixées par l'État."
+       },
+       {
+        "notion": "Dépénalisation",
+        "definition": "Ne plus punir pénalement la consommation, sans pour autant autoriser la vente."
+       },
+       {
+        "notion": "Amende forfaitaire",
+        "definition": "Une amende fixe (200 €) qui peut sanctionner l'usage de drogue sans passer devant un juge."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "5 millions",
+        "libelle": "de personnes de 11 à 75 ans ont consommé du cannabis dans l'année (2023)",
+        "source": "OFDT",
+        "url": "https://en.ofdt.fr/en/publication/2025/drugs-and-addictions-2025-key-data-2474"
+       },
+       {
+        "valeur": "1,1 million",
+        "libelle": "ont consommé de la cocaïne dans l'année",
+        "source": "OFDT",
+        "url": "https://en.ofdt.fr/en/publication/2025/drugs-and-addictions-2025-key-data-2474"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Parmi les consommateurs de cannabis, 1,4 million en consomment de façon régulière et 900 000 chaque jour (2023).",
+        "source": "OFDT",
+        "url": "https://en.ofdt.fr/en/publication/2025/drugs-and-addictions-2025-key-data-2474"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-se-police",
+     "theme": "securite",
+     "question": 10,
+     "sujet": "Les armes et la légitime défense",
+     "intitule": "Faut-il donner plus de protection et d'armes aux policiers ?",
+     "reponses": [
+      {
+       "libelle": "Oui",
+       "explication": "Présomption de légitime défense pour les policiers, polices municipales armées."
+      },
+      {
+       "libelle": "Garder les règles actuelles",
+       "explication": "Ni plus ni moins de pouvoirs pour les forces de l'ordre."
+      },
+      {
+       "libelle": "Non, encadrer davantage",
+       "explication": "Interdire les lanceurs de balles de défense (LBD), les pistolets à impulsion électrique ou les grenades dans le maintien de l'ordre."
+      }
+     ],
+     "positions": {
+      "dupont-aignan": 0,
+      "lisnard": 0,
+      "melenchon": 2,
+      "roussel": 2
+     },
+     "fiche": {
+      "resume": "Les policiers peuvent utiliser leur arme dans des cas encadrés par la loi. Faut-il leur donner plus de protection juridique et armer les polices municipales, garder les règles, ou encadrer davantage certaines armes du maintien de l'ordre ?",
+      "notions": [
+       {
+        "notion": "Légitime défense",
+        "definition": "Le droit de se défendre face à une attaque, de façon nécessaire et proportionnée. La présomption de légitime défense inverserait la charge de la preuve en faveur du policier."
+       },
+       {
+        "notion": "LBD",
+        "definition": "Le lanceur de balles de défense, utilisé notamment dans les manifestations."
+       },
+       {
+        "notion": "Police municipale",
+        "definition": "Une police qui dépend du maire, distincte de la police nationale et de la gendarmerie."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "6 à 8 millions",
+        "libelle": "d'armes en circulation en France, dont 3 millions illégales",
+        "source": "Cour des comptes, via la Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/entre-six-et-huit-millions-darmes-en-circulation-en-france"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "En 2024, on comptait en moyenne 5,7 policiers municipaux pour 10 000 habitants, et environ 10 % des communes avaient une police municipale.",
+        "source": "Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/polices-municipales-lile-de-france-dans-la-moyenne"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-im-niveau",
+     "theme": "immigration",
+     "question": 0,
+     "sujet": "L'immigration légale",
+     "intitule": "Que faire de l'immigration légale (travail, famille, études) ?",
+     "reponses": [
+      {
+       "libelle": "La réduire très fortement",
+       "explication": "Diviser par huit les titres de séjour, ou n'accorder l'immigration de travail qu'exceptionnellement."
+      },
+      {
+       "libelle": "La réduire et la choisir",
+       "explication": "Quotas votés par le Parlement, système à points, immigration divisée par deux, moins d'étudiants étrangers."
+      },
+      {
+       "libelle": "La piloter sans objectif de baisse",
+       "explication": "Des objectifs votés chaque année par catégorie (travail, famille, études)."
+      },
+      {
+       "libelle": "La faciliter",
+       "explication": "Visas plus faciles et carte de séjour de dix ans par défaut."
+      }
+     ],
+     "positions": {
+      "lisnard": 0,
+      "le-pen": 0,
+      "dupont-aignan": 0,
+      "zemmour": 0,
+      "philippe": 1,
+      "retailleau": 1,
+      "attal": 1,
+      "villepin": 2,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "Chaque année, la France délivre plusieurs centaines de milliers de premiers titres de séjour, pour les études, la famille, le travail ou la protection. Faut-il les réduire fortement, les choisir, les piloter sans objectif de baisse, ou les faciliter ?",
+      "notions": [
+       {
+        "notion": "Titre de séjour",
+        "definition": "Le document qui autorise un étranger non européen à vivre en France pour une durée donnée."
+       },
+       {
+        "notion": "Quotas",
+        "definition": "Un nombre maximal de titres fixé à l'avance, par exemple par métier ou par pays."
+       },
+       {
+        "notion": "Immigration choisie",
+        "definition": "Sélectionner les étrangers admis selon les besoins de l'économie, par exemple avec un système à points."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "384 230",
+        "libelle": "premiers titres de séjour en 2025 (+11,2 %)",
+        "source": "ministère de l'Intérieur",
+        "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "En 2025 : 117 970 titres pour études, 92 610 pour motif humanitaire (+65 %), 91 100 pour motif familial, 51 190 pour motif économique (−12,6 %) et 31 360 pour d'autres motifs (chiffres provisoires).",
+        "source": "ministère de l'Intérieur",
+        "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf"
+       },
+       {
+        "texte": "En janvier 2024, le Conseil constitutionnel a censuré l'article qui obligeait le Parlement à fixer des quotas chaque année : la loi ne pouvait pas lui adresser cette injonction. Il ne s'est pas prononcé sur les quotas eux-mêmes.",
+        "source": "Le Club des juristes",
+        "url": "https://www.leclubdesjuristes.com/societe/droit-et-justice/censure-de-la-loi-immigration-pas-de-debat-pas-de-quotas-4690/"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-im-regularisations",
+     "theme": "immigration",
+     "question": 3,
+     "sujet": "Les régularisations",
+     "intitule": "Faut-il régulariser des étrangers sans papiers ?",
+     "reponses": [
+      {
+       "libelle": "Non, supprimer toute régularisation",
+       "explication": "Plus de titre de séjour pour les sans-papiers, sauf cas tout à fait exceptionnels."
+      },
+      {
+       "libelle": "Au cas par cas seulement",
+       "explication": "Pas de régularisation massive, des décisions individuelles."
+      },
+      {
+       "libelle": "Oui, ceux qui travaillent ou ont des enfants scolarisés",
+       "explication": "Régulariser les travailleurs, les étudiants et les parents d'élèves sans papiers."
+      },
+      {
+       "libelle": "Oui, tous",
+       "explication": "Régulariser tous les sans-papiers et permettre la liberté d'installation."
+      }
+     ],
+     "positions": {
+      "dupont-aignan": 0,
+      "retailleau": 0,
+      "philippe": 1,
+      "tondelier": 2,
+      "melenchon": 2,
+      "arthaud": 3
+     },
+     "fiche": {
+      "resume": "Des étrangers vivent en France sans titre de séjour. Certains obtiennent des papiers au cas par cas, par exemple parce qu'ils travaillent ou ont des enfants scolarisés. Faut-il supprimer ces régularisations, les garder au cas par cas, ou les élargir ?",
+      "notions": [
+       {
+        "notion": "Sans-papiers",
+        "definition": "Un étranger qui vit en France sans titre de séjour valide."
+       },
+       {
+        "notion": "Régularisation",
+        "definition": "La délivrance d'un titre de séjour à une personne en situation irrégulière."
+       },
+       {
+        "notion": "Admission exceptionnelle au séjour",
+        "definition": "La procédure de régularisation au cas par cas, décidée par le préfet."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "Les titres pour « liens personnels et familiaux » sont passés de 15 354 en 2024 à 18 300 en 2025. Une circulaire du 23 janvier 2025 a durci l'admission exceptionnelle au séjour, ce qui a reporté une partie des demandes vers d'autres voies.",
+        "source": "ministère de l'Intérieur",
+        "url": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-10/INTV2623196X_Rapport%20au_Parlement_2025_28sept2026.pdf"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-im-sol",
+     "theme": "immigration",
+     "question": 5,
+     "sujet": "Le droit du sol",
+     "intitule": "Que faire du droit du sol ?",
+     "reponses": [
+      {
+       "libelle": "Le supprimer",
+       "explication": "Un enfant né en France de parents étrangers ne devient plus français grâce à sa naissance et à sa résidence."
+      },
+      {
+       "libelle": "Le garder sans automaticité",
+       "explication": "La nationalité n'est plus jamais automatique ; le droit du sol est suspendu à Mayotte."
+      },
+      {
+       "libelle": "Garder les règles actuelles",
+       "explication": "Pas de changement."
+      },
+      {
+       "libelle": "L'élargir",
+       "explication": "Droit du sol dès la naissance et naturalisation facilitée."
+      }
+     ],
+     "positions": {
+      "dupont-aignan": 0,
+      "retailleau": 0,
+      "le-pen": 0,
+      "philippe": 1,
+      "lisnard": 1,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "Un enfant né en France de parents étrangers peut devenir français à sa majorité s'il y a vécu plusieurs années. Faut-il supprimer ce droit, le rendre moins automatique, le garder, ou l'élargir ?",
+      "notions": [
+       {
+        "notion": "Droit du sol",
+        "definition": "Devenir français parce qu'on est né en France. Aujourd'hui, un enfant né en France de parents étrangers devient français à 18 ans s'il y a vécu au moins cinq ans depuis ses 11 ans."
+       },
+       {
+        "notion": "Droit du sang",
+        "definition": "Être français parce qu'un de ses parents est français."
+       },
+       {
+        "notion": "Naturalisation",
+        "definition": "Devenir français sur demande, après plusieurs années de résidence, par décision de l'État."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "À Mayotte, la loi du 12 mai 2025 exige que les deux parents résident régulièrement en France depuis au moins un an à la naissance pour que l'enfant puisse devenir français par le droit du sol.",
+        "source": "Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/conditions-renforcees-pour-quun-enfant-ne-mayotte-de-parents-etrangers-acquiere-la-nationalite"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-im-ame",
+     "theme": "immigration",
+     "question": 6,
+     "sujet": "L'aide médicale d'État",
+     "intitule": "Que faire de l'aide médicale d'État (AME) ?",
+     "reponses": [
+      {
+       "libelle": "La supprimer sans la remplacer",
+       "explication": "Les sans-papiers n'ont plus de prise en charge spécifique de leurs soins."
+      },
+      {
+       "libelle": "La remplacer par une aide d'urgence",
+       "explication": "Seuls les soins urgents sont pris en charge, par exemple dans des dispensaires."
+      },
+      {
+       "libelle": "La garder en la restreignant",
+       "explication": "Moins de soins couverts, des conditions plus strictes."
+      },
+      {
+       "libelle": "La garder telle quelle",
+       "explication": "Pas de changement."
+      },
+      {
+       "libelle": "L'élargir",
+       "explication": "L'intégrer à la Sécurité sociale et revenir sur les restrictions de 2026."
+      }
+     ],
+     "positions": {
+      "retailleau": 0.5,
+      "lisnard": 1,
+      "dupont-aignan": 1,
+      "melenchon": 4
+     },
+     "fiche": {
+      "resume": "L'aide médicale d'État (AME) prend en charge les soins des étrangers sans papiers qui vivent en France depuis plus de trois mois et ont de faibles ressources. Faut-il la supprimer, la limiter aux urgences, la restreindre, la garder ou l'élargir ?",
+      "notions": [
+       {
+        "notion": "AME",
+        "definition": "L'aide médicale d'État : la prise en charge des soins des étrangers en situation irrégulière, sous conditions de résidence et de ressources."
+       },
+       {
+        "notion": "Panier de soins",
+        "definition": "La liste des soins remboursés."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "454 111",
+        "libelle": "personnes couvertes par l'AME en 2025 (−2,4 %)",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/Essentiels/Essentiel_-_Mission_Sante_post-commission.pdf"
+       },
+       {
+        "valeur": "1 465 M€",
+        "libelle": "de dépenses en 2025, 21 % de plus que les crédits votés",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/Essentiels/Essentiel_-_Mission_Sante_post-commission.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Deux décrets du 6 février 2026 ont durci les justificatifs demandés, mais le panier de soins reste inchangé.",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/Essentiels/Essentiel_-_Mission_Sante_post-commission.pdf"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-im-frontieres",
+     "theme": "immigration",
+     "question": 8,
+     "sujet": "Les frontières",
+     "intitule": "Faut-il contrôler davantage les frontières ?",
+     "reponses": [
+      {
+       "libelle": "Oui, sortir de l'espace Schengen",
+       "explication": "Rétablir des contrôles permanents à toutes les frontières, avec des milliers d'agents en plus."
+      },
+      {
+       "libelle": "Oui, en restant dans Schengen",
+       "explication": "Contrôles aux frontières avec nos voisins européens sans limite de temps."
+      },
+      {
+       "libelle": "Renforcer surtout l'Europe",
+       "explication": "Frontières extérieures de l'Union mieux tenues et sanctions européennes contre les passeurs."
+      },
+      {
+       "libelle": "Non, refuser le durcissement européen",
+       "explication": "Ne pas appliquer le pacte européen sur la migration et l'asile."
+      },
+      {
+       "libelle": "Non, liberté de circulation",
+       "explication": "Liberté de circulation et d'installation pour tous."
+      }
+     ],
+     "positions": {
+      "dupont-aignan": 0,
+      "retailleau": 1,
+      "philippe": 2,
+      "melenchon": 3,
+      "arthaud": 4
+     },
+     "fiche": {
+      "resume": "Dans l'espace Schengen, on circule en principe sans contrôle entre pays européens. La France contrôle pourtant ses frontières intérieures depuis plusieurs années. Faut-il sortir de Schengen, contrôler en restant dedans, renforcer les frontières de l'Europe, ou au contraire refuser le durcissement ?",
+      "notions": [
+       {
+        "notion": "Espace Schengen",
+        "definition": "Les pays européens entre lesquels on circule sans contrôle systématique aux frontières."
+       },
+       {
+        "notion": "Frontières extérieures",
+        "definition": "Les frontières entre l'espace Schengen et le reste du monde."
+       },
+       {
+        "notion": "Pacte européen sur la migration et l'asile",
+        "definition": "Les règles communes adoptées par l'Union : examen rapide des demandes aux frontières extérieures, répartition de l'effort entre pays."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "La France contrôle ses frontières intérieures par périodes de six mois notifiées à la Commission européenne. Le 5 mars 2026, le Conseil d'État a refusé de suspendre ces contrôles.",
+        "source": "Conseil d'État",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-03-05/512508"
+       },
+       {
+        "texte": "Le pacte européen s'applique depuis le 12 juin 2026 ; la loi pour l'adapter en droit français a été adoptée par le Sénat le 20 mai 2026, pas encore par l'Assemblée.",
+        "source": "Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/pacte-europeen-sur-la-migration-et-lasile-une-circulaire-faute-de-mieux"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-soc-voile",
+     "theme": "societe",
+     "question": 1,
+     "sujet": "Le voile et les signes religieux",
+     "intitule": "Faut-il interdire le voile ailleurs qu'à l'école ?",
+     "reponses": [
+      {
+       "libelle": "Oui, dans tout l'espace public",
+       "explication": "Interdire le voile dans la rue, avec une amende."
+      },
+      {
+       "libelle": "Oui, à l'université et dans certains lieux",
+       "explication": "Interdire les signes religieux à l'université, voire à l'hôpital et en entreprise."
+      },
+      {
+       "libelle": "Non, garder les règles actuelles",
+       "explication": "Interdit à l'école, au collège, au lycée et pour les agents publics, mais pas ailleurs."
+      }
+     ],
+     "positions": {
+      "le-pen": 0,
+      "lisnard": 1,
+      "dupont-aignan": 1
+     },
+     "fiche": {
+      "resume": "Depuis 2004, les élèves des écoles, collèges et lycées publics ne peuvent pas porter de signes religieux visibles, et les agents publics doivent rester neutres. Faut-il étendre ces interdictions à d'autres lieux, ou garder les règles actuelles ?",
+      "notions": [
+       {
+        "notion": "Laïcité",
+        "definition": "La séparation des religions et de l'État : l'État est neutre et garantit la liberté de croire ou de ne pas croire."
+       },
+       {
+        "notion": "Neutralité des agents publics",
+        "definition": "Les fonctionnaires ne peuvent pas montrer leur religion dans leur travail."
+       },
+       {
+        "notion": "Loi de 2004",
+        "definition": "Elle interdit aux élèves des écoles, collèges et lycées publics les signes religieux ostensibles."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "Sur l'idée d'interdire le voile dans tout l'espace public, plusieurs juristes interrogés par Public Sénat jugent la mesure contraire à la liberté religieuse protégée par la Convention européenne des droits de l'homme.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/interdiction-du-voile-en-envisageant-la-piste-dun-referendum-marine-le-pen-met-la-pression-sur-le-conseil-constitutionnel"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-soc-findevie",
+     "theme": "societe",
+     "question": 6,
+     "sujet": "La fin de vie",
+     "intitule": "Que faire de la loi sur l'aide à mourir ?",
+     "reponses": [
+      {
+       "libelle": "L'abroger ou la soumettre à référendum",
+       "explication": "Revenir sur l'aide à mourir et miser sur les soins palliatifs."
+      },
+      {
+       "libelle": "La garder telle qu'elle a été votée",
+       "explication": "Pas de changement de la loi."
+      },
+      {
+       "libelle": "Aller plus loin",
+       "explication": "Inscrire dans la Constitution le droit de mourir dans la dignité, y compris avec une assistance."
+      }
+     ],
+     "positions": {
+      "dupont-aignan": 0,
+      "retailleau": 0,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Une loi de 2026 permet, sous des conditions strictes, à un malade de recevoir une aide pour mourir. Faut-il l'abroger, la garder, ou aller plus loin ?",
+      "notions": [
+       {
+        "notion": "Aide à mourir",
+        "definition": "La possibilité pour un malade, sous conditions, de recevoir ou de s'administrer une substance létale."
+       },
+       {
+        "notion": "Soins palliatifs",
+        "definition": "Les soins qui soulagent la douleur et accompagnent les malades en fin de vie, sans chercher à guérir."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "La loi du 18 août 2026 crée une aide à mourir pour les majeurs atteints d'une affection grave et incurable en phase avancée ou terminale, avec une souffrance réfractaire ou insupportable. Le Conseil constitutionnel l'a jugée conforme, avec trois réserves.",
+        "source": "Weka",
+        "url": "https://www.weka.fr/actualite/sante/article/le-droit-a-l-aide-a-mourir-a-desormais-force-de-loi-218129/"
+       },
+       {
+        "texte": "Le 17 juin 2026, le Conseil constitutionnel a rejeté une demande de référendum d'initiative partagée sur la fin de vie.",
+        "source": "LCP",
+        "url": "https://lcp.fr/actualites/fin-de-vie-le-conseil-constitutionnel-rejette-la-demande-de-referendum-d-initiative"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-soc-audiovisuel",
+     "theme": "societe",
+     "question": 10,
+     "sujet": "L'audiovisuel public",
+     "intitule": "Que faire de l'audiovisuel public (France Télévisions, Radio France…) ?",
+     "reponses": [
+      {
+       "libelle": "Le réduire fortement",
+       "explication": "Moins de chaînes et un budget divisé par deux, voire une privatisation."
+      },
+      {
+       "libelle": "Le garder avec un financement stable",
+       "explication": "Garantir son budget, par exemple par une part fixe de l'impôt sur le revenu."
+      },
+      {
+       "libelle": "Le renforcer et limiter les grands groupes privés",
+       "explication": "Une redevance dédiée et une loi contre la concentration des médias privés."
+      }
+     ],
+     "positions": {
+      "dupont-aignan": 0,
+      "villepin": 1,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "France Télévisions, Radio France, France Médias Monde et l'INA sont financés par l'État. Faut-il réduire fortement leur place, garantir leur financement, ou les renforcer et limiter les grands groupes privés ?",
+      "notions": [
+       {
+        "notion": "Audiovisuel public",
+        "definition": "Les chaînes de télévision et de radio qui appartiennent à l'État : France Télévisions, Radio France, France 24, RFI, Arte…"
+       },
+       {
+        "notion": "Concentration des médias",
+        "definition": "Quand quelques grands groupes possèdent beaucoup de journaux, radios et chaînes."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "3,817 Md€",
+        "libelle": "prévus pour l'audiovisuel public en 2027 (−1,21 %)",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/Essentiels/Essentiel_mission_MLIC_post_commission.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Dont 2 378,65 M€ pour France Télévisions et 645,60 M€ pour Radio France. La création d'une société commune, France Médias, attend encore une deuxième lecture à l'Assemblée.",
+        "source": "Sénat",
+        "url": "https://www.senat.fr/fileadmin/cru-1792598966/Commissions/Finances/2026-2027/PLF_2027/Essentiels/Essentiel_mission_MLIC_post_commission.pdf"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-te-services",
+     "theme": "territoires",
+     "question": 1,
+     "sujet": "Les services publics près de chez soi",
+     "intitule": "Comment garder des services publics près de chez soi ?",
+     "reponses": [
+      {
+       "libelle": "Les regrouper pour les rendre solides",
+       "explication": "Redessiner les communes rurales autour de la mairie et de l'école."
+      },
+      {
+       "libelle": "Garantir un temps d'accès maximum",
+       "explication": "Chaque service essentiel à moins de 20 à 45 minutes, avec des Maisons France services renforcées."
+      },
+      {
+       "libelle": "Arrêter toutes les fermetures",
+       "explication": "Moratoire sur les fermetures d'écoles, de maternités, de bureaux de poste et de gares."
+      }
+     ],
+     "positions": {
+      "lisnard": 0,
+      "villepin": 1,
+      "dupont-aignan": 1.5,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Écoles, bureaux de poste, maternités, gares : dans beaucoup de territoires, des services ferment ou s'éloignent. Faut-il les regrouper pour les rendre plus solides, garantir un temps d'accès maximum, ou arrêter toutes les fermetures ?",
+      "notions": [
+       {
+        "notion": "France services",
+        "definition": "Des guichets uniques où l'on peut faire ses démarches auprès de plusieurs administrations (impôts, CAF, retraite…)."
+       },
+       {
+        "notion": "Moratoire",
+        "definition": "Une suspension temporaire de toute fermeture."
+       }
+      ],
+      "chiffres": [],
+      "faits": [],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-te-corse",
+     "theme": "territoires",
+     "question": 4,
+     "sujet": "L'autonomie de la Corse",
+     "intitule": "Faut-il donner l'autonomie à la Corse ?",
+     "reponses": [
+      {
+       "libelle": "Non",
+       "explication": "Contre l'autonomie inscrite dans la Constitution."
+      },
+      {
+       "libelle": "Une autonomie limitée",
+       "explication": "Une autonomie encadrée par le Parlement."
+      },
+      {
+       "libelle": "Oui",
+       "explication": "Un statut d'autonomie garanti dans la Constitution."
+      }
+     ],
+     "positions": {
+      "retailleau": 0,
+      "le-pen": 1,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Une révision de la Constitution donnant à la Corse un statut d'autonomie a été votée par l'Assemblée puis rejetée par le Sénat. Faut-il la refuser, accorder une autonomie limitée, ou la garantir dans la Constitution ?",
+      "notions": [
+       {
+        "notion": "Autonomie",
+        "definition": "Le pouvoir pour une collectivité d'adapter certaines lois à sa situation, voire d'en faire dans certains domaines."
+       },
+       {
+        "notion": "Révision constitutionnelle",
+        "definition": "Un changement de la Constitution, qui demande l'accord des deux chambres puis du Congrès ou d'un référendum."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "Le 23 juin 2026, l'Assemblée nationale a adopté la révision sur l'autonomie de la Corse par 271 voix contre 202.",
+        "source": "LCP",
+        "url": "https://lcp.fr/actualites/l-assemblee-nationale-vote-en-faveur-de-l-autonomie-de-la-corse-437977"
+       },
+       {
+        "texte": "Le 26 octobre 2026, le Sénat a rejeté le texte réécrit par sa majorité, par 181 voix contre 134. Son adoption avant la présidentielle est jugée très improbable.",
+        "source": "AFP, via DH",
+        "url": "https://www.dhnet.be/dernieres-depeches/2026/10/27/statut-de-la-corse-le-senat-rejette-la-reforme-le-camp-autonomiste-claque-la-porte-Q3UWD74WANA5XKCEF5ZOHNS7IU/"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-te-organisation",
+     "theme": "territoires",
+     "question": 5,
+     "sujet": "L'organisation des collectivités",
+     "intitule": "Faut-il changer l'organisation des collectivités ?",
+     "reponses": [
+      {
+       "libelle": "Oui, supprimer ou fusionner un échelon",
+       "explication": "Par exemple supprimer les régions, fusionner départements et régions, ou rendre les intercommunalités facultatives."
+      },
+      {
+       "libelle": "Garder les échelons, donner plus de pouvoirs aux maires",
+       "explication": "Plus de liberté et moins de normes pour les communes, sans grande réforme."
+      },
+      {
+       "libelle": "Garder l'organisation actuelle",
+       "explication": "Pas de changement."
+      }
+     ],
+     "positions": {
+      "attal": 0,
+      "dupont-aignan": 0,
+      "lisnard": 0,
+      "le-pen": 0,
+      "retailleau": 1,
+      "philippe": 1,
+      "villepin": 1,
+      "melenchon": 1
+     },
+     "fiche": {
+      "resume": "Communes, intercommunalités, départements, régions : on parle souvent de « millefeuille ». Faut-il supprimer ou fusionner un échelon, donner plus de pouvoirs aux maires, ou ne rien changer ?",
+      "notions": [
+       {
+        "notion": "Intercommunalité",
+        "definition": "Un regroupement de communes qui gèrent ensemble certains services (déchets, transports, eau)."
+       },
+       {
+        "notion": "Échelon",
+        "definition": "Un niveau de collectivité : commune, intercommunalité, département, région."
+       },
+       {
+        "notion": "Dotation globale de fonctionnement (DGF)",
+        "definition": "La principale somme versée chaque année par l'État aux collectivités."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "Le 26 novembre 2026, le Congrès des maires a réclamé des « libertés locales », une loi de programmation des finances locales pour 2028-2032 et une dotation de l'État au minimum indexée sur l'inflation.",
+        "source": "Association des maires de France",
+        "url": "https://mairesdefrance.com/communes-intercommunalites-resolution-108e-congres-des-maires-libertes-locales-article-29184-0"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-te-finances",
+     "theme": "territoires",
+     "question": 6,
+     "sujet": "L'argent des collectivités",
+     "intitule": "Que faire des moyens des collectivités locales ?",
+     "reponses": [
+      {
+       "libelle": "Leur demander des économies",
+       "explication": "Plusieurs milliards d'euros d'économies sur leurs dépenses de fonctionnement."
+      },
+      {
+       "libelle": "Leur donner des ressources liées à leur action",
+       "explication": "Par exemple la TVA des logements neufs construits dans la commune, ou une taxe sur les terrains."
+      },
+      {
+       "libelle": "Augmenter leurs moyens",
+       "explication": "Plus de dotations de l'État, voire rétablir une taxe d'habitation progressive."
+      }
+     ],
+     "positions": {
+      "le-pen": 0,
+      "retailleau": 0,
+      "philippe": 1,
+      "villepin": 1,
+      "lisnard": 1,
+      "dupont-aignan": 2,
+      "melenchon": 2,
+      "roussel": 2
+     },
+     "fiche": {
+      "resume": "Les collectivités financent écoles, routes, transports, aide sociale. Leurs ressources viennent d'impôts locaux et de dotations de l'État. Faut-il leur demander des économies, leur donner des ressources liées à leur action, ou augmenter leurs moyens ?",
+      "notions": [
+       {
+        "notion": "Taxe d'habitation",
+        "definition": "Un impôt local payé par les occupants d'un logement. Elle a été supprimée pour les résidences principales."
+       },
+       {
+        "notion": "Dotations",
+        "definition": "Les sommes versées par l'État aux collectivités."
+       },
+       {
+        "notion": "Fonds de compensation de la TVA",
+        "definition": "Le remboursement par l'État d'une partie de la TVA payée par les collectivités sur leurs investissements."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "5,4 Md€",
+        "libelle": "l'effort demandé aux collectivités par le projet de budget 2027",
+        "source": "Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/budget-2027-les-collectivites-appelees-un-effort-de-54-milliards-deuros"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Cet effort comprend une nouvelle contribution de 2,5 Md€ et une baisse de 2,1 Md€ du fonds de compensation de la TVA. Le président du Comité des finances locales l'évalue à 7 Md€ en comptant la hausse des cotisations de retraite des agents.",
+        "source": "Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/budget-2027-les-collectivites-appelees-un-effort-de-54-milliards-deuros"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-in-ue",
+     "theme": "international",
+     "question": 0,
+     "sujet": "L'Union européenne",
+     "intitule": "Que faire de l'Union européenne ?",
+     "reponses": [
+      {
+       "libelle": "Aller vers une Europe fédérale",
+       "explication": "Plus de décisions en commun, fin du droit de veto, emprunts communs, voire un président européen élu."
+      },
+      {
+       "libelle": "La renforcer sans changer ses fondements",
+       "explication": "Une Europe plus puissante, notamment pour la défense, entre États volontaires."
+      },
+      {
+       "libelle": "Rendre des pouvoirs aux États",
+       "explication": "Revoir ses compétences et faire passer la Constitution française avant le droit européen."
+      },
+      {
+       "libelle": "Désobéir à ses règles",
+       "explication": "Rester dans l'Union et l'euro, mais ne pas appliquer les règles qui bloquent le programme choisi."
+      },
+      {
+       "libelle": "La quitter",
+       "explication": "Sortir de l'Union européenne par référendum."
+      }
+     ],
+     "positions": {
+      "attal": 0,
+      "tondelier": 0,
+      "glucksmann": 0,
+      "philippe": 1,
+      "villepin": 1,
+      "lisnard": 2,
+      "retailleau": 2,
+      "melenchon": 3,
+      "dupont-aignan": 4
+     },
+     "fiche": {
+      "resume": "Une grande partie des règles qui s'appliquent en France sont décidées à 27 : commerce, concurrence, agriculture, budget. Faut-il aller vers une Europe fédérale, la renforcer, rendre des pouvoirs aux États, désobéir à certaines règles, ou la quitter ?",
+      "notions": [
+       {
+        "notion": "Europe fédérale",
+        "definition": "Une Union où davantage de décisions sont prises en commun, à la majorité, avec un budget et des emprunts communs."
+       },
+       {
+        "notion": "Droit de veto",
+        "definition": "Dans certains domaines (fiscalité, politique étrangère), chaque pays peut bloquer une décision à lui seul."
+       },
+       {
+        "notion": "Primauté du droit européen",
+        "definition": "Le principe selon lequel le droit européen l'emporte sur les lois nationales contraires."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "Les règles européennes limitent le déficit public à 3 % du PIB. La France attend un déficit de 5,4 % en 2026.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+       },
+       {
+        "texte": "En mars 2025, la Commission européenne a proposé de permettre aux États d'augmenter leurs dépenses de défense jusqu'à 1,5 % du PIB sans être sanctionnés pour leur déficit.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/international/comment-leurope-compte-deroger-aux-regles-budgetaires-pour-financer-leffort-de-defense"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-in-ukraine",
+     "theme": "international",
+     "question": 3,
+     "sujet": "L'Ukraine",
+     "intitule": "Faut-il continuer à aider l'Ukraine ?",
+     "reponses": [
+      {
+       "libelle": "Oui, et renforcer l'aide",
+       "explication": "Saisir les avoirs russes gelés pour l'Ukraine, envisager des troupes européennes après la paix."
+      },
+      {
+       "libelle": "Oui, au niveau actuel",
+       "explication": "Maintenir l'aide financière et militaire, et des garanties de sécurité."
+      },
+      {
+       "libelle": "La réduire",
+       "explication": "Arrêter l'aide financière, tout en gardant un soutien limité (formation des soldats)."
+      },
+      {
+       "libelle": "Non, l'arrêter",
+       "explication": "Couper le soutien et privilégier la négociation avec la Russie."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "attal": 0,
+      "glucksmann": 0,
+      "retailleau": 1,
+      "villepin": 1,
+      "tondelier": 1,
+      "le-pen": 2,
+      "dupont-aignan": 3,
+      "zemmour": 3
+     },
+     "fiche": {
+      "resume": "Depuis l'invasion russe de 2022, la France aide l'Ukraine financièrement et militairement. Faut-il renforcer cette aide, la maintenir, la réduire, ou l'arrêter pour privilégier la négociation ?",
+      "notions": [
+       {
+        "notion": "Avoirs russes gelés",
+        "definition": "Des fonds de l'État russe bloqués dans des banques européennes depuis 2022."
+       },
+       {
+        "notion": "Garanties de sécurité",
+        "definition": "Des engagements d'autres pays pour défendre l'Ukraine si elle était de nouveau attaquée."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "7,91 Md€",
+        "libelle": "d'aide bilatérale de la France à l'Ukraine entre 2022 et août 2026",
+        "source": "Institut de Kiel, via Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/international/aide-a-lukraine-que-proposent-les-candidats-a-la-presidentielle"
+       }
+      ],
+      "faits": [],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-in-procheorient",
+     "theme": "international",
+     "question": 4,
+     "sujet": "Le Proche-Orient",
+     "intitule": "Que faire face au gouvernement israélien ?",
+     "reponses": [
+      {
+       "libelle": "Ne pas le sanctionner",
+       "explication": "Soutenir une négociation de paix sans mesure de pression."
+      },
+      {
+       "libelle": "Conditionner nos relations",
+       "explication": "Lier l'accord commercial entre l'Union européenne et Israël aux progrès vers la paix."
+      },
+      {
+       "libelle": "Le sanctionner",
+       "explication": "Suspendre l'accord commercial entre l'Union et Israël et prendre des sanctions."
+      },
+      {
+       "libelle": "Le sanctionner fortement",
+       "explication": "Sanctions, suspension de l'accord et embargo sur les armes."
+      }
+     ],
+     "positions": {
+      "villepin": 1,
+      "glucksmann": 2,
+      "roussel": 2,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "La guerre à Gaza a relancé le débat sur les relations avec le gouvernement israélien et sur la reconnaissance de la Palestine. Faut-il soutenir une négociation sans pression, conditionner nos relations, ou sanctionner ?",
+      "notions": [
+       {
+        "notion": "Accord d'association UE-Israël",
+        "definition": "L'accord qui organise les échanges commerciaux et la coopération entre l'Union européenne et Israël."
+       },
+       {
+        "notion": "Embargo sur les armes",
+        "definition": "L'interdiction de vendre des armes à un pays."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "Les accords commerciaux de l'Union européenne relèvent de sa compétence exclusive : la France ne peut pas les suspendre seule.",
+        "source": "Vie publique",
+        "url": "https://www.vie-publique.fr/node/20401"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-in-otan",
+     "theme": "international",
+     "question": 6,
+     "sujet": "L'OTAN",
+     "intitule": "Faut-il rester dans l'OTAN ?",
+     "reponses": [
+      {
+       "libelle": "Oui, pleinement",
+       "explication": "Rester dans l'Alliance et son commandement, et y faire entrer l'Ukraine."
+      },
+      {
+       "libelle": "Oui, avec un pilier européen",
+       "explication": "Rester, en construisant une défense européenne au sein de l'Alliance."
+      },
+      {
+       "libelle": "Quitter son commandement intégré",
+       "explication": "Rester membre, mais ne plus placer nos forces dans le commandement commun."
+      },
+      {
+       "libelle": "La quitter",
+       "explication": "Quitter le commandement intégré, puis l'organisation elle-même."
+      }
+     ],
+     "positions": {
+      "philippe": 0,
+      "tondelier": 0.5,
+      "villepin": 1,
+      "dupont-aignan": 2,
+      "le-pen": 2,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "L'OTAN est l'alliance militaire qui réunit les États-Unis, le Canada et la plupart des pays européens. La France en est membre et participe à son commandement intégré depuis 2009. Faut-il y rester pleinement, construire un pilier européen, quitter le commandement intégré ou l'Alliance ?",
+      "notions": [
+       {
+        "notion": "OTAN",
+        "definition": "L'Organisation du traité de l'Atlantique Nord : une alliance où chaque membre s'engage à défendre les autres s'ils sont attaqués."
+       },
+       {
+        "notion": "Commandement intégré",
+        "definition": "L'état-major commun de l'Alliance, qui dirige les forces que les pays lui confient."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "3,5 %",
+        "libelle": "du PIB pour la défense en 2035 : l'engagement pris par les membres de l'OTAN",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/loi-de-programmation-militaire-accord-entre-deputes-et-senateurs-sur-une-rallonge-budgetaire-supplementaire-de-36-milliards-deuros-accordee-aux-armees"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Au sommet de La Haye, en juin 2025, les membres de l'OTAN se sont engagés à consacrer 5 % de leur PIB à leur sécurité : 3,5 % pour la défense au sens strict et 1,5 % pour la sécurité au sens large (infrastructures, cybersécurité).",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/loi-de-programmation-militaire-accord-entre-deputes-et-senateurs-sur-une-rallonge-budgetaire-supplementaire-de-36-milliards-deuros-accordee-aux-armees"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-in-armees",
+     "theme": "international",
+     "question": 7,
+     "sujet": "Le budget des armées",
+     "intitule": "Combien dépenser pour l'armée ?",
+     "reponses": [
+      {
+       "libelle": "Beaucoup plus",
+       "explication": "Viser 3 % du PIB ou plus, beaucoup plus de soldats, de réservistes et de munitions."
+      },
+      {
+       "libelle": "Un peu plus",
+       "explication": "Environ 2,5 % du PIB, quelques navires et avions de plus."
+      },
+      {
+       "libelle": "Réduire les dépenses militaires",
+       "explication": "Moins pour l'armement, plus pour les services publics."
+      }
+     ],
+     "positions": {
+      "villepin": 0,
+      "philippe": 0,
+      "dupont-aignan": 1,
+      "le-pen": 1,
+      "roussel": 2,
+      "arthaud": 2
+     },
+     "fiche": {
+      "resume": "Depuis la guerre en Ukraine, la France augmente ses dépenses militaires. Faut-il aller beaucoup plus loin, un peu plus loin, ou réduire ces dépenses au profit d'autres priorités ?",
+      "notions": [
+       {
+        "notion": "Loi de programmation militaire (LPM)",
+        "definition": "La loi qui fixe, pour plusieurs années, le budget et les équipements des armées."
+       },
+       {
+        "notion": "Réservistes",
+        "definition": "Des civils formés qui peuvent être appelés pour renforcer les armées."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "436 Md€",
+        "libelle": "pour les armées sur 2024-2030, après une rallonge de 36 Md€ votée en juin 2026",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/loi-de-programmation-militaire-accord-entre-deputes-et-senateurs-sur-une-rallonge-budgetaire-supplementaire-de-36-milliards-deuros-accordee-aux-armees"
+       },
+       {
+        "valeur": "76,3 Md€",
+        "libelle": "le budget militaire prévu en 2030, soit 2,5 % du PIB",
+        "source": "LCP",
+        "url": "https://lcp.fr/actualites/drones-munitions-algorithmes-avec-36-milliards-de-plus-sur-la-table-les-deputes-se"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Les membres de l'OTAN se sont engagés à consacrer 3,5 % de leur PIB à la défense en 2035.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/loi-de-programmation-militaire-accord-entre-deputes-et-senateurs-sur-une-rallonge-budgetaire-supplementaire-de-36-milliards-deuros-accordee-aux-armees"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-de-referendum",
+     "theme": "democratie",
+     "question": 0,
+     "sujet": "Les référendums",
+     "intitule": "Faut-il plus de référendums ?",
+     "reponses": [
+      {
+       "libelle": "Non, garder les règles actuelles",
+       "explication": "Le référendum reste rare et décidé par le président."
+      },
+      {
+       "libelle": "Oui, décidés par le pouvoir",
+       "explication": "Plus de référendums, sur tout sujet ou à date fixe, à l'initiative du président ou du Parlement."
+      },
+      {
+       "libelle": "Oui, déclenchés par les citoyens",
+       "explication": "Un référendum d'initiative populaire sur pétition, comme en Suisse."
+      },
+      {
+       "libelle": "Oui, un RIC très large",
+       "explication": "Les citoyens peuvent proposer ou abroger des lois, changer la Constitution, voire révoquer des élus."
+      }
+     ],
+     "positions": {
+      "attal": 1,
+      "le-pen": 1,
+      "retailleau": 1,
+      "glucksmann": 2,
+      "lisnard": 2,
+      "villepin": 2,
+      "dupont-aignan": 3,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "Le référendum permet aux citoyens de trancher directement une question. Aujourd'hui, il est rare et décidé par le président. Faut-il en organiser plus, et permettre aux citoyens d'en déclencher eux-mêmes ?",
+      "notions": [
+       {
+        "notion": "Référendum de l'article 11",
+        "definition": "Un référendum sur un projet de loi, organisé à l'initiative du président, dans des domaines limités."
+       },
+       {
+        "notion": "Référendum d'initiative partagée (RIP)",
+        "definition": "Un référendum demandé par des parlementaires et soutenu par une partie des électeurs."
+       },
+       {
+        "notion": "RIC",
+        "definition": "Le référendum d'initiative citoyenne : les citoyens pourraient le déclencher par pétition."
+       }
+      ],
+      "chiffres": [],
+      "faits": [
+       {
+        "texte": "Le 17 juin 2026, le Conseil constitutionnel a rejeté une demande de référendum d'initiative partagée sur la fin de vie, jugeant que les questions éthiques n'entrent pas dans le champ de l'article 11.",
+        "source": "LCP",
+        "url": "https://lcp.fr/actualites/fin-de-vie-le-conseil-constitutionnel-rejette-la-demande-de-referendum-d-initiative"
+       },
+       {
+        "texte": "En novembre 2026, 110 constitutionnalistes ont rappelé qu'on ne peut pas réviser la Constitution par un référendum de l'article 11 sans passer par le Parlement.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11"
+       }
+      ],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-de-proportionnelle",
+     "theme": "democratie",
+     "question": 1,
+     "sujet": "L'élection des députés",
+     "intitule": "Comment élire les députés ?",
+     "reponses": [
+      {
+       "libelle": "Garder le scrutin actuel",
+       "explication": "Un député par circonscription, élu au scrutin majoritaire à deux tours."
+      },
+      {
+       "libelle": "Ajouter une part de proportionnelle",
+       "explication": "Une partie des députés élus à la proportionnelle."
+      },
+      {
+       "libelle": "Passer à la proportionnelle",
+       "explication": "Tous les députés élus à la proportionnelle, par exemple par région."
+      }
+     ],
+     "positions": {
+      "glucksmann": 2,
+      "melenchon": 2
+     },
+     "fiche": {
+      "resume": "Les députés sont élus dans 577 circonscriptions, au scrutin majoritaire à deux tours. Faut-il garder ce mode de scrutin, y ajouter une part de proportionnelle, ou passer entièrement à la proportionnelle ?",
+      "notions": [
+       {
+        "notion": "Scrutin majoritaire à deux tours",
+        "definition": "Dans chaque circonscription, le candidat arrivé en tête au second tour est élu."
+       },
+       {
+        "notion": "Proportionnelle",
+        "definition": "Chaque liste obtient un nombre de sièges proportionnel à son nombre de voix."
+       },
+       {
+        "notion": "Circonscription",
+        "definition": "Le territoire où sont élus un ou plusieurs députés."
+       }
+      ],
+      "chiffres": [],
+      "faits": [],
+      "europe": []
+     }
+    },
+    {
+     "id": "ap-de-constitution",
+     "theme": "democratie",
+     "question": 3,
+     "sujet": "La Constitution",
+     "intitule": "Faut-il changer de Constitution ?",
+     "reponses": [
+      {
+       "libelle": "Non, garder la Ve République",
+       "explication": "Sans grande réforme."
+      },
+      {
+       "libelle": "La réviser par référendum",
+       "explication": "Garder la Ve République, avec une révision importante soumise aux Français."
+      },
+      {
+       "libelle": "La transformer en profondeur",
+       "explication": "Fin du « présidentialisme », République écologique, constituante préparée."
+      },
+      {
+       "libelle": "Passer à une VIe République",
+       "explication": "Une assemblée constituante écrit une nouvelle Constitution, plus parlementaire."
+      }
+     ],
+     "positions": {
+      "villepin": 0,
+      "attal": 1,
+      "retailleau": 1,
+      "le-pen": 1,
+      "lisnard": 1,
+      "dupont-aignan": 1,
+      "glucksmann": 2,
+      "tondelier": 2,
+      "melenchon": 3
+     },
+     "fiche": {
+      "resume": "La Constitution de 1958 fonde la Ve République, avec un président aux pouvoirs importants. Faut-il la garder, la réviser par référendum, la transformer en profondeur, ou passer à une VIe République ?",
+      "notions": [
+       {
+        "notion": "Ve République",
+        "definition": "Le régime politique en place depuis 1958 : un président élu au suffrage universel direct, un gouvernement responsable devant l'Assemblée."
+       },
+       {
+        "notion": "Assemblée constituante",
+        "definition": "Une assemblée élue pour écrire une nouvelle Constitution."
+       },
+       {
+        "notion": "Article 49.3",
+        "definition": "Il permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure le renverse."
+       }
+      ],
+      "chiffres": [
+       {
+        "valeur": "25",
+        "libelle": "révisions de la Constitution depuis 1958",
+        "source": "Vie publique",
+        "url": "https://www.vie-publique.fr/files/medias/L_essentiel_Numero_11_Les_revisions_de_la_Constitution.pdf"
+       }
+      ],
+      "faits": [
+       {
+        "texte": "Depuis 2008, en dehors des budgets, le gouvernement ne peut utiliser le 49.3 que pour un texte par session.",
+        "source": "Vie publique",
+        "url": "https://www.vie-publique.fr/files/medias/L_essentiel_Numero_11_Les_revisions_de_la_Constitution.pdf"
+       },
+       {
+        "texte": "En novembre 2026, 110 constitutionnalistes ont rappelé qu'on ne peut pas réviser la Constitution par un référendum de l'article 11 sans passer par le Parlement.",
+        "source": "Public Sénat",
+        "url": "https://www.publicsenat.fr/actualites/politique/revision-de-la-constitution-110-constitutionnalistes-rappellent-a-marine-le-pen-et-jean-luc-melenchon-quils-ne-pourront-pas-avoir-recours-au-referendum-via-larticle-11"
+       }
+      ],
+      "europe": []
      }
     }
    ]
@@ -69653,7 +73158,7 @@
      "philippe": -1,
      "retailleau": -1,
      "roussel": 1,
-     "tondelier": 2,
+     "tondelier": 1,
      "villepin": -1,
      "zemmour": -1
     }
@@ -69664,11 +73169,10 @@
     "question": 1,
     "affirmation": "Il faut réduire la durée ou le montant des allocations chômage.",
     "positions": {
-     "attal": 2,
+     "attal": 1,
      "melenchon": -2,
      "philippe": 2,
-     "retailleau": 2,
-     "tondelier": -2
+     "retailleau": 2
     }
    },
    {
@@ -69680,7 +73184,7 @@
      "arthaud": -2,
      "attal": 2,
      "dupont-aignan": 2,
-     "lisnard": 1,
+     "lisnard": 2,
      "melenchon": -2,
      "philippe": 2,
      "retailleau": 2,
