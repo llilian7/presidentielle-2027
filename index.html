@@ -977,51 +977,90 @@ abbr.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .cmp-mode .btn[aria-current="page"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow);font-weight:700}
 @media (max-width:520px){.cmp-mode{display:grid;grid-template-columns:1fr 1fr;border-radius:14px}.cmp-mode .btn{white-space:normal;border-radius:11px;justify-content:center;text-align:center;flex-direction:column;gap:0;line-height:1.25;padding:6px 8px}}
 
-.ctx-short{margin:0 0 14px;padding:14px 16px;border-radius:var(--r);background:var(--accent-soft);display:grid;gap:8px}
-.ctx-short-h{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
-.ctx-more{font-weight:700;font-size:.92rem}
-.ctx-short p{margin:0;line-height:1.5}
-.ctx-mini{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
-.ctx-mini li{background:var(--surface);border-radius:var(--r-sm);padding:8px 10px;font-size:.88rem;line-height:1.35}
-.ctx-mini b{font-size:1.05rem;font-variant-numeric:tabular-nums}
-.ctx-mini a{font-size:.78rem;color:var(--muted)}
-.ctx-link{display:inline-flex;align-items:center;gap:6px;font-weight:700;margin-top:6px}
-.main.ctx{display:grid;gap:22px;max-width:980px}
-.ctx-hero h1{margin:4px 0 6px;font-size:clamp(2rem,6vw,2.8rem);line-height:1.05}
-.ctx-hero .muted{margin:8px 0 0;max-width:70ch}
-.ctx-blk h3{font-size:.95rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
-.ctx-toc{padding:14px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
-.ctx-toc ol{margin:0;padding-left:1.3em;display:grid;gap:6px}
-.ctx-tag{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:var(--mark);color:var(--mark-ink);padding:1px 7px;border-radius:999px;vertical-align:1px}
-.ctx-list{display:grid;gap:12px}
-details.ctx-q[open]>summary .chev::before{transform:translateY(2px) rotate(-135deg)}
-.ctx-h2{margin:6px 0 -8px;font-size:1.3rem}
-.ctx-q{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);scroll-margin-top:calc(var(--tb,64px) + 12px)}
-.ctx-q>summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;justify-content:space-between;padding:18px 22px}
+.ctx-line{margin:0 0 14px;display:flex;align-items:baseline;gap:10px;padding:2px 0 2px 12px;border-left:3px solid var(--accent);font-size:.92rem;line-height:1.45}
+.ctx-lab{flex:none;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.ctx-txt{flex:1;min-width:0;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ctx-line a{flex:none;font-weight:700;white-space:nowrap}
+.ctx-link{display:inline-block;font-weight:700;margin-top:6px;font-size:.92rem}
+.main.ctx{display:grid;gap:20px;max-width:900px}
+.ctx-hero h1{margin:2px 0 4px;font-size:clamp(1.9rem,5vw,2.5rem);line-height:1.05}
+.ctx-chapo{margin:0;font-size:1.05rem;color:var(--muted);max-width:62ch;line-height:1.5}
+.ctx-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));row-gap:14px}
+.ctx-fig{display:grid;gap:2px;align-content:start;padding:2px 16px;border-left:1px solid var(--line)}
+.ctx-fig:first-child{border-left:0;padding-left:0}
+.ctx-fig b{font-size:1.45rem;line-height:1.15;font-variant-numeric:tabular-nums}
+.ctx-fig span{font-size:.86rem;line-height:1.35;color:var(--muted)}
+.ctx-fig a{font-size:.72rem;color:var(--muted);margin-top:2px}
+.ctx-who{margin:0;font-size:.93rem;line-height:1.55;color:var(--muted);max-width:75ch}
+.ctx-who b{color:var(--ink)}
+.ctx-src{font-size:.74rem;color:var(--muted)}
+.ctx-h2{margin:8px 0 4px;font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.ctx-list{display:grid;border-top:1px solid var(--line)}
+.ctx-q{border-bottom:1px solid var(--line);scroll-margin-top:calc(var(--tb,64px) + 12px)}
+.ctx-q>summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;justify-content:space-between;padding:14px 0}
 .ctx-q>summary::-webkit-details-marker{display:none}
-.ctx-q h2{margin:4px 0 6px;font-size:1.3rem;line-height:1.2}
-.ctx-q[open] h2{font-size:1.6rem}
-.ctx-bref{margin:0;font-size:1rem;line-height:1.55;color:var(--muted);max-width:70ch}
-.ctx-body{display:grid;gap:18px;padding:4px 22px 22px}
-.ctx-cours{display:grid;gap:12px}
-.ctx-cours h4,.ctx-d h4{margin:0 0 4px;font-size:1.02rem;text-transform:none;letter-spacing:0;color:var(--ink)}
-.ctx-cours p,.ctx-d p{margin:0;line-height:1.55}
-.ctx-cours>div{padding-left:14px;border-left:3px solid var(--line)}
-.ctx-src{font-size:.78rem;color:var(--muted);white-space:normal}
-.ctx-note{margin:-4px 0 10px;font-size:.88rem}
-.ctx-deb{display:grid;gap:12px}
-.ctx-d{padding:14px 16px;border-radius:var(--r);background:var(--sunk)}
-.ctx-d2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
-.ctx-side{display:block;font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px}
-.ctx-opt{margin:0;padding:0;list-style:none;display:grid;gap:8px;counter-reset:o}
-.ctx-opt li{display:grid;gap:2px;padding:10px 14px 10px 44px;position:relative;border:1px solid var(--line);border-radius:var(--r-sm);counter-increment:o}
-.ctx-opt li::before{content:counter(o);position:absolute;left:12px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);font-weight:700;font-size:.8rem;display:grid;place-items:center}
-.ctx-opt span{font-size:.9rem;color:var(--muted)}
-.ctx-end{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px}
-.ctx-srcs summary{cursor:pointer;color:var(--muted);font-size:.9rem}
-.ctx-srcs ul{margin:8px 0 0;padding-left:1.2em;font-size:.86rem;display:grid;gap:4px}
-.later a{text-decoration:none}
-@media (max-width:640px){.tabs a.t-cmp{display:none}.ctx-q>summary{padding:14px}.ctx-body{padding:4px 14px 16px}.ctx-q[open] h2{font-size:1.35rem}.ctx-d2{grid-template-columns:1fr}.ctx-end .btn{width:100%;justify-content:center}}
+.ctx-q>summary .chev{width:30px;height:30px;border:0;background:none}
+details.ctx-q[open]>summary .chev::before{transform:translateY(2px) rotate(-135deg)}
+.ctx-sum{display:grid;gap:2px;min-width:0}
+.ctx-q h2{margin:0;font-size:1.08rem;line-height:1.3}
+.ctx-sub{font-size:.9rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctx-q[open] .ctx-sub{display:none}
+.ctx-body{display:grid;gap:16px;padding:0 0 20px}
+.ctx-tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.ctx-tabs::-webkit-scrollbar{display:none}
+.ctx-tabs button{flex:none;font:inherit;font-size:.9rem;background:none;border:0;border-bottom:2px solid transparent;padding:8px 10px;margin-bottom:-1px;color:var(--muted);cursor:pointer}
+.ctx-tabs button[aria-selected="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--accent)}
+.ctx-pan{display:grid;gap:16px}
+.ctx-pan[hidden]{display:none}
+.ctx-lead{margin:0;font-size:1.02rem;line-height:1.55;max-width:70ch}
+.ctx-gl{margin:0;display:grid;gap:6px;font-size:.92rem;line-height:1.45}
+.ctx-gl div{display:block}
+.ctx-gl dt{display:inline;font-weight:700}
+.ctx-gl dt::after{content:" : "}
+.ctx-gl dd{display:inline;margin:0;color:var(--muted)}
+.ctx-par h4,.ctx-d h4{margin:0 0 4px;font-size:1rem;text-transform:none;letter-spacing:0;color:var(--ink)}
+.ctx-par p,.ctx-d p{margin:0;line-height:1.6;max-width:72ch}
+.ctx-ul{margin:0;padding-left:1.1em;display:grid;gap:10px;line-height:1.55}
+.ctx-note{margin:0;font-size:.86rem;color:var(--muted)}
+.ctx-d2{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.ctx-d2 p{padding:0 16px;border-left:1px solid var(--line)}
+.ctx-d2 p:first-child{padding-left:0;border-left:0}
+.ctx-side{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:2px}
+.ctx-opt{margin:0;padding-left:1.3em;display:grid;gap:8px;line-height:1.45}
+.ctx-opt span{color:var(--muted);font-size:.92rem}
+.ctx-end{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.ctx-srcs summary{cursor:pointer;color:var(--muted);font-size:.88rem}
+.ctx-srcs ul{margin:8px 0 0;padding-left:1.2em;font-size:.84rem;display:grid;gap:4px}
+.ctx-soon{margin:0;font-size:.88rem;color:var(--muted)}
+.ctx-soon span{font-weight:700}
+/* Page Thèmes : réponses des candidats en liste compacte plutôt qu'en grille de cartes */
+.qsec .qbody>.cards{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--line);background:var(--surface);border-radius:var(--r);border:1px solid var(--line);overflow:hidden}
+.qsec .qbody>.cards>.card{border:0;border-radius:0;box-shadow:none;background:transparent;border-bottom:1px solid var(--line)}
+.qsec .qbody>.cards>.card:last-of-type{border-bottom:0}
+.qsec .qbody>.cards>.card:hover{background:var(--sunk)}
+.qsec .qbody>.cards>.card.sel{box-shadow:none;border-bottom-color:transparent}
+.qsec .qbody>.cards>.card.sel::after{display:none}
+.qsec .qbody>.cards>.card.sel .card-btn{background:var(--accent-soft)}
+.qsec .qbody>.cards .card-btn{grid-template-columns:minmax(0,220px) minmax(0,1fr) auto;grid-template-rows:auto;align-items:center;gap:16px;padding:10px 16px;border-radius:0}
+.qsec .qbody>.cards .mono{width:30px;height:30px;font-size:.66rem}
+.qsec .qbody>.cards .who small{font-size:.76rem}
+.qsec .qbody>.cards .rep{font-weight:600;font-size:.95rem;line-height:1.35}
+.qsec .qbody>.cards .card-foot{border-top:0;padding-top:0;flex-wrap:nowrap;justify-content:flex-end;gap:12px}
+.qsec .qbody>.cards .card-foot .score{flex:none}
+.qsec .qbody>.cards .card-foot .score b{white-space:nowrap;font-size:.9rem}
+.qsec .qbody>.cards .card-foot .go{font-size:0;margin-left:0}
+.qsec .qbody>.cards .card-foot .go::after{content:"";display:inline-block;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);margin-left:4px}
+.qsec .qbody>.cards .card.sel .card-foot .go::after{transform:rotate(45deg) translateY(-2px)}
+.qsec .qbody>.cards>.detail{border:0;border-radius:0;border-bottom:1px solid var(--line);margin:0;box-shadow:none}
+.qsec .minis{gap:6px}
+.qsec .cards.cards-mini{display:flex;flex-wrap:wrap;gap:6px}
+.qsec .cards-mini>.card.mini{border-radius:999px;border-style:solid;border-color:var(--line)}
+.qsec .cards-mini>.card.mini .card-btn{padding:4px 12px;border-radius:999px}
+.qsec .cards-mini .mono,.qsec .cards-mini .who small,.qsec .cards-mini .go{display:none}
+.qsec .cards-mini .who b{font-weight:400;font-size:.86rem}
+.qsec .cards-mini>.detail{flex-basis:100%}
+@media (max-width:640px){.qsec .qbody>.cards .card-btn{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"who foot" "rep rep";gap:6px 10px;padding:10px 12px}.qsec .qbody>.cards .card-top{grid-area:who}.qsec .qbody>.cards .rep{grid-area:rep}.qsec .qbody>.cards .card-foot{grid-area:foot}.qsec .qbody>.cards .card-foot .score small{display:none}.qsec .qbody>.cards .card-foot .score b{font-size:.8rem;white-space:normal;display:block;max-width:96px;text-align:right}.qsec .qbody>.cards .card-foot{gap:8px}}
+@media (max-width:640px){.tabs a.t-cmp{display:none}.ctx-figs{grid-template-columns:1fr 1fr}.ctx-fig:nth-child(odd){border-left:0;padding-left:0}.ctx-d2{grid-template-columns:1fr;gap:10px}.ctx-d2 p{padding:0;border:0}.ctx-end .btn{width:100%;justify-content:center}.ctx-line{flex-wrap:wrap;row-gap:4px}.ctx-lab,.ctx-txt{flex-basis:100%}.ctx-tabs{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 32px),transparent);padding-right:24px}}
 </style>
 </head>
 <body>
@@ -2221,7 +2260,7 @@ function themeView(t){
       <nav class="mnav" aria-label="Thèmes">${mnav}</nav>
       <div class="phead"><div><span class="eyebrow">Thème</span><h1>${esc(t.nom)}</h1>
         <p class="muted">${done.length ? `${done.length} question${done.length > 1 ? "s" : ""} comparée${done.length > 1 ? "s" : ""} sur ${t.sa.length}. Ouvrez une question pour voir les réponses, puis une carte pour le détail.` : `Aucune question n'est encore comparée sur ce thème.`}</p>
-        ${t.sa.some((s, k) => ctxFor(t.id, k)) ? `<a class="ctx-link" href="#comprendre-${t.id}">Comprendre le thème : chiffres clés et fiches →</a>` : ""}</div>
+        ${t.sa.some((s, k) => ctxFor(t.id, k)) ? `<a class="ctx-link" href="#comprendre-${t.id}">Comprendre le thème →</a>` : ""}</div>
         ${done.length ? orderToggle() : ""}</div>
       ${done.length ? `<div class="qtools">${pick}<span class="toolbar"><a class="btn" href="#comparer-${t.id}${focusC ? "/" + focusC : ""}">Comparer des candidats →</a><button class="btn" data-allq>${allOpen ? "Tout replier" : "Tout déplier"}</button><button class="btn" data-print title="Imprimer ou enregistrer en PDF, toutes les questions dépliées">Imprimer</button></span></div>` : ""}
       ${fxSummaryHTML(t, t.sa.map((s, k) => k))}
@@ -2979,44 +3018,45 @@ function ctxFor(tid, k){
   return {q, f: q.f, chiffres: [...q.f.chiffres, ...(P.chiffres_plus || [])], cours: P.cours || [], debat: P.debat || []};
 }
 const ctxSrc = (n, u) => n ? ` <a class="ctx-src" href="${esc(u)}" target="_blank" rel="noopener">Source : ${esc(n)}</a>` : "";
-// Version courte, dans la question dépliée de la page Thèmes
+// Version courte, dans la question dépliée de la page Thèmes : une ligne discrète
 function ctxShortHTML(t, k){
   const C = ctxFor(t.id, k); if (!C) return "";
-  return `<aside class="ctx-short" aria-label="Le contexte en bref">
-    <span class="eyebrow">Le contexte en bref</span>
-    <p>${esc(C.f.bref)}</p>
-    <ul class="ctx-mini">${C.chiffres.slice(0, 2).map(c => `<li><b>${esc(c[0])}</b> <span>${esc(c[1])}</span> <a href="${esc(c[3])}" target="_blank" rel="noopener" title="Source : ${esc(c[2])}">source</a></li>`).join("")}</ul>
-    <a class="ctx-more" href="#comprendre-${t.id}-${k}">Lire la fiche complète : notions, chiffres, débats →</a>
-  </aside>`;
+  return `<p class="ctx-line"><span class="ctx-lab">Contexte</span><span class="ctx-txt">${esc(C.f.bref)}</span><a href="#comprendre-${t.id}-${k}">Lire la fiche →</a></p>`;
 }
 function ctxSide(t){
   return `<nav class="side" aria-label="Comprendre"><p class="side-h">Comprendre</p><ul>${THEMES.map(x => { const n = x.sa.filter((s, k) => ctxFor(x.id, k)).length;
-    return `<li><a href="#comprendre-${x.id}"${x===t?' aria-current="page"':""}><span>${esc(x.nom)}</span><span class="n${n?" has":""}">${n}/${x.sa.length}</span></a>
-      ${x===t ? `<ul class="sub">${x.sa.map((s, k) => ctxFor(x.id, k) ? `<li><a href="#comprendre-${x.id}-${k}">${esc(COURT[x.id]?.[k] || saShort(s))}</a></li>` : "").join("")}</ul>` : ""}</li>`; }).join("")}</ul></nav>`;
+    return `<li><a href="#comprendre-${x.id}"${x===t?' aria-current="page"':""}><span>${esc(x.nom)}</span><span class="n${n?" has":""}">${n}/${x.sa.length}</span></a></li>`; }).join("")}</ul></nav>`;
 }
+const ctxFigs = (L) => `<div class="ctx-figs">${L.map(c => `<div class="ctx-fig"><b>${esc(c[0])}</b><span>${esc(c[1])}</span><a href="${esc(c[3])}" target="_blank" rel="noopener" title="Source : ${esc(c[2])}">${esc(c[2])}</a></div>`).join("")}</div>`;
 function ctxFicheHTML(t, k, open){
   const C = ctxFor(t.id, k), F = C.f;
-  const fig = (c) => `<div class="qti-fig"><b>${esc(c[0])}</b><span>${esc(c[1])}</span><a href="${esc(c[3])}" target="_blank" rel="noopener">Source : ${esc(c[2])}</a></div>`;
   const nCand = CANDIDATS.filter(c => { const p = POSITIONS[c.id]?.[t.id]?.[k]; return p && !isUnk(p) && !isOld(p); }).length;
   const srcs = [...C.chiffres.map(c => [c[2], c[3]]), ...F.faits.map(f => [f[1], f[2]]), ...F.europe.map(f => [f[1], f[2]]), ...C.cours.filter(c => c[2]).map(c => [c[2], c[3]]), ...C.debat.flatMap(d => [[d[2], d[3]], [d[5], d[6]]])]
     .filter((x, i, A) => A.findIndex(y => y[1] === x[1]) === i);
+  const faits = [...F.faits, ...F.europe.map(e => [e[0], e[1], e[2], 1])];
+  const tabs = [
+    ["essentiel", "L'essentiel", `<p class="ctx-lead">${esc(F.bref)}</p>${ctxFigs(C.chiffres)}
+      <dl class="ctx-gl">${F.notions.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>`],
+    C.cours.length && ["cours", "Comment ça marche", C.cours.map(([h, x, n, u]) => `<div class="ctx-par"><h4>${esc(h)}</h4><p>${esc(x)}${ctxSrc(n, u)}</p></div>`).join("")],
+    faits.length && ["faits", "Où en est-on", `<ul class="ctx-ul">${faits.map(f => `<li>${f[3] ? `<b>En Europe : </b>` : ""}${esc(f[0])}${ctxSrc(f[1], f[2])}</li>`).join("")}</ul>`],
+    C.debat.length && ["debat", "Ce qui fait débat", `<p class="ctx-note">Les faits mis en avant de part et d'autre, avec leur source. Le site ne tranche pas.</p>${C.debat.map(d => `<div class="ctx-d"><h4>${esc(d[0])}</h4><div class="ctx-d2"><p><span class="ctx-side">D'un côté</span>${esc(d[1])}${ctxSrc(d[2], d[3])}</p><p><span class="ctx-side">De l'autre</span>${esc(d[4])}${ctxSrc(d[5], d[6])}</p></div></div>`).join("")}`],
+    ["options", "Les options", `<p class="ctx-note">Les grandes réponses possibles. Les positions des candidats sont sur la page de la question.</p><ol class="ctx-opt">${C.q.o.map(([l, d]) => `<li><b>${esc(l)}</b> <span>${esc(d)}</span></li>`).join("")}</ol>`],
+  ].filter(Boolean);
   return `<details class="ctx-q" id="c-${k}"${open ? " open" : ""}>
-    <summary><span class="qsum-t"><span class="eyebrow">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}${CONTEXTE_PLUS[t.id]?.[k] ? ` <span class="ctx-tag">fiche complète</span>` : ""}</span>
-    <h2 id="ch-${k}">${esc(C.q.s)}</h2>
-    <p class="ctx-bref">${esc(F.bref)}</p></span><span class="chev" aria-hidden="true"></span></summary><div class="ctx-body">
-    <div class="ctx-blk"><h3>Les notions</h3><dl class="qti-not">${F.notions.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl></div>
-    <div class="ctx-blk"><h3>Les chiffres</h3><div class="qti-figs">${C.chiffres.map(fig).join("")}</div></div>
-    ${C.cours.length ? `<div class="ctx-blk"><h3>Comment ça marche</h3><div class="ctx-cours">${C.cours.map(([h, x, n, u]) => `<div><h4>${esc(h)}</h4><p>${esc(x)}${ctxSrc(n, u)}</p></div>`).join("")}</div></div>` : ""}
-    ${F.faits.length ? `<div class="ctx-blk"><h3>Où en est-on aujourd'hui ?</h3><ul class="qfi-f">${F.faits.map(f => `<li>${esc(f[0])}${ctxSrc(f[1], f[2])}</li>`).join("")}</ul></div>` : ""}
-    ${C.debat.length ? `<div class="ctx-blk"><h3>Ce qui fait débat</h3><p class="muted ctx-note">Pour chaque sujet, les faits mis en avant de part et d'autre, avec leur source. Le site ne tranche pas.</p>
-      <div class="ctx-deb">${C.debat.map(d => `<div class="ctx-d"><h4>${esc(d[0])}</h4><div class="ctx-d2"><div><span class="ctx-side">D'un côté</span><p>${esc(d[1])}${ctxSrc(d[2], d[3])}</p></div><div><span class="ctx-side">De l'autre</span><p>${esc(d[4])}${ctxSrc(d[5], d[6])}</p></div></div></div>`).join("")}</div></div>` : ""}
-    ${F.europe.length ? `<div class="ctx-blk"><h3>Et chez nos voisins ?</h3><ul class="qfi-f">${F.europe.map(f => `<li>${esc(f[0])}${ctxSrc(f[1], f[2])}</li>`).join("")}</ul></div>` : ""}
-    <div class="ctx-blk"><h3>Les options sur la table</h3><p class="muted ctx-note">Les grandes réponses possibles, de l'une à l'autre. Les positions des candidats sont sur la page de la question.</p>
-      <ol class="ctx-opt">${C.q.o.map(([l, d]) => `<li><b>${esc(l)}</b><span>${esc(d)}</span></li>`).join("")}</ol></div>
-    <div class="ctx-end"><a class="btn primary" href="#theme-${t.id}-${k}">Voir ce que répondent les candidats (${nCand}) →</a>
-      <details class="ctx-srcs"><summary>Toutes les sources (${srcs.length})</summary><ul>${srcs.map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul></details></div>
-  </div></details>`;
+    <summary><span class="ctx-sum"><h2 id="ch-${k}">${esc(C.q.s)}</h2><span class="ctx-sub">${esc(F.bref)}</span></span><span class="chev" aria-hidden="true"></span></summary>
+    <div class="ctx-body">
+      <div class="ctx-tabs" role="tablist">${tabs.map(([id, l], x) => `<button role="tab" type="button" data-ctxtab="${id}" aria-selected="${x ? "false" : "true"}">${l}</button>`).join("")}</div>
+      ${tabs.map(([id, l, h], x) => `<div class="ctx-pan" role="tabpanel" data-ctxpan="${id}"${x ? " hidden" : ""}>${h}</div>`).join("")}
+      <div class="ctx-end"><a class="btn primary" href="#theme-${t.id}-${k}">Ce que répondent les candidats (${nCand}) →</a>
+        <details class="ctx-srcs"><summary>Sources (${srcs.length})</summary><ul>${srcs.map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul></details></div>
+    </div></details>`;
 }
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-ctxtab]"); if (!b) return;
+  const q = b.closest(".ctx-q"), id = b.dataset.ctxtab;
+  q.querySelectorAll("[data-ctxtab]").forEach(x => x.setAttribute("aria-selected", x === b ? "true" : "false"));
+  q.querySelectorAll("[data-ctxpan]").forEach(p => p.hidden = p.dataset.ctxpan !== id);
+});
 function comprendreView(t, ko){
   const P = PARCOURS[t.id], ks = t.sa.map((s, k) => k), withF = ks.filter(k => ctxFor(t.id, k)), sans = ks.filter(k => !ctxFor(t.id, k));
   const mnav = THEMES.map(x => `<a class="chip${x===t?" on":""}" href="#comprendre-${x.id}">${esc(x.nom)}</a>`).join("");
@@ -3024,14 +3064,12 @@ function comprendreView(t, ko){
   <div class="shell">${ctxSide(t)}
     <main class="main ctx" id="contenu" tabindex="-1">
       <nav class="mnav" aria-label="Thèmes">${mnav}</nav>
-      <div class="ctx-hero"><span class="eyebrow">Comprendre · avant de comparer</span><h1>${esc(t.nom)}</h1>
-        ${P ? `<p class="qti-chapo">${esc(P.chapo)}</p>` : ""}
-        <p class="muted">Les notions, les chiffres et la situation actuelle, question par question, à partir de sources publiques. Rien ici ne dépend d'un candidat.</p></div>
-      ${P ? `<section class="ctx-blk"><h3>Les chiffres clés du thème</h3><div class="qti-figs">${P.chiffres.map(c => `<div class="qti-fig"><b>${esc(c[0])}</b><span>${esc(c[1])}</span><a href="${esc(c[3])}" target="_blank" rel="noopener">Source : ${esc(c[2])}</a></div>`).join("")}</div></section>
-      <section class="ctx-blk qti-tech"><h3>${esc(P.tech[0])}</h3><p>${esc(P.tech[1])} <a href="${esc(P.tech[3])}" target="_blank" rel="noopener">Source : ${esc(P.tech[2])}</a></p></section>` : ""}
-      <h2 class="ctx-h2">Les fiches, question par question</h2>
-      <div class="ctx-list">${withF.map(k => ctxFicheHTML(t, k, k === ko)).join("")}</div>
-      ${sans.length ? `<section class="hsec"><h2>Fiches en préparation</h2><div class="later">${sans.map(k => `<a href="#theme-${t.id}-${k}">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}</a>`).join("")}</div></section>` : ""}
+      <header class="ctx-hero"><span class="eyebrow">Comprendre</span><h1>${esc(t.nom)}</h1>
+        ${P ? `<p class="ctx-chapo">${esc(P.chapo)}</p>` : ""}</header>
+      ${P ? `${ctxFigs(P.chiffres)}
+      <p class="ctx-who"><b>${esc(P.tech[0])}</b> ${esc(P.tech[1])}${ctxSrc(P.tech[2], P.tech[3])}</p>` : ""}
+      <section class="ctx-list" aria-label="Les fiches"><h2 class="ctx-h2">Question par question</h2>${withF.map(k => ctxFicheHTML(t, k, k === ko)).join("")}</section>
+      ${sans.length ? `<p class="ctx-soon"><span>Fiches en préparation :</span> ${sans.map(k => esc(COURT[t.id]?.[k] || saShort(t.sa[k]))).join(" · ")}</p>` : ""}
     </main></div>
   ${footer()}`;
 }

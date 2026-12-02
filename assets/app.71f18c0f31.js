@@ -1190,7 +1190,7 @@ function themeView(t){
       <nav class="mnav" aria-label="Thèmes">${mnav}</nav>
       <div class="phead"><div><span class="eyebrow">Thème</span><h1>${esc(t.nom)}</h1>
         <p class="muted">${done.length ? `${done.length} question${done.length > 1 ? "s" : ""} comparée${done.length > 1 ? "s" : ""} sur ${t.sa.length}. Ouvrez une question pour voir les réponses, puis une carte pour le détail.` : `Aucune question n'est encore comparée sur ce thème.`}</p>
-        ${t.sa.some((s, k) => ctxFor(t.id, k)) ? `<a class="ctx-link" href="#comprendre-${t.id}">Comprendre le thème : chiffres clés et fiches →</a>` : ""}</div>
+        ${t.sa.some((s, k) => ctxFor(t.id, k)) ? `<a class="ctx-link" href="#comprendre-${t.id}">Comprendre le thème →</a>` : ""}</div>
         ${done.length ? orderToggle() : ""}</div>
       ${done.length ? `<div class="qtools">${pick}<span class="toolbar"><a class="btn" href="#comparer-${t.id}${focusC ? "/" + focusC : ""}">Comparer des candidats →</a><button class="btn" data-allq>${allOpen ? "Tout replier" : "Tout déplier"}</button><button class="btn" data-print title="Imprimer ou enregistrer en PDF, toutes les questions dépliées">Imprimer</button></span></div>` : ""}
       ${fxSummaryHTML(t, t.sa.map((s, k) => k))}
@@ -1948,44 +1948,45 @@ function ctxFor(tid, k){
   return {q, f: q.f, chiffres: [...q.f.chiffres, ...(P.chiffres_plus || [])], cours: P.cours || [], debat: P.debat || []};
 }
 const ctxSrc = (n, u) => n ? ` <a class="ctx-src" href="${esc(u)}" target="_blank" rel="noopener">Source : ${esc(n)}</a>` : "";
-// Version courte, dans la question dépliée de la page Thèmes
+// Version courte, dans la question dépliée de la page Thèmes : une ligne discrète
 function ctxShortHTML(t, k){
   const C = ctxFor(t.id, k); if (!C) return "";
-  return `<aside class="ctx-short" aria-label="Le contexte en bref">
-    <span class="eyebrow">Le contexte en bref</span>
-    <p>${esc(C.f.bref)}</p>
-    <ul class="ctx-mini">${C.chiffres.slice(0, 2).map(c => `<li><b>${esc(c[0])}</b> <span>${esc(c[1])}</span> <a href="${esc(c[3])}" target="_blank" rel="noopener" title="Source : ${esc(c[2])}">source</a></li>`).join("")}</ul>
-    <a class="ctx-more" href="#comprendre-${t.id}-${k}">Lire la fiche complète : notions, chiffres, débats →</a>
-  </aside>`;
+  return `<p class="ctx-line"><span class="ctx-lab">Contexte</span><span class="ctx-txt">${esc(C.f.bref)}</span><a href="#comprendre-${t.id}-${k}">Lire la fiche →</a></p>`;
 }
 function ctxSide(t){
   return `<nav class="side" aria-label="Comprendre"><p class="side-h">Comprendre</p><ul>${THEMES.map(x => { const n = x.sa.filter((s, k) => ctxFor(x.id, k)).length;
-    return `<li><a href="#comprendre-${x.id}"${x===t?' aria-current="page"':""}><span>${esc(x.nom)}</span><span class="n${n?" has":""}">${n}/${x.sa.length}</span></a>
-      ${x===t ? `<ul class="sub">${x.sa.map((s, k) => ctxFor(x.id, k) ? `<li><a href="#comprendre-${x.id}-${k}">${esc(COURT[x.id]?.[k] || saShort(s))}</a></li>` : "").join("")}</ul>` : ""}</li>`; }).join("")}</ul></nav>`;
+    return `<li><a href="#comprendre-${x.id}"${x===t?' aria-current="page"':""}><span>${esc(x.nom)}</span><span class="n${n?" has":""}">${n}/${x.sa.length}</span></a></li>`; }).join("")}</ul></nav>`;
 }
+const ctxFigs = (L) => `<div class="ctx-figs">${L.map(c => `<div class="ctx-fig"><b>${esc(c[0])}</b><span>${esc(c[1])}</span><a href="${esc(c[3])}" target="_blank" rel="noopener" title="Source : ${esc(c[2])}">${esc(c[2])}</a></div>`).join("")}</div>`;
 function ctxFicheHTML(t, k, open){
   const C = ctxFor(t.id, k), F = C.f;
-  const fig = (c) => `<div class="qti-fig"><b>${esc(c[0])}</b><span>${esc(c[1])}</span><a href="${esc(c[3])}" target="_blank" rel="noopener">Source : ${esc(c[2])}</a></div>`;
   const nCand = CANDIDATS.filter(c => { const p = POSITIONS[c.id]?.[t.id]?.[k]; return p && !isUnk(p) && !isOld(p); }).length;
   const srcs = [...C.chiffres.map(c => [c[2], c[3]]), ...F.faits.map(f => [f[1], f[2]]), ...F.europe.map(f => [f[1], f[2]]), ...C.cours.filter(c => c[2]).map(c => [c[2], c[3]]), ...C.debat.flatMap(d => [[d[2], d[3]], [d[5], d[6]]])]
     .filter((x, i, A) => A.findIndex(y => y[1] === x[1]) === i);
+  const faits = [...F.faits, ...F.europe.map(e => [e[0], e[1], e[2], 1])];
+  const tabs = [
+    ["essentiel", "L'essentiel", `<p class="ctx-lead">${esc(F.bref)}</p>${ctxFigs(C.chiffres)}
+      <dl class="ctx-gl">${F.notions.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>`],
+    C.cours.length && ["cours", "Comment ça marche", C.cours.map(([h, x, n, u]) => `<div class="ctx-par"><h4>${esc(h)}</h4><p>${esc(x)}${ctxSrc(n, u)}</p></div>`).join("")],
+    faits.length && ["faits", "Où en est-on", `<ul class="ctx-ul">${faits.map(f => `<li>${f[3] ? `<b>En Europe : </b>` : ""}${esc(f[0])}${ctxSrc(f[1], f[2])}</li>`).join("")}</ul>`],
+    C.debat.length && ["debat", "Ce qui fait débat", `<p class="ctx-note">Les faits mis en avant de part et d'autre, avec leur source. Le site ne tranche pas.</p>${C.debat.map(d => `<div class="ctx-d"><h4>${esc(d[0])}</h4><div class="ctx-d2"><p><span class="ctx-side">D'un côté</span>${esc(d[1])}${ctxSrc(d[2], d[3])}</p><p><span class="ctx-side">De l'autre</span>${esc(d[4])}${ctxSrc(d[5], d[6])}</p></div></div>`).join("")}`],
+    ["options", "Les options", `<p class="ctx-note">Les grandes réponses possibles. Les positions des candidats sont sur la page de la question.</p><ol class="ctx-opt">${C.q.o.map(([l, d]) => `<li><b>${esc(l)}</b> <span>${esc(d)}</span></li>`).join("")}</ol>`],
+  ].filter(Boolean);
   return `<details class="ctx-q" id="c-${k}"${open ? " open" : ""}>
-    <summary><span class="qsum-t"><span class="eyebrow">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}${CONTEXTE_PLUS[t.id]?.[k] ? ` <span class="ctx-tag">fiche complète</span>` : ""}</span>
-    <h2 id="ch-${k}">${esc(C.q.s)}</h2>
-    <p class="ctx-bref">${esc(F.bref)}</p></span><span class="chev" aria-hidden="true"></span></summary><div class="ctx-body">
-    <div class="ctx-blk"><h3>Les notions</h3><dl class="qti-not">${F.notions.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl></div>
-    <div class="ctx-blk"><h3>Les chiffres</h3><div class="qti-figs">${C.chiffres.map(fig).join("")}</div></div>
-    ${C.cours.length ? `<div class="ctx-blk"><h3>Comment ça marche</h3><div class="ctx-cours">${C.cours.map(([h, x, n, u]) => `<div><h4>${esc(h)}</h4><p>${esc(x)}${ctxSrc(n, u)}</p></div>`).join("")}</div></div>` : ""}
-    ${F.faits.length ? `<div class="ctx-blk"><h3>Où en est-on aujourd'hui ?</h3><ul class="qfi-f">${F.faits.map(f => `<li>${esc(f[0])}${ctxSrc(f[1], f[2])}</li>`).join("")}</ul></div>` : ""}
-    ${C.debat.length ? `<div class="ctx-blk"><h3>Ce qui fait débat</h3><p class="muted ctx-note">Pour chaque sujet, les faits mis en avant de part et d'autre, avec leur source. Le site ne tranche pas.</p>
-      <div class="ctx-deb">${C.debat.map(d => `<div class="ctx-d"><h4>${esc(d[0])}</h4><div class="ctx-d2"><div><span class="ctx-side">D'un côté</span><p>${esc(d[1])}${ctxSrc(d[2], d[3])}</p></div><div><span class="ctx-side">De l'autre</span><p>${esc(d[4])}${ctxSrc(d[5], d[6])}</p></div></div></div>`).join("")}</div></div>` : ""}
-    ${F.europe.length ? `<div class="ctx-blk"><h3>Et chez nos voisins ?</h3><ul class="qfi-f">${F.europe.map(f => `<li>${esc(f[0])}${ctxSrc(f[1], f[2])}</li>`).join("")}</ul></div>` : ""}
-    <div class="ctx-blk"><h3>Les options sur la table</h3><p class="muted ctx-note">Les grandes réponses possibles, de l'une à l'autre. Les positions des candidats sont sur la page de la question.</p>
-      <ol class="ctx-opt">${C.q.o.map(([l, d]) => `<li><b>${esc(l)}</b><span>${esc(d)}</span></li>`).join("")}</ol></div>
-    <div class="ctx-end"><a class="btn primary" href="#theme-${t.id}-${k}">Voir ce que répondent les candidats (${nCand}) →</a>
-      <details class="ctx-srcs"><summary>Toutes les sources (${srcs.length})</summary><ul>${srcs.map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul></details></div>
-  </div></details>`;
+    <summary><span class="ctx-sum"><h2 id="ch-${k}">${esc(C.q.s)}</h2><span class="ctx-sub">${esc(F.bref)}</span></span><span class="chev" aria-hidden="true"></span></summary>
+    <div class="ctx-body">
+      <div class="ctx-tabs" role="tablist">${tabs.map(([id, l], x) => `<button role="tab" type="button" data-ctxtab="${id}" aria-selected="${x ? "false" : "true"}">${l}</button>`).join("")}</div>
+      ${tabs.map(([id, l, h], x) => `<div class="ctx-pan" role="tabpanel" data-ctxpan="${id}"${x ? " hidden" : ""}>${h}</div>`).join("")}
+      <div class="ctx-end"><a class="btn primary" href="#theme-${t.id}-${k}">Ce que répondent les candidats (${nCand}) →</a>
+        <details class="ctx-srcs"><summary>Sources (${srcs.length})</summary><ul>${srcs.map(([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("")}</ul></details></div>
+    </div></details>`;
 }
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-ctxtab]"); if (!b) return;
+  const q = b.closest(".ctx-q"), id = b.dataset.ctxtab;
+  q.querySelectorAll("[data-ctxtab]").forEach(x => x.setAttribute("aria-selected", x === b ? "true" : "false"));
+  q.querySelectorAll("[data-ctxpan]").forEach(p => p.hidden = p.dataset.ctxpan !== id);
+});
 function comprendreView(t, ko){
   const P = PARCOURS[t.id], ks = t.sa.map((s, k) => k), withF = ks.filter(k => ctxFor(t.id, k)), sans = ks.filter(k => !ctxFor(t.id, k));
   const mnav = THEMES.map(x => `<a class="chip${x===t?" on":""}" href="#comprendre-${x.id}">${esc(x.nom)}</a>`).join("");
@@ -1993,14 +1994,12 @@ function comprendreView(t, ko){
   <div class="shell">${ctxSide(t)}
     <main class="main ctx" id="contenu" tabindex="-1">
       <nav class="mnav" aria-label="Thèmes">${mnav}</nav>
-      <div class="ctx-hero"><span class="eyebrow">Comprendre · avant de comparer</span><h1>${esc(t.nom)}</h1>
-        ${P ? `<p class="qti-chapo">${esc(P.chapo)}</p>` : ""}
-        <p class="muted">Les notions, les chiffres et la situation actuelle, question par question, à partir de sources publiques. Rien ici ne dépend d'un candidat.</p></div>
-      ${P ? `<section class="ctx-blk"><h3>Les chiffres clés du thème</h3><div class="qti-figs">${P.chiffres.map(c => `<div class="qti-fig"><b>${esc(c[0])}</b><span>${esc(c[1])}</span><a href="${esc(c[3])}" target="_blank" rel="noopener">Source : ${esc(c[2])}</a></div>`).join("")}</div></section>
-      <section class="ctx-blk qti-tech"><h3>${esc(P.tech[0])}</h3><p>${esc(P.tech[1])} <a href="${esc(P.tech[3])}" target="_blank" rel="noopener">Source : ${esc(P.tech[2])}</a></p></section>` : ""}
-      <h2 class="ctx-h2">Les fiches, question par question</h2>
-      <div class="ctx-list">${withF.map(k => ctxFicheHTML(t, k, k === ko)).join("")}</div>
-      ${sans.length ? `<section class="hsec"><h2>Fiches en préparation</h2><div class="later">${sans.map(k => `<a href="#theme-${t.id}-${k}">${esc(COURT[t.id]?.[k] || saShort(t.sa[k]))}</a>`).join("")}</div></section>` : ""}
+      <header class="ctx-hero"><span class="eyebrow">Comprendre</span><h1>${esc(t.nom)}</h1>
+        ${P ? `<p class="ctx-chapo">${esc(P.chapo)}</p>` : ""}</header>
+      ${P ? `${ctxFigs(P.chiffres)}
+      <p class="ctx-who"><b>${esc(P.tech[0])}</b> ${esc(P.tech[1])}${ctxSrc(P.tech[2], P.tech[3])}</p>` : ""}
+      <section class="ctx-list" aria-label="Les fiches"><h2 class="ctx-h2">Question par question</h2>${withF.map(k => ctxFicheHTML(t, k, k === ko)).join("")}</section>
+      ${sans.length ? `<p class="ctx-soon"><span>Fiches en préparation :</span> ${sans.map(k => esc(COURT[t.id]?.[k] || saShort(t.sa[k]))).join(" · ")}</p>` : ""}
     </main></div>
   ${footer()}`;
 }
