@@ -68087,9 +68087,7 @@
      "tondelier": 1,
      "le-pen": 2,
      "dupont-aignan": 3,
-     "zemmour": 3,
-     "melenchon": 2,
-     "roussel": 2.5
+     "zemmour": 3
     }
    },
    {
@@ -68154,8 +68152,7 @@
      "villepin": 1,
      "dupont-aignan": 2,
      "roussel": 3,
-     "arthaud": 3,
-     "melenchon": 2
+     "arthaud": 3
     }
    },
    {
@@ -72634,9 +72631,7 @@
       "tondelier": 1,
       "le-pen": 2,
       "dupont-aignan": 3,
-      "zemmour": 3,
-      "melenchon": 2,
-      "roussel": 2.5
+      "zemmour": 3
      },
      "fiche": {
       "resume": "Depuis l'invasion russe de 2022, la France aide l'Ukraine financièrement et militairement. Faut-il renforcer cette aide, la maintenir, la réduire, ou l'arrêter pour privilégier la négociation ?",
@@ -72806,8 +72801,7 @@
       "villepin": 1,
       "dupont-aignan": 2,
       "roussel": 3,
-      "arthaud": 3,
-      "melenchon": 2
+      "arthaud": 3
      },
      "fiche": {
       "resume": "Depuis la guerre en Ukraine, la France augmente ses dépenses militaires. Faut-il aller beaucoup plus loin, un peu plus loin, ou réduire ces dépenses au profit d'autres priorités ?",
