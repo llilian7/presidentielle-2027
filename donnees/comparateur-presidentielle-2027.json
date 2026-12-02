@@ -66623,7 +66623,7 @@
      "philippe": 0,
      "glucksmann": 1,
      "tondelier": 1,
-     "attal": 1.5,
+     "attal": 1,
      "le-pen": 2,
      "dupont-aignan": 2,
      "retailleau": 2,
@@ -66986,7 +66986,7 @@
      },
      {
       "libelle": "Plus d'âge légal : partir selon ses années de cotisation",
-      "explication": "Chacun choisit, avec une pension réduite s'il part tôt et augmentée s'il part tard (système à points)."
+      "explication": "Pas d'âge minimum commun : chacun choisit, avec une pension réduite s'il part tôt et augmentée s'il part tard (système à points). Ce n'est pas un âge entre 65 et 64 ans : pour le calcul, cette réponse est simplement rangée entre « plus tard » et « garder la réforme »."
      },
      {
       "libelle": "Garder la réforme de 2023",
@@ -67189,7 +67189,7 @@
      },
      {
       "libelle": "Former un peu plus",
-      "explication": "Environ 14 000 médecins formés par an, et des assistants médicaux et infirmiers en plus."
+      "explication": "Tenir l'objectif prévu de 16 000 places en deuxième année de médecine en 2027, et des assistants médicaux et infirmiers en plus."
      },
      {
       "libelle": "Former beaucoup plus",
@@ -67676,7 +67676,6 @@
     ],
     "positions": {
      "lisnard": 0,
-     "le-pen": 0,
      "dupont-aignan": 0,
      "philippe": 1,
      "retailleau": 1,
@@ -67733,7 +67732,7 @@
      },
      {
       "libelle": "Le garder sans automaticité",
-      "explication": "La nationalité n'est plus jamais automatique ; le droit du sol est suspendu à Mayotte."
+      "explication": "La nationalité n'est plus jamais automatique."
      },
      {
       "libelle": "Garder les règles actuelles",
@@ -68088,7 +68087,9 @@
      "tondelier": 1,
      "le-pen": 2,
      "dupont-aignan": 3,
-     "zemmour": 3
+     "zemmour": 3,
+     "melenchon": 2,
+     "roussel": 2.5
     }
    },
    {
@@ -68153,7 +68154,8 @@
      "villepin": 1,
      "dupont-aignan": 2,
      "roussel": 3,
-     "arthaud": 3
+     "arthaud": 3,
+     "melenchon": 2
     }
    },
    {
@@ -68521,8 +68523,8 @@
       {
        "valeur": "41 %",
        "libelle": "des voitures neuves vendues en octobre 2026 sont électriques",
-       "source": "Yopcar",
-       "url": "https://yopcar.fr/auto-9360-marche-automobile-doctobre-2026-lelectrique-depasse-41-des-voitures-neuves-dacia-decroche"
+       "source": "AAA Data, via Motor1",
+       "url": "https://fr.motor1.com/news/814353/voiture-electrique-41-pour-cent-ventes-france-octobre-2026/"
       },
       {
        "valeur": "44 %",
@@ -69210,7 +69212,7 @@
       "philippe": 0,
       "glucksmann": 1,
       "tondelier": 1,
-      "attal": 1.5,
+      "attal": 1,
       "le-pen": 2,
       "dupont-aignan": 2,
       "retailleau": 2,
@@ -70319,7 +70321,7 @@
       },
       {
        "libelle": "Plus d'âge légal : partir selon ses années de cotisation",
-       "explication": "Chacun choisit, avec une pension réduite s'il part tôt et augmentée s'il part tard (système à points)."
+       "explication": "Pas d'âge minimum commun : chacun choisit, avec une pension réduite s'il part tôt et augmentée s'il part tard (système à points). Ce n'est pas un âge entre 65 et 64 ans : pour le calcul, cette réponse est simplement rangée entre « plus tard » et « garder la réforme »."
       },
       {
        "libelle": "Garder la réforme de 2023",
@@ -70764,7 +70766,7 @@
       },
       {
        "libelle": "Former un peu plus",
-       "explication": "Environ 14 000 médecins formés par an, et des assistants médicaux et infirmiers en plus."
+       "explication": "Tenir l'objectif prévu de 16 000 places en deuxième année de médecine en 2027, et des assistants médicaux et infirmiers en plus."
       },
       {
        "libelle": "Former beaucoup plus",
@@ -71450,8 +71452,8 @@
        {
         "valeur": "41 %",
         "libelle": "des voitures neuves vendues en octobre 2026 sont électriques (32 % depuis janvier)",
-        "source": "Yopcar",
-        "url": "https://yopcar.fr/auto-9360-marche-automobile-doctobre-2026-lelectrique-depasse-41-des-voitures-neuves-dacia-decroche"
+        "source": "AAA Data, via Motor1",
+        "url": "https://fr.motor1.com/news/814353/voiture-electrique-41-pour-cent-ventes-france-octobre-2026/"
        }
       ],
       "faits": [
@@ -71850,7 +71852,6 @@
      ],
      "positions": {
       "lisnard": 0,
-      "le-pen": 0,
       "dupont-aignan": 0,
       "philippe": 1,
       "retailleau": 1,
@@ -71969,7 +71970,7 @@
       },
       {
        "libelle": "Le garder sans automaticité",
-       "explication": "La nationalité n'est plus jamais automatique ; le droit du sol est suspendu à Mayotte."
+       "explication": "La nationalité n'est plus jamais automatique."
       },
       {
        "libelle": "Garder les règles actuelles",
@@ -72633,7 +72634,9 @@
       "tondelier": 1,
       "le-pen": 2,
       "dupont-aignan": 3,
-      "zemmour": 3
+      "zemmour": 3,
+      "melenchon": 2,
+      "roussel": 2.5
      },
      "fiche": {
       "resume": "Depuis l'invasion russe de 2022, la France aide l'Ukraine financièrement et militairement. Faut-il renforcer cette aide, la maintenir, la réduire, ou l'arrêter pour privilégier la négociation ?",
@@ -72803,7 +72806,8 @@
       "villepin": 1,
       "dupont-aignan": 2,
       "roussel": 3,
-      "arthaud": 3
+      "arthaud": 3,
+      "melenchon": 2
      },
      "fiche": {
       "resume": "Depuis la guerre en Ukraine, la France augmente ses dépenses militaires. Faut-il aller beaucoup plus loin, un peu plus loin, ou réduire ces dépenses au profit d'autres priorités ?",
