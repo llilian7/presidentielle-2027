@@ -775,6 +775,11 @@ a.qhub-t:hover{border-color:var(--accent)}
 .qgrp-0{border-bottom-color:var(--accent)}
 .qprio{grid-column:1/-1;font-size:.8rem;color:var(--muted);margin-top:-4px}
 .qfewc{margin:-6px 0 0;font-size:.86rem}
+.qfewd{margin:10px 16px 0}
+.qpct .qpct-e{margin-top:-2px}
+.qth-l li .qth-d{grid-column:1/-1;text-align:left;font-size:.78rem;margin-top:-3px}
+.qth-l li small b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.qti-a,.qfi-f li,.qti-not>div,.qti-fig,.qti-num,.qti-hero h1{animation:none}}
 .qdet-t{border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
 .qdet-t>summary{cursor:pointer;padding:14px 16px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
 .qdet-t>summary b{font-size:1.05rem}
@@ -806,7 +811,7 @@ a.qhub-t:hover{border-color:var(--accent)}
 .qnav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding-top:12px;border-top:1px solid var(--line)}
 .qnav .btn[disabled]{opacity:.45;cursor:default}
 .qrank{list-style:none;margin:0;padding:0;display:grid;gap:2px}
-.qrow{display:grid;grid-template-columns:minmax(0,13em) minmax(40px,1fr) 7.5em;gap:12px;align-items:center;padding:8px 4px;border-bottom:1px solid var(--line)}
+.qrow{display:grid;grid-template-columns:minmax(0,13em) minmax(40px,1fr) 12.5em;gap:12px;align-items:center;padding:8px 4px;border-bottom:1px solid var(--line)}
 .qrow:last-child{border-bottom:0}
 .qwho{display:grid;line-height:1.25;text-decoration:none;min-width:0}
 .qwho small{color:var(--muted);font-size:.8rem}
@@ -925,7 +930,7 @@ a.qhub-t:hover{border-color:var(--accent)}
 .qth{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .qth-t{display:grid;gap:8px;align-content:start}
 .qth-l{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:.86rem}
-.qth-l li{display:grid;grid-template-columns:minmax(0,10em) minmax(40px,1fr) 3em;gap:8px;align-items:center}
+.qth-l li{display:grid;grid-template-columns:minmax(0,10em) minmax(40px,1fr) 5.5em;gap:8px;align-items:center}
 .qth-l li span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .qth-l small{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
 abbr.gl{text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:help;border-radius:3px}
