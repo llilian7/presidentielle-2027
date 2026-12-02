@@ -1,7 +1,7 @@
 {
  "titre": "Comparateur Présidentielle 2027 : positions des candidats",
  "site": "https://llilian7.github.io/presidentielle-2027/",
- "mise_a_jour": "1er décembre 2026",
+ "mise_a_jour": "2 décembre 2026",
  "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
  "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
  "avertissement": "Les citations et documents cités restent la propriété de leurs auteurs. Chaque réponse renvoie à sa source. Une question sans réponse connue ne signifie pas que le candidat s'y oppose.",
@@ -66549,13 +66549,11 @@
     ],
     "positions": {
      "arthaud": 0,
-     "philippe": 1,
+     "philippe": 1.5,
      "retailleau": 1,
      "attal": 1.5,
      "glucksmann": 2,
      "tondelier": 2,
-     "zemmour": 2,
-     "villepin": 2,
      "le-pen": 3,
      "dupont-aignan": 3,
      "melenchon": 3,
@@ -66625,7 +66623,7 @@
      "philippe": 0,
      "glucksmann": 1,
      "tondelier": 1,
-     "attal": 2,
+     "attal": 1.5,
      "le-pen": 2,
      "dupont-aignan": 2,
      "retailleau": 2,
@@ -66853,7 +66851,7 @@
      "villepin": 1,
      "glucksmann": 2,
      "tondelier": 2,
-     "dupont-aignan": 2,
+     "dupont-aignan": 2.5,
      "melenchon": 3,
      "roussel": 3,
      "arthaud": 3
@@ -67036,7 +67034,7 @@
      },
      {
       "libelle": "Oui, mêmes droits pour tous les résidents",
-      "explication": "Pas de restriction selon la nationalité ; l'aide médicale des sans-papiers serait même élargie."
+      "explication": "Pas de restriction selon la nationalité pour les étrangers en situation régulière."
      }
     ],
     "positions": {
@@ -67112,7 +67110,8 @@
      "dupont-aignan": 0,
      "villepin": 1,
      "melenchon": 1.5,
-     "tondelier": 2
+     "tondelier": 2,
+     "le-pen": 0
     }
    },
    {
@@ -67207,7 +67206,7 @@
      "attal": 2,
      "lisnard": 2,
      "zemmour": 2,
-     "tondelier": 2,
+     "tondelier": 1.5,
      "melenchon": 3,
      "arthaud": 3
     }
@@ -67400,7 +67399,7 @@
      "lisnard": 1,
      "roussel": 1,
      "glucksmann": 1,
-     "attal": 2,
+     "attal": 1.5,
      "melenchon": 3,
      "tondelier": 3
     }
@@ -67679,7 +67678,6 @@
      "lisnard": 0,
      "le-pen": 0,
      "dupont-aignan": 0,
-     "zemmour": 0,
      "philippe": 1,
      "retailleau": 1,
      "attal": 1,
@@ -67930,7 +67928,7 @@
      "retailleau": 1,
      "philippe": 1,
      "villepin": 1,
-     "melenchon": 1
+     "melenchon": 0.5
     }
    },
    {
@@ -68131,15 +68129,19 @@
     "theme": "international",
     "question": 7,
     "intitule": "Combien dépenser pour l'armée ?",
-    "repere": "La France consacre environ 2 % de sa richesse nationale à la défense.",
+    "repere": "La loi de programmation militaire prévoit 2,5 % du PIB pour la défense en 2030 ; la France s'est engagée à l'OTAN sur 3,5 % en 2035.",
     "reponses": [
      {
-      "libelle": "Beaucoup plus",
-      "explication": "Viser 3 % du PIB ou plus, beaucoup plus de soldats, de réservistes et de munitions."
+      "libelle": "Aller au-delà de ce qui est prévu",
+      "explication": "Plus de soldats, de réservistes et de munitions que ne le prévoit la loi actuelle."
      },
      {
-      "libelle": "Un peu plus",
-      "explication": "Environ 2,5 % du PIB, quelques navires et avions de plus."
+      "libelle": "Tenir la trajectoire prévue",
+      "explication": "2,5 % du PIB en 2030, puis 3,5 % en 2035, comme la France s'y est engagée à l'OTAN."
+     },
+     {
+      "libelle": "S'arrêter autour de 2,5 % du PIB",
+      "explication": "Atteindre 2,5 % du PIB, sans aller jusqu'aux 3,5 % promis à l'OTAN."
      },
      {
       "libelle": "Réduire les dépenses militaires",
@@ -68147,12 +68149,11 @@
      }
     ],
     "positions": {
-     "villepin": 0,
      "philippe": 0,
-     "dupont-aignan": 1,
-     "le-pen": 1,
-     "roussel": 2,
-     "arthaud": 2
+     "villepin": 1,
+     "dupont-aignan": 2,
+     "roussel": 3,
+     "arthaud": 3
     }
    },
    {
@@ -69024,13 +69025,11 @@
      ],
      "positions": {
       "arthaud": 0,
-      "philippe": 1,
+      "philippe": 1.5,
       "retailleau": 1,
       "attal": 1.5,
       "glucksmann": 2,
       "tondelier": 2,
-      "zemmour": 2,
-      "villepin": 2,
       "le-pen": 3,
       "dupont-aignan": 3,
       "melenchon": 3,
@@ -69068,7 +69067,7 @@
       ],
       "faits": [
        {
-        "texte": "En 2025, la France a exporté pour 614,7 Md€ de biens et en a importé pour 703,6 Md€.",
+        "texte": "En 2025, la France a exporté pour 614,7 Md€ de biens et en a importé pour environ 684 Md€. Les douanes publient aussi 703,6 Md€ d'importations : ce chiffre inclut le transport et l'assurance jusqu'à la frontière, il n'est donc pas comparable aux exportations.",
         "source": "Douane",
         "url": "https://www.douane.gouv.fr/actualites/resultats-du-commerce-exterieur-de-la-france-pour-le-mois-de-decembre-et-pour-lannee"
        },
@@ -69199,7 +69198,7 @@
        "explication": "Chèque énergie ou crédit d'impôt pour les ménages modestes et moyens, plutôt qu'une baisse pour tous."
       },
       {
-       "libelle": "Baisser les taxes pour tous",
+       "libelle": "Baisser les taxes et le prix de l'électricité pour tous",
        "explication": "TVA réduite ou taxes en moins sur l'électricité, le gaz et les carburants ; prix de l'électricité calé sur le coût de production."
       },
       {
@@ -69211,7 +69210,7 @@
       "philippe": 0,
       "glucksmann": 1,
       "tondelier": 1,
-      "attal": 2,
+      "attal": 1.5,
       "le-pen": 2,
       "dupont-aignan": 2,
       "retailleau": 2,
@@ -69762,8 +69761,7 @@
       "philippe": 0,
       "villepin": 2,
       "tondelier": 2,
-      "melenchon": 3,
-      "arthaud": 3
+      "melenchon": 3
      },
      "fiche": {
       "resume": "Les arrêts maladie coûtent de plus en plus cher à la Sécurité sociale, et des centaines de personnes meurent chaque année d'un accident du travail. Les candidats mettent l'accent soit sur la limitation des arrêts, soit sur la prévention, soit sur une meilleure protection des salariés.",
@@ -69883,12 +69881,6 @@
         "libelle": "des salariés étaient syndiqués en 2019 (18,4 % dans la fonction publique, 7,8 % dans le privé). C'est le chiffre le plus récent.",
         "source": "Dares, via Acteurs publics",
         "url": "https://acteurspublics.fr/articles/elections-professionnelles-en-france-le-prive-vote-plus-mais-la-fonction-publique-se-syndique-davantage"
-       },
-       {
-        "valeur": "93 %",
-        "libelle": "des salariés étaient couverts par une convention collective en 2008",
-        "source": "Direction générale du Trésor",
-        "url": "https://www.tresor.economie.gouv.fr/Articles/2014/05/13/tresor-eco-n-129-la-syndicalisation-en-france-paradoxes-enjeux-et-perspectives"
        }
       ],
       "faits": [
@@ -69903,13 +69895,7 @@
         "url": "https://www.ipp.eu/wp-content/uploads/2022/01/Note_IPP_Syndicalisation.pdf"
        }
       ],
-      "europe": [
-       {
-        "texte": "En 2010, la France avait l'un des plus faibles taux de syndicalisation des pays de l'OCDE (8 %), mais l'un des plus forts taux de couverture par une convention collective.",
-        "source": "Direction générale du Trésor",
-        "url": "https://www.tresor.economie.gouv.fr/Articles/2014/05/13/tresor-eco-n-129-la-syndicalisation-en-france-paradoxes-enjeux-et-perspectives"
-       }
-      ]
+      "europe": []
      }
     },
     {
@@ -69946,7 +69932,7 @@
       "villepin": 1,
       "glucksmann": 2,
       "tondelier": 2,
-      "dupont-aignan": 2,
+      "dupont-aignan": 2.5,
       "melenchon": 3,
       "roussel": 3,
       "arthaud": 3
@@ -70433,7 +70419,7 @@
       },
       {
        "libelle": "Oui, mêmes droits pour tous les résidents",
-       "explication": "Pas de restriction selon la nationalité ; l'aide médicale des sans-papiers serait même élargie."
+       "explication": "Pas de restriction selon la nationalité pour les étrangers en situation régulière."
       }
      ],
      "positions": {
@@ -70584,7 +70570,8 @@
       "dupont-aignan": 0,
       "villepin": 1,
       "melenchon": 1.5,
-      "tondelier": 2
+      "tondelier": 2,
+      "le-pen": 0
      },
      "fiche": {
       "resume": "Les loyers et les prix ont beaucoup augmenté, et l'attente pour un logement social s'allonge. Les candidats proposent de libérer la construction, de faire construire massivement par l'État, ou d'encadrer fortement les loyers.",
@@ -70794,7 +70781,7 @@
       "attal": 2,
       "lisnard": 2,
       "zemmour": 2,
-      "tondelier": 2,
+      "tondelier": 1.5,
       "melenchon": 3,
       "arthaud": 3
      },
@@ -71277,7 +71264,7 @@
       "lisnard": 1,
       "roussel": 1,
       "glucksmann": 1,
-      "attal": 2,
+      "attal": 1.5,
       "melenchon": 3,
       "tondelier": 3
      },
@@ -71865,7 +71852,6 @@
       "lisnard": 0,
       "le-pen": 0,
       "dupont-aignan": 0,
-      "zemmour": 0,
       "philippe": 1,
       "retailleau": 1,
       "attal": 1,
@@ -72450,7 +72436,7 @@
       "retailleau": 1,
       "philippe": 1,
       "villepin": 1,
-      "melenchon": 1
+      "melenchon": 0.5
      },
      "fiche": {
       "resume": "Communes, intercommunalités, départements, régions : on parle souvent de « millefeuille ». Faut-il supprimer ou fusionner un échelon, donner plus de pouvoirs aux maires, ou ne rien changer ?",
@@ -72796,12 +72782,16 @@
      "intitule": "Combien dépenser pour l'armée ?",
      "reponses": [
       {
-       "libelle": "Beaucoup plus",
-       "explication": "Viser 3 % du PIB ou plus, beaucoup plus de soldats, de réservistes et de munitions."
+       "libelle": "Aller au-delà de ce qui est prévu",
+       "explication": "Plus de soldats, de réservistes et de munitions que ne le prévoit la loi actuelle."
       },
       {
-       "libelle": "Un peu plus",
-       "explication": "Environ 2,5 % du PIB, quelques navires et avions de plus."
+       "libelle": "Tenir la trajectoire prévue",
+       "explication": "2,5 % du PIB en 2030, puis 3,5 % en 2035, comme la France s'y est engagée à l'OTAN."
+      },
+      {
+       "libelle": "S'arrêter autour de 2,5 % du PIB",
+       "explication": "Atteindre 2,5 % du PIB, sans aller jusqu'aux 3,5 % promis à l'OTAN."
       },
       {
        "libelle": "Réduire les dépenses militaires",
@@ -72809,12 +72799,11 @@
       }
      ],
      "positions": {
-      "villepin": 0,
       "philippe": 0,
-      "dupont-aignan": 1,
-      "le-pen": 1,
-      "roussel": 2,
-      "arthaud": 2
+      "villepin": 1,
+      "dupont-aignan": 2,
+      "roussel": 3,
+      "arthaud": 3
      },
      "fiche": {
       "resume": "Depuis la guerre en Ukraine, la France augmente ses dépenses militaires. Faut-il aller beaucoup plus loin, un peu plus loin, ou réduire ces dépenses au profit d'autres priorités ?",
