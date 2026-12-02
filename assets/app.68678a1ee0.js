@@ -566,7 +566,7 @@ function topbar(tab){
     <nav class="tabs" aria-label="Sections">
       <a class="t-home" href="#" ${tab==="home"?'aria-current="page"':""}>Accueil</a>
       <a href="#theme-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="theme"?'aria-current="page"':""}>Thèmes</a>
-      <a class="t-ctx" href="#comprendre-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="ctx"?'aria-current="page"':""}>Comprendre</a>
+      <a class="t-ctx" href="#comprendre-${(ctxThemes()[0] || THEMES[0]).id}" ${tab==="ctx"?'aria-current="page"':""}>Comprendre</a>
       <a href="#candidat-${list()[0].id}" ${tab==="cand"?'aria-current="page"':""}>Candidats</a>
       <a class="t-cmp" href="#comparer-${(THEMES.find(t => answered(t).length) || THEMES[0]).id}" ${tab==="cmp"?'aria-current="page"':""}>Comparer</a>
       <a href="#qcm" ${tab==="qcm"?'aria-current="page"':""}>QCM</a>
@@ -1944,7 +1944,7 @@ const CONTEXTE_PLUS = {"ecologie": {"0": {"chiffres_plus": [["≈ 1/3", "des ém
 // Une seule source : la fiche du QCM approfondi, complétée par CONTEXTE_PLUS
 function ctxFor(tid, k){
   const q = QCM_AP.find(x => x.t === tid && x.k === k); if (!q) return null;
-  const P = CONTEXTE_PLUS[tid]?.[k] || {};
+  const P = CONTEXTE_PLUS[tid]?.[k]; if (!P) return null; // seules les fiches complètes sont publiées
   return {q, f: q.f, chiffres: [...q.f.chiffres, ...(P.chiffres_plus || [])], cours: P.cours || [], debat: P.debat || []};
 }
 const ctxSrc = (n, u) => n ? ` <a class="ctx-src" href="${esc(u)}" target="_blank" rel="noopener">Source : ${esc(n)}</a>` : "";
@@ -1953,9 +1953,10 @@ function ctxShortHTML(t, k){
   const C = ctxFor(t.id, k); if (!C) return "";
   return `<p class="ctx-line"><span class="ctx-lab">Contexte</span><span class="ctx-txt">${esc(C.f.bref)}</span><a href="#comprendre-${t.id}-${k}">Lire la fiche →</a></p>`;
 }
+const ctxThemes = () => THEMES.filter(x => x.sa.some((s, k) => ctxFor(x.id, k)));
 function ctxSide(t){
-  return `<nav class="side" aria-label="Comprendre"><p class="side-h">Comprendre</p><ul>${THEMES.map(x => { const n = x.sa.filter((s, k) => ctxFor(x.id, k)).length;
-    return `<li><a href="#comprendre-${x.id}"${x===t?' aria-current="page"':""}><span>${esc(x.nom)}</span><span class="n${n?" has":""}">${n}/${x.sa.length}</span></a></li>`; }).join("")}</ul></nav>`;
+  return `<nav class="side" aria-label="Comprendre"><p class="side-h">Comprendre</p><ul>${ctxThemes().map(x => { const n = x.sa.filter((s, k) => ctxFor(x.id, k)).length;
+    return `<li><a href="#comprendre-${x.id}"${x===t?' aria-current="page"':""}><span>${esc(x.nom)}</span><span class="n has">${n}</span></a></li>`; }).join("")}</ul></nav>`;
 }
 const ctxFigs = (L) => `<div class="ctx-figs">${L.map(c => `<div class="ctx-fig"><b>${esc(c[0])}</b><span>${esc(c[1])}</span><a href="${esc(c[3])}" target="_blank" rel="noopener" title="Source : ${esc(c[2])}">${esc(c[2])}</a></div>`).join("")}</div>`;
 function ctxFicheHTML(t, k, open){
@@ -1988,8 +1989,8 @@ document.addEventListener("click", (e) => {
   q.querySelectorAll("[data-ctxpan]").forEach(p => p.hidden = p.dataset.ctxpan !== id);
 });
 function comprendreView(t, ko){
-  const P = PARCOURS[t.id], ks = t.sa.map((s, k) => k), withF = ks.filter(k => ctxFor(t.id, k)), sans = ks.filter(k => !ctxFor(t.id, k));
-  const mnav = THEMES.map(x => `<a class="chip${x===t?" on":""}" href="#comprendre-${x.id}">${esc(x.nom)}</a>`).join("");
+  const P = PARCOURS[t.id], ks = t.sa.map((s, k) => k), withF = ks.filter(k => ctxFor(t.id, k));
+  const mnav = ctxThemes().map(x => `<a class="chip${x===t?" on":""}" href="#comprendre-${x.id}">${esc(x.nom)}</a>`).join("");
   return `${topbar("ctx")}
   <div class="shell">${ctxSide(t)}
     <main class="main ctx" id="contenu" tabindex="-1">
@@ -1998,8 +1999,7 @@ function comprendreView(t, ko){
         ${P ? `<p class="ctx-chapo">${esc(P.chapo)}</p>` : ""}</header>
       ${P ? `${ctxFigs(P.chiffres)}
       <p class="ctx-who"><b>${esc(P.tech[0])}</b> ${esc(P.tech[1])}${ctxSrc(P.tech[2], P.tech[3])}</p>` : ""}
-      <section class="ctx-list" aria-label="Les fiches"><h2 class="ctx-h2">Question par question</h2>${withF.map(k => ctxFicheHTML(t, k, k === ko)).join("")}</section>
-      ${sans.length ? `<p class="ctx-soon"><span>Fiches en préparation :</span> ${sans.map(k => esc(COURT[t.id]?.[k] || saShort(t.sa[k]))).join(" · ")}</p>` : ""}
+      ${withF.length ? `<section class="ctx-list" aria-label="Les fiches"><h2 class="ctx-h2">Question par question</h2>${withF.map(k => ctxFicheHTML(t, k, k === ko)).join("")}</section>` : `<p class="ctx-soon">Les fiches de ce thème sont en préparation. <a href="#theme-${t.id}">Voir les réponses des candidats →</a></p>`}
     </main></div>
   ${footer()}`;
 }
