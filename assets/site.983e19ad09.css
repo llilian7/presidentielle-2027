@@ -788,10 +788,11 @@ a.qhub-t:hover{border-color:var(--accent)}
 .qdet-tb{display:grid;gap:10px;padding:10px}
 .qap-how{padding:10px 16px 0;margin:0;font-size:.86rem}
 .qap-l{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 16px}
-.qap-c{display:grid;grid-template-columns:minmax(0,1fr) 60px 3.2em;gap:8px;align-items:center;font-size:.88rem}
+.qap-c{display:grid;grid-template-columns:minmax(0,1fr) 60px 4.4em;gap:8px;align-items:center;font-size:.88rem}
 .qap-c b{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
 .qap-c.full b{font-weight:800}
-.qap-m{height:5px;background:var(--sunk);border-radius:999px;overflow:hidden}
+.qap-m{height:5px;background:var(--sunk);border-radius:999px;overflow:hidden;position:relative}
+.qap-m s{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--ink);opacity:.6}
 .qap-m i{display:block;height:100%;background:var(--meter)}
 .qg.qap{padding-bottom:6px}
 @media (prefers-reduced-motion:no-preference){
