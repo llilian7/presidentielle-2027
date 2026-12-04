@@ -68290,16 +68290,16 @@
      "presentation": "Ce que le pays produit, comment cette richesse est créée et partagée, et le rôle que doit y jouer l'État.",
      "chiffres": [
       {
-       "valeur": "+0,9 %",
-       "libelle": "croissance du PIB en 2025, en volume",
-       "source": "Insee",
-       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8956575/IR78-APU-ann%C3%A9e2025.pdf"
+       "valeur": "−0,2 %",
+       "libelle": "de PIB au 3e trimestre 2026 : la France en récession technique",
+       "source": "Insee, via l'AFP",
+       "url": "https://www.lalibre.be/dernieres-depeches/2026/11/27/la-france-est-entree-en-recession-VPIGBUNOZBDZZP72UO2NEJCTZQ/"
       },
       {
-       "valeur": "+0,9 %",
-       "libelle": "hausse moyenne des prix à la consommation en 2025",
-       "source": "Insee",
-       "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8997691/ip2106.pdf"
+       "valeur": "2,9 %",
+       "libelle": "d'inflation sur un an en novembre 2026 (estimation provisoire)",
+       "source": "Insee, via Euronews",
+       "url": "https://fr.euronews.com/2026/11/27/france-linflation-ralentit-a-29-en-novembre-grace-a-la-forte-baisse-des-prix-de-lenergie"
       },
       {
        "valeur": "8,2 %",
@@ -68810,9 +68810,9 @@
       ],
       "faits": [
        {
-        "texte": "Le déficit public atteint 152,5 Md€ en 2025, soit 5,1 % du PIB. La dette publique représente 115,6 % du PIB, soit 3 460 Md€.",
+        "texte": "Le déficit public atteint 152,5 Md€ en 2025, soit 5,1 % du PIB. La dette publique représente 115,7 % du PIB, soit 3 460 Md€.",
         "source": "Insee",
-        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8956575/IR78-APU-ann%C3%A9e2025.pdf"
+        "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8997691/ip2106.pdf"
        }
       ],
       "europe": [
@@ -69173,7 +69173,7 @@
         "url": "https://www.senat.fr/rap/a26-157-8/a26-157-8-syn.pdf"
        },
        {
-        "texte": "En 2026, l'État a cédé à la Caisse des dépôts, un organisme public, des sociétés d'autoroutes et de tunnels alpins pour 1,54 Md€. Il a aussi repris une activité du groupe informatique Bull (600 M€) et doit devenir le premier actionnaire d'Eramet, un groupe minier (500 M€).",
+        "texte": "En 2026, l'État a cédé à la Caisse des dépôts, un organisme public, des sociétés d'autoroutes et de tunnels alpins pour 1,54 Md€. Il a aussi repris une activité du groupe informatique Bull (800 M€ en 2026, dont 600 M€ en mars) et doit devenir le premier actionnaire d'Eramet, un groupe minier (500 M€).",
         "source": "Sénat",
         "url": "https://www.senat.fr/rap/a26-157-8/a26-157-8-syn.pdf"
        }
