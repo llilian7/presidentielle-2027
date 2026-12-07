@@ -68388,7 +68388,7 @@
      ],
      "qui_decide": {
       "titre": "Qui décide quoi ?",
-      "texte": "Chaque automne, le gouvernement présente le projet de budget de l'année suivante, que le Parlement discute et vote. Les règles européennes limitent le déficit public à 3 % du PIB. Pour 2027, le gouvernement prévoit un effort de 43 Md€ et vise un déficit de 5 % du PIB.",
+      "texte": "Chaque automne, le gouvernement présente le projet de budget de l'année suivante, que le Parlement discute et vote. Pour 2027, le gouvernement prévoit un effort de 43 Md€ et vise un déficit de 5 % du PIB.",
       "source": "Public Sénat",
       "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
      }
@@ -69972,7 +69972,7 @@
       ],
       "faits": [
        {
-        "texte": "Le déficit était de 5,1 % du PIB en 2025. Il est attendu à 5,4 % en 2026, au lieu des 5 % prévus. Le gouvernement vise 5 % en 2027.",
+        "texte": "Le déficit est attendu à 5,4 % du PIB en 2026, au lieu des 5 % prévus. Le gouvernement vise 5 % en 2027.",
         "source": "Public Sénat",
         "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
        },
@@ -69982,9 +69982,9 @@
         "url": "https://www.insee.fr/fr/statistiques/1281334"
        },
        {
-        "texte": "Les règles européennes limitent le déficit public à 3 % du PIB.",
-        "source": "Public Sénat",
-        "url": "https://www.publicsenat.fr/actualites/economie/impots-retraites-mesures-deconomies-le-gouvernement-leve-le-voile-sur-le-budget-2027-qui-prevoit-un-effort-de-43-milliards-deuros"
+        "texte": "Les règles européennes limitent le déficit public à 3 % du PIB et la dette à 60 %. En juillet 2024, l'Union européenne a ouvert une procédure pour déficit excessif contre la France.",
+        "source": "Banque des territoires",
+        "url": "https://www.banquedesterritoires.fr/deficit-excessif-lue-ouvre-une-procedure-contre-la-france"
        }
       ],
       "europe": []
