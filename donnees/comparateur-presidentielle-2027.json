@@ -68822,7 +68822,7 @@
         "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ou-la-france-depense-t-elle-davantage-que-ses-voisins-de-la-zone-euro"
        },
        {
-        "texte": "En 2023, la France dépensait 7,5 points de PIB de plus que la moyenne de la zone euro. Les deux tiers de cet écart viennent de la protection sociale (retraites, santé, chômage).",
+        "texte": "En 2023, la France dépensait 7,5 points de PIB de plus que la moyenne de la zone euro. Plus de la moitié de cet écart vient de la protection sociale (retraites, santé, chômage).",
         "source": "Banque de France",
         "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ou-la-france-depense-t-elle-davantage-que-ses-voisins-de-la-zone-euro"
        }
@@ -70073,7 +70073,7 @@
         "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ou-la-france-depense-t-elle-davantage-que-ses-voisins-de-la-zone-euro"
        },
        {
-        "texte": "En 2023, la France dépensait 7,5 points de PIB de plus que la moyenne de la zone euro. Les deux tiers de cet écart viennent de la protection sociale.",
+        "texte": "En 2023, la France dépensait 7,5 points de PIB de plus que la moyenne de la zone euro. Plus de la moitié de cet écart vient de la protection sociale.",
         "source": "Banque de France",
         "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/ou-la-france-depense-t-elle-davantage-que-ses-voisins-de-la-zone-euro"
        }
@@ -70142,10 +70142,10 @@
       ],
       "chiffres": [
        {
-        "valeur": "2,8 Md€",
-        "libelle": "rapportés par l'impôt sur la fortune immobilière en 2025",
-        "source": "DGFiP, via MoneyVox",
-        "url": "https://www.moneyvox.fr/impot/actualites/110296/tva-taxe-fonciere-le-palmares-des-impots-et-taxes-qui-rapportent-le-plus-a-la-dgfip"
+        "valeur": "2,3 Md€",
+        "libelle": "rapportés par l'impôt sur la fortune immobilière en 2025, payés par environ 194 000 foyers",
+        "source": "DGFiP",
+        "url": "https://www.impots.gouv.fr/dgfip-statistiques-limpot-sur-la-fortune-immobiliere-en-2025"
        }
       ],
       "faits": [
