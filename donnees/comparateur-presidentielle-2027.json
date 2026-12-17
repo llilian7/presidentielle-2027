@@ -5088,7 +5088,7 @@
    "question": 3,
    "statut": "2027",
    "reponse": "Pas de hausse sur l'héritage, des donations facilitées vers les petits-enfants",
-   "resume": "« s'engage à ne pas augmenter la fiscalité sur l'héritage » et veut faciliter les donations du vivant, « en particulier vers les petits-enfants, les petits-neveux et les petites-nièces ». Il ne dit pas de combien il relèverait les abattements actuels (31 865 € par petit-enfant tous les quinze ans, 7 967 € pour un neveu ou une nièce). Il s'engage aussi à ne pas augmenter la fiscalité de l'assurance-vie.",
+   "resume": "« s'engage à ne pas augmenter la fiscalité sur l'héritage » et veut faciliter les donations du vivant, « notamment en direction des petits-enfants, des petits-neveux et des petites-nièces ». Il ne dit pas de combien il relèverait les abattements actuels (31 865 € par petit-enfant tous les quinze ans, 7 967 € pour un neveu ou une nièce). Il s'engage aussi à ne pas augmenter la fiscalité de l'assurance-vie.",
    "chiffres": [
     "Abattement actuel : 31 865 € par petit-enfant tous les 15 ans",
     "7 967 € pour un neveu ou une nièce"
@@ -5124,6 +5124,10 @@
     {
      "texte": "Mesure « Faciliter les donations aux nouvelles générations » (29 septembre 2026), qui donne les abattements actuels.",
      "source": "https://attalpresident.fr/programme/mesures/faciliter-donations"
+    },
+    {
+     "texte": "Mesure « Pas d'augmentation de fiscalité sur les assurances-vie » (29 septembre 2026).",
+     "source": "https://attalpresident.fr/programme/mesures/fiscalite-assurance-vie-stable"
     }
    ],
    "url": "https://llilian7.github.io/presidentielle-2027/#theme-budget-3-attal"
@@ -8258,15 +8262,15 @@
    "theme": "territoires",
    "question": 6,
    "statut": "2027",
-   "reponse": "Supprimer un échelon de collectivité et des postes, dans 150 Md€ d'économies",
-   "resume": "Veut « supprimer un échelon de collectivité territoriale et faire disparaître définitivement les doublons administratifs », sans dire lequel, et supprimer 100 000 postes dans l'État et les collectivités, dans un plan de 150 Md€ d'économies sur le mandat. Sa page ne parle ni des dotations ni des impôts locaux.",
+   "reponse": "Supprimer une strate de collectivités et 100 000 postes publics",
+   "resume": "Veut « supprimer une strate de collectivités », dont les compétences iraient à « des collectivités uniques issues de fusions », sans dire laquelle, pour 7,5 Md€ d'économies selon sa page. Il veut aussi supprimer 100 000 postes dans l'État et les collectivités, « par départs volontaires et non-remplacement, sans licenciement », dans un effort de 150 Md€ d'économies. Ses pages ne parlent ni des dotations ni des impôts locaux.",
    "chiffres": [
-    "100 000 postes en moins dans l'État et les collectivités",
-    "150 Md€ d'économies sur le mandat"
+    "7,5 Md€ d'économies (suppression d'une strate), selon sa page",
+    "100 000 postes en moins dans l'État et les collectivités"
    ],
    "citation": null,
    "source": "https://attalpresident.fr/programme/mesures/big-bang-territorial",
-   "date": "2 août 2026 (JDD)",
+   "date": "2 août 2026 (et 3 juillet 2026)",
    "faisabilite": {
     "note_sur_10": null,
     "mot": "Trop vague pour être notée",
@@ -8289,11 +8293,11 @@
    ],
    "verifications": [
     {
-     "texte": "Mesure « Supprimer un échelon : qui décide paie » (2 août 2026, JDD).",
+     "texte": "Mesure « Supprimer un échelon : qui décide paie » (2 août 2026) : strate supprimée, fusions, 7,5 Md€ d'économies.",
      "source": "https://attalpresident.fr/programme/mesures/big-bang-territorial"
     },
     {
-     "texte": "Mesure « Cent mille postes en moins dans l'État et les collectivités ».",
+     "texte": "Mesure « Cent mille postes en moins dans l'État et les collectivités » (3 juillet 2026), qui demande aussi un effort de 150 Md€ d'économies.",
      "source": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins"
     }
    ],
@@ -14065,10 +14069,10 @@
    "question": 2,
    "statut": "2027",
    "reponse": "SMIC à 1 700 € net et baisse de la CSG sur les bas salaires",
-   "resume": "Veut porter le SMIC à 1 700 € net et rendre la CSG progressive, pour qu'elle baisse sur les bas salaires. Au meeting de Paris du 6 décembre 2026, il a chiffré la baisse de CSG : 85 à 150 € de plus par mois pour les salariés qui gagnent moins de 4 000 € net.",
+   "resume": "Veut porter le SMIC à 1 700 € net et rendre la CSG progressive, pour qu'elle baisse sur les bas salaires. Au meeting de Paris du 6 décembre 2026, il a annoncé 85 à 150 € de plus par mois pour les salariés qui gagnent moins de 4 000 € net ; selon Echos Plus, ce gain passerait par la baisse de CSG.",
    "chiffres": [
     "SMIC à 1 700 € net (environ +13 %)",
-    "+85 à 150 € net par mois sous 4 000 € net de salaire (baisse de CSG)"
+    "+85 à 150 € net par mois sous 4 000 € net de salaire"
    ],
    "citation": null,
    "source": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
@@ -14116,6 +14120,10 @@
     {
      "texte": "Public Sénat, 6 décembre 2026 : compte rendu du meeting de Paris (85 à 150 € par mois sous 4 000 € net).",
      "source": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne"
+    },
+    {
+     "texte": "Echos Plus, 7 décembre 2026 : ce gain passerait par une CSG rendue progressive sous 4 000 € net.",
+     "source": "https://echosplus.com/2026/12/07/presidentielle-2027-raphael-glucksmann-promet-de-baisser-la-csg-sur-les-salaires/"
     }
    ],
    "url": "https://llilian7.github.io/presidentielle-2027/#theme-travail-2-glucksmann"
@@ -20007,7 +20015,7 @@
    "question": 10,
    "statut": "ancienne",
    "reponse": "Pas de réponse récente (en 2017 : interdire l'abattage sans étourdissement)",
-   "resume": "Pas de proposition 2026 connue. Selon le directeur de la Fondation droit animal, elle « n'a inscrit aucun texte en faveur des animaux » lors des trois journées réservées au groupe RN à l'Assemblée. Elle arrive en tête avec Marine Tondelier d'un sondage Ifop sur les candidats jugés les meilleurs pour défendre les animaux (37 % pour Tondelier, 35 % pour Le Pen). En 2017, elle proposait d'interdire l'abattage sans étourdissement préalable.",
+   "resume": "Pas de proposition 2026 connue. Selon le directeur de la Fondation droit animal, elle « n'a inscrit aucun texte en faveur des animaux » lors des trois journées réservées au groupe RN à l'Assemblée. Elle arrive en tête avec Marine Tondelier (qui a depuis retiré sa candidature) d'un sondage Ifop sur les candidats jugés les meilleurs pour défendre les animaux (37 % pour Tondelier, 35 % pour Le Pen). En 2017, elle proposait d'interdire l'abattage sans étourdissement préalable.",
    "chiffres": [],
    "citation": null,
    "source": "https://www.linfodurable.fr/politique/presidentielle-la-cause-animale-bien-plus-quun-enjeu-de-niche-59514",
