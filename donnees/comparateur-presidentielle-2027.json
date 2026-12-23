@@ -1,7 +1,7 @@
 {
  "titre": "Comparateur Présidentielle 2027 : positions des candidats",
  "site": "https://llilian7.github.io/presidentielle-2027/",
- "mise_a_jour": "17 décembre 2026",
+ "mise_a_jour": "23 décembre 2026",
  "licence": "Licence Ouverte / Open Licence 2.0 (Etalab)",
  "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
  "avertissement": "Les citations et documents cités restent la propriété de leurs auteurs. Chaque réponse renvoie à sa source. Une question sans réponse connue ne signifie pas que le candidat s'y oppose.",
@@ -25521,19 +25521,19 @@
    "candidat": "lisnard",
    "theme": "international",
    "question": 3,
-   "statut": "sans_reponse",
-   "reponse": "Pas de réponse connue",
-   "resume": "Pas de position connue pour 2027 sur l'Ukraine et la Russie. Son programme en ligne n'a pas de page sur la défense ou la politique étrangère.",
+   "statut": "2027",
+   "reponse": "Soutenir l'Ukraine, sans lui dicter les conditions de la paix",
+   "resume": "Soutient l'Ukraine : la paix ne doit pas récompenser l'expansion russe et Moscou ne doit pas gagner. « Ce n'est pas à Paris ni à Washington de dicter à l'Ukraine ce à quoi elle devrait renoncer. » Il ne chiffre pas l'aide.",
    "chiffres": [],
    "citation": null,
-   "source": null,
-   "date": null,
+   "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+   "date": "7 décembre 2026 (entretien à L'Express, repris sur son site le 18 décembre)",
    "faisabilite": null,
    "mesures": [],
    "verifications": [
     {
-     "texte": "Aucune proposition à vérifier.",
-     "source": null
+     "texte": "Entretien à L'Express du 7 décembre 2026, repris sur le site de Nouvelle Énergie le 18 décembre. Position diplomatique, non notée.",
+     "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
     }
    ],
    "url": "https://llilian7.github.io/presidentielle-2027/#theme-international-3-lisnard"
@@ -25542,19 +25542,19 @@
    "candidat": "lisnard",
    "theme": "international",
    "question": 4,
-   "statut": "sans_reponse",
-   "reponse": "Pas de réponse connue",
-   "resume": "Pas de position connue pour 2027 sur le Proche-Orient. Son programme en ligne n'a pas de page sur la défense ou la politique étrangère.",
+   "statut": "2027",
+   "reponse": "Deux États à terme, mais pas de reconnaissance de la Palestine maintenant",
+   "resume": "Favorable en principe à deux États, il juge « une faute lourde » de reconnaître maintenant un État palestinien. Il classe le Hamas dans la menace islamiste et estime que le Fatah et l'Autorité palestinienne manquent de légitimité. Il ne propose pas de mesure envers le gouvernement israélien.",
    "chiffres": [],
    "citation": null,
-   "source": null,
-   "date": null,
+   "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+   "date": "7 décembre 2026 (entretien à L'Express, repris sur son site le 18 décembre)",
    "faisabilite": null,
    "mesures": [],
    "verifications": [
     {
-     "texte": "Aucune proposition à vérifier.",
-     "source": null
+     "texte": "Entretien à L'Express du 7 décembre 2026, repris sur le site de Nouvelle Énergie le 18 décembre. Position diplomatique, non notée.",
+     "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
     }
    ],
    "url": "https://llilian7.github.io/presidentielle-2027/#theme-international-4-lisnard"
@@ -25563,19 +25563,19 @@
    "candidat": "lisnard",
    "theme": "international",
    "question": 5,
-   "statut": "sans_reponse",
-   "reponse": "Pas de réponse connue",
-   "resume": "Pas de position connue pour 2027 sur les relations avec les États-Unis et la Chine. Son programme en ligne n'a pas de page sur la défense ou la politique étrangère.",
+   "statut": "2027",
+   "reponse": "Dialoguer avec la Chine sans la mettre au niveau des États-Unis",
+   "resume": "Estime que les États-Unis ne se voient plus comme le prolongement naturel de l'Europe. Il veut dialoguer avec la Chine sans la mettre à égalité avec les États-Unis et les démocraties occidentales, diversifier les approvisionnements et exiger des transferts de technologie.",
    "chiffres": [],
    "citation": null,
-   "source": null,
-   "date": null,
+   "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+   "date": "7 décembre 2026 (entretien à L'Express, repris sur son site le 18 décembre)",
    "faisabilite": null,
    "mesures": [],
    "verifications": [
     {
-     "texte": "Aucune proposition à vérifier.",
-     "source": null
+     "texte": "Entretien à L'Express du 7 décembre 2026, repris sur le site de Nouvelle Énergie le 18 décembre. Position diplomatique, non notée.",
+     "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
     }
    ],
    "url": "https://llilian7.github.io/presidentielle-2027/#theme-international-5-lisnard"
@@ -25584,19 +25584,19 @@
    "candidat": "lisnard",
    "theme": "international",
    "question": 6,
-   "statut": "sans_reponse",
-   "reponse": "Pas de réponse connue",
-   "resume": "Pas de position connue pour 2027 sur l'OTAN. Son programme en ligne n'a pas de page sur la défense ou la politique étrangère.",
+   "statut": "2027",
+   "reponse": "Rester dans l'OTAN et son commandement intégré, avec l'Europe au cœur",
+   "resume": "Veut l'Europe « au cœur de l'Otan » et une France pleinement associée aux décisions, y compris dans le commandement intégré. Il met en garde contre « les discours anti-Otan démagogiques ».",
    "chiffres": [],
    "citation": null,
-   "source": null,
-   "date": null,
+   "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+   "date": "7 décembre 2026 (entretien à L'Express, repris sur son site le 18 décembre)",
    "faisabilite": null,
    "mesures": [],
    "verifications": [
     {
-     "texte": "Aucune proposition à vérifier.",
-     "source": null
+     "texte": "Entretien à L'Express du 7 décembre 2026, repris sur le site de Nouvelle Énergie le 18 décembre. Position diplomatique, non notée.",
+     "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
     }
    ],
    "url": "https://llilian7.github.io/presidentielle-2027/#theme-international-6-lisnard"
@@ -25647,19 +25647,19 @@
    "candidat": "lisnard",
    "theme": "international",
    "question": 9,
-   "statut": "sans_reponse",
-   "reponse": "Pas de réponse connue",
-   "resume": "Pas de position connue pour 2027 sur la dissuasion nucléaire. Son programme en ligne n'a pas de page sur la défense ou la politique étrangère.",
+   "statut": "2027",
+   "reponse": "Une décision nucléaire qui ne se partage pas, mais la défense mutuelle européenne s'applique",
+   "resume": "La décision nucléaire « ne se partage pas ». Il ajoute que la clause de défense mutuelle de l'Union (article 42.7) s'appliquerait à une attaque contre la Pologne ou les pays baltes, nucléaire ou conventionnelle.",
    "chiffres": [],
    "citation": null,
-   "source": null,
-   "date": null,
+   "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+   "date": "7 décembre 2026 (entretien à L'Express, repris sur son site le 18 décembre)",
    "faisabilite": null,
    "mesures": [],
    "verifications": [
     {
-     "texte": "Aucune proposition à vérifier.",
-     "source": null
+     "texte": "Entretien à L'Express du 7 décembre 2026, repris sur le site de Nouvelle Énergie le 18 décembre. Position diplomatique, non notée.",
+     "source": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/"
     }
    ],
    "url": "https://llilian7.github.io/presidentielle-2027/#theme-international-9-lisnard"
@@ -43168,40 +43168,44 @@
    "theme": "education",
    "question": 2,
    "statut": "2027",
-   "reponse": "Recruter plus d'enseignants, sans chiffre",
-   "resume": "Dans sa lettre aux enseignants, il écrit : « Nous avons besoin de plus d'enseignants pour faire reculer les inégalités » et cite les salaires et les conditions de travail, sans chiffre. Au grand oral, il a annoncé un vaste plan de recrutement.",
-   "chiffres": [],
+   "reponse": "90 000 enseignants de plus en cinq ans, payés en partie par le budget de la défense",
+   "resume": "Son plan jeunesse prévoit 90 000 postes d'enseignants sur le quinquennat, 18 000 par an de 2027 à 2031 (9 000 dans le premier degré, 9 000 dans le second) : « Au total, 90 000 postes représentent environ 13% d'enseignants en plus dans l'école publique ». Il compte 38 700 € par poste et prévoit de transférer 3,5 Md€ du budget de la défense vers l'école une fois les postes pourvus.",
+   "chiffres": [
+    "90 000 postes, 18 000 par an de 2027 à 2031",
+    "38 700 € par poste, soit environ 3,5 Md€ par an",
+    "3,5 Md€ transférés de la défense vers l'école"
+   ],
    "citation": null,
-   "source": "https://assets.nationbuilder.com/pcf/pages/43388/attachments/original/1787922495/lettre_aux_enseignants.pdf",
-   "date": "rentrée 2026 (lettre non datée)",
+   "source": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+   "date": "décembre 2026 (plan jeunesse 2027-2032, document non daté de son site)",
    "faisabilite": {
-    "note_sur_10": null,
-    "mot": "Trop vague pour être notée",
-    "technique": 3,
+    "note_sur_10": 6,
+    "mot": "Difficile",
+    "technique": 2,
     "droit": 3,
-    "financement": 0,
-    "precision": 0,
+    "financement": 1,
+    "precision": 2,
     "portee": "S",
     "statut": "N",
-    "explication": "Trop vague pour être noté."
+    "explication": "Chiffré et en partie financé, mais le rythme de recrutement est difficile à tenir."
    },
    "mesures": [
     {
-     "titre": "Un plan de recrutement",
-     "explication": "Plus d'enseignants dans les écoles.",
-     "pourquoi": "Ni nombre ni calendrier : trop vague pour être noté.",
-     "note_sur_10": null,
-     "mot": "Trop vague pour être notée"
+     "titre": "Recruter 90 000 enseignants en cinq ans",
+     "explication": "18 000 postes en plus chaque année, moitié en primaire, moitié au collège et au lycée.",
+     "pourquoi": "Chiffré et en partie financé (transfert de 3,5 Md€ depuis la défense), mais recruter 18 000 enseignants de plus par an est difficile quand les concours ne font déjà pas le plein.",
+     "note_sur_10": 6,
+     "mot": "Difficile"
     }
    ],
    "verifications": [
     {
-     "texte": "« Lettre de Fabien Roussel à celles et ceux qui font vivre l'école », signée, non datée (avant la rentrée).",
-     "source": "https://assets.nationbuilder.com/pcf/pages/43388/attachments/original/1787922495/lettre_aux_enseignants.pdf"
+     "texte": "Plan jeunesse 2027-2032 publié sur son site de campagne (non daté, lu le 21 décembre 2026) : 90 000 postes, coût de 38 700 € par poste, transfert de 3,5 Md€ depuis la défense.",
+     "source": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf"
     },
     {
-     "texte": "Public Sénat, 12 novembre 2026.",
-     "source": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"
+     "texte": "Lettre aux enseignants (rentrée 2026), qui demandait déjà « plus d'enseignants ».",
+     "source": "https://assets.nationbuilder.com/pcf/pages/43388/attachments/original/1787922495/lettre_aux_enseignants.pdf"
     }
    ],
    "url": "https://llilian7.github.io/presidentielle-2027/#theme-education-2-roussel"
@@ -43232,17 +43236,43 @@
    "theme": "education",
    "question": 4,
    "statut": "2027",
-   "reponse": "Garder les postes malgré la baisse du nombre d'élèves, sans objectif",
-   "resume": "Il écrit que « La baisse démographique, à ce titre, ne doit pas être utilisée pour faire des économies », sans objectif chiffré.",
-   "chiffres": [],
+   "reponse": "18 à 19 élèves par classe en primaire, 22 à 23 au collège",
+   "resume": "Grâce aux 90 000 postes de son plan jeunesse, « Les classes compteront 2 à 4 élèves de moins, soit 18 à 19 élèves au primaire », contre environ 21 aujourd'hui, 22 à 23 au collège (contre 26) et 26 à 27 au lycée général et technologique (contre 30,3). Il ajoute que « La baisse démographique » ne doit pas servir à faire des économies.",
+   "chiffres": [
+    "Primaire : de 21 à 18-19 élèves",
+    "Collège : de 26 à 22-23",
+    "Lycée général et technologique : de 30,3 à 26-27"
+   ],
    "citation": null,
-   "source": "https://assets.nationbuilder.com/pcf/pages/43388/attachments/original/1787922495/lettre_aux_enseignants.pdf",
-   "date": "rentrée 2026 (lettre non datée)",
-   "faisabilite": null,
-   "mesures": [],
+   "source": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+   "date": "décembre 2026 (plan jeunesse 2027-2032, document non daté de son site)",
+   "faisabilite": {
+    "note_sur_10": 6,
+    "mot": "Difficile",
+    "technique": 2,
+    "droit": 3,
+    "financement": 1,
+    "precision": 2,
+    "portee": "S",
+    "statut": "N",
+    "explication": "Objectifs précis, qui dépendent d'un recrutement difficile et en partie financé."
+   },
+   "mesures": [
+    {
+     "titre": "Retirer 2 à 4 élèves par classe",
+     "explication": "Des classes plus petites à tous les niveaux, grâce aux postes créés.",
+     "pourquoi": "Objectifs précis et liés au recrutement de 90 000 enseignants, dont le financement n'est que partiel et le rythme difficile.",
+     "note_sur_10": 6,
+     "mot": "Difficile"
+    }
+   ],
    "verifications": [
     {
-     "texte": "Lettre aux enseignants. Un principe général n'est pas noté.",
+     "texte": "Plan jeunesse 2027-2032 (non daté, lu le 21 décembre 2026) : tailles de classes visées.",
+     "source": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf"
+    },
+    {
+     "texte": "Lettre aux enseignants (rentrée 2026) : la baisse démographique « ne doit pas être utilisée pour faire des économies ».",
      "source": "https://assets.nationbuilder.com/pcf/pages/43388/attachments/original/1787922495/lettre_aux_enseignants.pdf"
     }
    ],
@@ -43357,19 +43387,40 @@
    "candidat": "roussel",
    "theme": "ecologie",
    "question": 0,
-   "statut": "sans_reponse",
-   "reponse": "Pas de réponse connue",
-   "resume": "Pas de position connue pour 2027 : aucun objectif climatique trouvé dans des sources accessibles.",
-   "chiffres": [],
+   "statut": "2027",
+   "reponse": "Doubler la production d'électricité d'ici 2050 pour sortir des énergies fossiles",
+   "resume": "Le 14 décembre 2026, il a présenté la mise à jour de son plan climat « Empreinte2050 » : « doubler la production d'électricité d'ici 2050 », avec le nucléaire et les renouvelables, pour sortir des énergies fossiles, financé par un plan de relance de 500 Md€ sur cinq ans. Il ajoute un volet sur l'adaptation des logements, des villes et des services publics aux canicules et aux inondations. Pas d'objectif chiffré de baisse des émissions.",
+   "chiffres": [
+    "Production d'électricité doublée d'ici 2050",
+    "Plan de relance de 500 Md€ sur cinq ans"
+   ],
    "citation": null,
-   "source": null,
-   "date": null,
-   "faisabilite": null,
-   "mesures": [],
+   "source": "https://www.fabienroussel2027.fr/posts/6AwVIiXVdx385n9Dzcybjp/au-siege-du-pcf-fabien-roussel-a-presente-ses-propositions-pour-l-energie-et-le-climat",
+   "date": "14 décembre 2026 (présentation au siège du PCF)",
+   "faisabilite": {
+    "note_sur_10": 3,
+    "mot": "Très improbable",
+    "technique": 1,
+    "droit": 3,
+    "financement": 1,
+    "precision": 1,
+    "portee": "T",
+    "statut": "N",
+    "explication": "Objectif daté mais sans étapes, et bien au-delà des trajectoires de RTE."
+   },
+   "mesures": [
+    {
+     "titre": "Doubler la production d'électricité d'ici 2050",
+     "explication": "Remplacer le pétrole et le gaz par de l'électricité produite en France.",
+     "pourquoi": "Objectif daté, mais sans étapes ni objectif d'émissions ; RTE envisage une hausse de la consommation, pas un doublement d'ici 2050.",
+     "note_sur_10": 3,
+     "mot": "Très improbable"
+    }
+   ],
    "verifications": [
     {
-     "texte": "Aucune proposition à vérifier.",
-     "source": null
+     "texte": "Article de son site, 16 décembre 2026 : présentation du plan Empreinte2050 le 14 décembre.",
+     "source": "https://www.fabienroussel2027.fr/posts/6AwVIiXVdx385n9Dzcybjp/au-siege-du-pcf-fabien-roussel-a-presente-ses-propositions-pour-l-energie-et-le-climat"
     }
    ],
    "url": "https://llilian7.github.io/presidentielle-2027/#theme-ecologie-0-roussel"
@@ -43379,27 +43430,31 @@
    "theme": "ecologie",
    "question": 1,
    "statut": "2027",
-   "reponse": "Construire des EPR de nouvelle génération et relancer Astrid",
-   "resume": "Au colloque de l'UFE du 23 juin 2026, il a défendu la construction d'EPR de nouvelle génération, la relance du réacteur de 4e génération Astrid et le projet de fusion Iter, sans nombre de réacteurs ni calendrier. En 2022, il proposait « la construction de six EPR supplémentaires au minimum ».",
+   "reponse": "Jusqu'à 20 nouveaux réacteurs et relancer les réacteurs à neutrons rapides",
+   "resume": "Le 14 décembre 2026, en présentant son plan climat « Empreinte2050 », il a proposé d'aller au-delà des 14 EPR déjà prévus, jusqu'à 20 réacteurs, et de relancer la filière des réacteurs à neutrons rapides (4e génération), dans un plan de relance de 500 Md€ sur cinq ans. En juin 2026, il défendait déjà de nouveaux EPR, la relance du projet Astrid et le projet de fusion Iter.",
    "chiffres": [
-    "Au moins 6 EPR (2022)"
+    "Jusqu'à 20 réacteurs, au-delà des 14 EPR prévus"
    ],
    "citation": null,
-   "source": "https://www.sfen.org/rgn/presidentielle-2027-au-colloque-de-lufe-les-grands-partis-listent-leurs-positions-sur-le-nucleaire/",
-   "date": "23 juin 2026",
+   "source": "https://www.fabienroussel2027.fr/posts/6AwVIiXVdx385n9Dzcybjp/au-siege-du-pcf-fabien-roussel-a-presente-ses-propositions-pour-l-energie-et-le-climat",
+   "date": "14 décembre 2026 (et 23 juin 2026)",
    "faisabilite": {
-    "note_sur_10": null,
-    "mot": "Trop vague pour être notée",
-    "technique": 3,
-    "droit": 2,
+    "note_sur_10": 6,
+    "mot": "Difficile",
+    "technique": 2,
+    "droit": 3,
     "financement": 0,
-    "precision": 0,
+    "precision": 1,
     "portee": "T",
     "statut": "N",
-    "explication": "Pas de nombre de réacteurs, de calendrier ni de coût : trop vague pour être notée."
+    "explication": "Nombre de réacteurs donné, mais ni calendrier ni coût par réacteur ; dépense de plus de 1 Md€ par an non financée : note plafonnée à 6."
    },
    "mesures": [],
    "verifications": [
+    {
+     "texte": "Article de son site, 16 décembre 2026 : jusqu'à 20 réacteurs et relance des neutrons rapides (plan Empreinte2050 présenté le 14 décembre).",
+     "source": "https://www.fabienroussel2027.fr/posts/6AwVIiXVdx385n9Dzcybjp/au-siege-du-pcf-fabien-roussel-a-presente-ses-propositions-pour-l-energie-et-le-climat"
+    },
     {
      "texte": "Pas de nombre de réacteurs, de calendrier ni de coût pour 2027. En 2022, il proposait au moins six EPR, ce que prévoit déjà le programme actuel.",
      "source": "https://www.sfen.org/rgn/presidentielle-2027-au-colloque-de-lufe-les-grands-partis-listent-leurs-positions-sur-le-nucleaire/"
@@ -59340,6 +59395,11 @@
      "position": "pour",
      "precision": "Armes et matériel, selon l'accord avec Les Écologistes",
      "annee": null
+    },
+    "lisnard": {
+     "position": "pour",
+     "precision": null,
+     "annee": null
     }
    }
   },
@@ -59489,6 +59549,11 @@
      "position": "pour",
      "precision": "« À terme »",
      "annee": null
+    },
+    "lisnard": {
+     "position": "contre",
+     "precision": null,
+     "annee": null
     }
    }
   },
@@ -59501,6 +59566,11 @@
      "position": "pour",
      "precision": "Par étapes",
      "annee": null
+    },
+    "lisnard": {
+     "position": "contre",
+     "precision": null,
+     "annee": null
     }
    }
   },
@@ -59512,6 +59582,11 @@
     "villepin": {
      "position": "pour",
      "precision": "État-major européen",
+     "annee": null
+    },
+    "lisnard": {
+     "position": "pour",
+     "precision": "« L'Europe au cœur de l'Otan »",
      "annee": null
     }
    }
@@ -60573,6 +60648,11 @@
      "position": "pour",
      "precision": "Dédoublement des CP et GS",
      "annee": 2022
+    },
+    "roussel": {
+     "position": "pour",
+     "precision": "18-19 en primaire, 22-23 au collège",
+     "annee": null
     }
    }
   },
@@ -63279,7 +63359,7 @@
      "retailleau": 1,
      "villepin": 1,
      "lisnard": 1,
-     "roussel": 1,
+     "roussel": 0,
      "glucksmann": 1,
      "attal": 1.5,
      "melenchon": 3
@@ -63962,6 +64042,7 @@
      "le-pen": 2,
      "dupont-aignan": 3,
      "zemmour": 3,
+     "lisnard": 1,
      "melenchon": 1
     }
    },
@@ -63994,7 +64075,8 @@
      "villepin": 1,
      "dupont-aignan": 2,
      "le-pen": 2,
-     "melenchon": 3
+     "melenchon": 3,
+     "lisnard": 1
     }
    },
    {
@@ -67114,7 +67196,7 @@
       "retailleau": 1,
       "villepin": 1,
       "lisnard": 1,
-      "roussel": 1,
+      "roussel": 0,
       "glucksmann": 1,
       "attal": 1.5,
       "melenchon": 3
@@ -68478,6 +68560,7 @@
       "le-pen": 2,
       "dupont-aignan": 3,
       "zemmour": 3,
+      "lisnard": 1,
       "melenchon": 1
      },
      "fiche": {
@@ -68586,7 +68669,8 @@
       "villepin": 1,
       "dupont-aignan": 2,
       "le-pen": 2,
-      "melenchon": 3
+      "melenchon": 3,
+      "lisnard": 1
      },
      "fiche": {
       "resume": "L'OTAN est l'alliance militaire qui réunit les États-Unis, le Canada et la plupart des pays européens. La France en est membre et participe à son commandement intégré depuis 2009. Faut-il y rester pleinement, construire un pilier européen, quitter le commandement intégré ou l'Alliance ?",
@@ -69178,6 +69262,7 @@
      "retailleau": 2,
      "villepin": 2,
      "zemmour": -2,
+     "lisnard": 1,
      "melenchon": 1
     }
    },
@@ -69192,7 +69277,8 @@
      "melenchon": 2,
      "philippe": -2,
      "roussel": -1,
-     "villepin": -1
+     "villepin": -1,
+     "lisnard": -2
     }
    },
    {
